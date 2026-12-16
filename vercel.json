@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/zoek.js": { "maxDuration": 10, "includeFiles": "data/vacatures.json" },
+    "api/*.js": { "maxDuration": 60 }
+  }
+}

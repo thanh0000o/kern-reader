@@ -1,0 +1,30 @@
+# Leest alle jobpagina's uit data/bronnen.json en bewaart de vacatures.
+# Start met de hand: tab Actions > Vacatures verzamelen > Run workflow.
+# Elke nacht automatisch? Voeg onder "on:" deze twee regels toe:
+#   schedule:
+#     - cron: "17 3 * * *"
+name: Vacatures verzamelen
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: verzamelen
+jobs:
+  verzamelen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run verzamel
+      - name: Lijst bewaren
+        run: |
+          git config user.name "kern-lezer"
+          git config user.email "kern-lezer@users.noreply.github.com"
+          git add data/vacatures.json
+          git diff --cached --quiet || (git commit -m "Vacatures bijgewerkt" && git push)

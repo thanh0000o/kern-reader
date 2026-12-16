@@ -1,0 +1,21 @@
+{
+  "name": "kern-lezer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lees": "node bin/lees.js",
+    "verzamel": "node bin/verzamel.js"
+  },
+  "dependencies": {
+    "@mozilla/readability": "0.6.0",
+    "ipaddr.js": "2.5.0",
+    "linkedom": "0.18.15",
+    "robots-parser": "3.1.2",
+    "turndown": "7.2.5"
+  }
+}

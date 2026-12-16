@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kern-lezer testpagina</title>
+<style>
+  :root { color-scheme: light; --inkt: #1d2420; --zacht: #5d6761; --lijn: #d9ddd8; --vlak: #f6f6f2; --groen: #1f5a43; --fout: #a5341f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, sans-serif; color: var(--inkt); background: #fff; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 96px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -.01em; }
+  h2 { font-size: 18px; margin: 40px 0 12px; }
+  p { margin: 0 0 16px; } .zacht { color: var(--zacht); }
+  label { display: block; font-weight: 600; margin: 0 0 6px; }
+  input { width: 100%; font: inherit; padding: 11px 12px; border: 1px solid #9aa49d; border-radius: 6px; background: #fff; color: inherit; }
+  input:focus-visible, button:focus-visible { outline: 3px solid #8dbba7; outline-offset: 1px; }
+  form { display: grid; gap: 14px; } .twee { display: grid; gap: 14px; grid-template-columns: 1fr 1fr; }
+  button { font: inherit; font-weight: 600; padding: 11px 18px; border: 0; border-radius: 6px; background: var(--groen); color: #fff; cursor: pointer; justify-self: start; min-height: 44px; }
+  button:disabled { opacity: .6; cursor: wait; }
+  #uit { margin-top: 40px; } .fout { color: var(--fout); }
+  article { border-top: 1px solid var(--lijn); padding: 18px 0; } article h3 { font-size: 17px; margin: 0 0 2px; } article a { color: var(--groen); }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--vlak); padding: 18px; border-radius: 6px; font: 14px/1.6 system-ui, sans-serif; }
+  @media (max-width: 520px) { .twee { grid-template-columns: 1fr; } main { padding-top: 28px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kern-lezer</h1>
+  <p class="zacht">Testpagina. Hier probeer je uit wat Kern straks achter de schermen doet.</p>
+  <label for="sleutel">Sleutel</label>
+  <input id="sleutel" type="password" autocomplete="off">
+
+  <h2>Een vacature lezen</h2>
+  <form id="lees">
+    <div><label for="url">Link van de vacature</label><input id="url" inputmode="url" required placeholder="https://"></div>
+    <button>Lees deze pagina</button>
+  </form>
+
+  <h2>Vacatures zoeken</h2>
+  <form id="zoek">
+    <div class="twee">
+      <div><label for="functie">Functie of woord</label><input id="functie" placeholder="projectcoördinator"></div>
+      <div><label for="plaats">Plaats</label><input id="plaats" placeholder="Leuven"></div>
+    </div>
+    <button>Zoek in de eigen lijst</button>
+  </form>
+  <div id="uit" aria-live="polite"></div>
+</main>
+<script>
+  const $ = (id) => document.getElementById(id), uit = $("uit");
+  const el = (naam, tekst, klas) => { const e = document.createElement(naam); if (tekst) e.textContent = tekst; if (klas) e.className = klas; return e; };
+  const regel = (v) => [v.bedrijf, (v.plaatsen || []).join(", "), (v.contract || []).join(", "), v.loon, v.deadline && "tot " + v.deadline].filter(Boolean).join(" · ");
+  const link = (href, tekst) => { const a = el("a", tekst); if (/^https?:/.test(href)) a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };
+  async function vraag(pad, body, knop) {
+    uit.replaceChildren(el("p", "Even geduld...", "zacht")); knop.disabled = true;
+    try {
+      const r = await fetch("/api/" + pad, { method: "POST", headers: { "content-type": "application/json", "x-kern-sleutel": $("sleutel").value.trim() }, body: JSON.stringify(body) });
+      const j = await r.json().catch(() => ({ fout: "De server geeft geen bruikbaar antwoord." }));
+      if (!j.ok) throw new Error(j.fout);
+      return j;
+    } catch (e) { uit.replaceChildren(el("p", e.message === "Failed to fetch" ? "Geen verbinding." : e.message, "fout")); }
+    finally { knop.disabled = false; }
+  }
+  $("lees").onsubmit = async (e) => {
+    e.preventDefault();
+    const j = await vraag("lees", { url: $("url").value }, e.submitter);
+    if (!j) return;
+    uit.replaceChildren(el("h2", j.vacature?.functie || j.titel || "Gelezen"));
+    uit.append(el("p", j.vacature ? regel(j.vacature) + (j.vacature.verlopen ? " · verlopen" : "") : "Geen vaste vacaturegegevens op deze pagina, wel de tekst.", "zacht"), el("pre", j.tekst));
+  };
+  $("zoek").onsubmit = async (e) => {
+    e.preventDefault();
+    const j = await vraag("zoek", { functie: $("functie").value, plaats: $("plaats").value }, e.submitter);
+    if (!j) return;
+    uit.replaceChildren(el("h2", !j.bijgewerkt ? "De lijst is nog leeg" : j.gevonden === 1 ? "1 vacature" : j.gevonden + " vacatures"));
+    if (!j.bijgewerkt) uit.append(el("p", "Laat eerst de vacatures verzamelen.", "zacht"));
+    for (const v of j.vacatures) { const a = el("article"), h = el("h3"); h.append(link(v.url, v.functie)); a.append(h, el("p", regel(v), "zacht"), el("div", v.kort)); uit.append(a); }
+  };
+</script>
+</body>
+</html>
