@@ -22,7 +22,7 @@ Lukt iets niet, dan krijg je `{ "ok": false, "code": "...", "fout": "..." }`. De
 - `data/bronnen.json`: de jobpagina's die gelezen worden. Een bedrijf toevoegen is één regel.
 - `data/vacatures.json`: het resultaat, waar `/api/zoek` in zoekt.
 
-De lijst vernieuwen doe je op GitHub onder Actions > Vacatures verzamelen > Run workflow, of op je eigen computer met `npm run verzamel`. Per vacature bewaren we de gegevens, een stukje van 300 tekens en de link. De volledige tekst wordt pas gelezen als iemand de vacature opent.
+De lijst vernieuwen doe je op GitHub onder Actions > Vacatures verzamelen > Run workflow, of op je eigen computer met `npm run verzamel`. Vacatures in het buitenland vallen weg. Staat er geen plaats bij een vacature, dan blijft `plaatsen` leeg en zegt `plaatsBedrijf` waar het bedrijf zit. Per vacature bewaren we de gegevens, een stukje van 300 tekens en de link. De volledige tekst wordt pas gelezen als iemand de vacature opent.
 
 ## Gebruiken in Kern
 

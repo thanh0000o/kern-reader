@@ -2,9 +2,10 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import http from "node:http";
 import zlib from "node:zlib";
-import { lees, links, site } from "../lib/lezer.js";
+import { lees, links, site, verwerkPagina } from "../lib/lezer.js";
+import { vindVacature } from "../lib/vacature.js";
 import { zoek, zonderDubbels } from "../lib/zoek.js";
-import { verzamel } from "../lib/verzamel.js";
+import { verzamel, naarRij } from "../lib/verzamel.js";
 import { controleerAdres, haalOp, isOpenbaarAdres } from "../lib/ophalen.js";
 import { controleerLijst, vergeetRobots } from "../lib/regels.js";
 import { maakHandler } from "../lib/api.js";
@@ -53,7 +54,7 @@ const code = (c) => (e) => e.code === c;
 test("leest alle velden van een vacature", async () => {
   const p = await lees(`${basis}/vacature/projectcoordinator-leuven-1001`, lokaal);
   const { beschrijving, ...v } = p.vacature;
-  assert.deepEqual(v, { functie: "Junior projectcoördinator", bedrijf: "Studio Voorbeeld", plaatsen: ["3000 Leuven"], thuiswerk: false, contract: ["voltijds"], loon: "2600 tot 3000 EUR per maand", geplaatst: "2026-12-01", deadline: "2099-01-31", verlopen: false });
+  assert.deepEqual(v, { functie: "Junior projectcoördinator", bedrijf: "Studio Voorbeeld", plaatsen: ["3000 Leuven"], landen: [], thuiswerk: false, contract: ["voltijds"], loon: "2600 tot 3000 EUR per maand", geplaatst: "2026-12-01", deadline: "2099-01-31", verlopen: false });
   assert.match(beschrijving, /- Planning opvolgen\n- Klanten spreken/);
   assert.match(p.tekst, /digitale projecten/);
   assert.doesNotMatch(p.tekst, /Cookiebeleid|Menu-item/);
@@ -106,7 +107,7 @@ test("verzamelt vacatures van een bron en zoekt erin", async () => {
   const lijst = await verzamel(bronnen, vorige, { ...lokaal, pauze: 0 });
   assert.deepEqual(lijst.vacatures.map((v) => v.functie).sort(), ["Bakker", "Junior projectcoördinator", "Oud", "Accountmanager"].sort());
   const eigen = lijst.vacatures.find((v) => v.functie === "Accountmanager");
-  assert.deepEqual([eigen.bedrijf, eigen.plaatsen], ["Studio", ["Leuven"]]);
+  assert.deepEqual([eigen.bedrijf, eigen.plaatsen, eigen.plaatsBedrijf], ["Studio", [], "Leuven"]);
   assert.ok(lijst.vacatures.every((v) => !("beschrijving" in v) && (v.kort || "").length <= 303));
   assert.deepEqual(lijst.bronnen.map((b) => b.status), ["site_weigert", "site_geblokkeerd", "ok"]);
   const functies = (vraag) => zoek(lijst, vraag).vacatures.map((v) => v.functie);
@@ -120,6 +121,41 @@ test("voegt dubbele vacatures samen", () => {
   const v = (url, functie, plaats) => ({ url, functie, bedrijf: "Interim X", plaatsen: [plaats] });
   const uit = zonderDubbels([v("a", "Project coördinator (m/v/x)", "3000 Leuven"), v("b", "Projectcoordinator", "Louvain"), v("c", "Projectcoördinator", "Gent")]);
   assert.deepEqual(uit.map((x) => [x.url, x.ookOp]), [["a", ["b"]], ["c", []]]);
+});
+
+// Nagebouwd naar wat we op 16 december 2026 op echte sites zagen.
+test("herkent functie, plaats en buitenland op sites zonder vaste gegevens", () => {
+  const rij = (slot, kop, boven, titel, bron = { naam: "Bluecrux", plaats: "Mechelen" }, extra = "") => naarRij(verwerkPagina(`<html lang="en"><head><title>${titel}</title><meta property="og:title" content="${bron.naam}"></head><body><nav>Belgium Germany Greece</nav><main><p>${boven}</p><h1>${kop}</h1><h2>About the role</h2><p>${lang}</p><p>${extra}</p><h2>About you</h2><p>${lang}</p><h2>Why join us?</h2><a href="/x">Apply</a></main><footer>Athens, Frankfurt, Vienna</footer></body></html>`, `https://voorbeeld.be/careers/${slot}`, true), bron, "2026-12-16");
+  const a = rij("data-engineer-5", "Data Engineer", "Country Belgium", "Bluecrux | Data Engineer");
+  assert.deepEqual([a.functie, a.plaatsen], ["Data Engineer", ["België"]]);
+  const b = rij("ai-engineer", "Datashift NV - AI Engineer", "", "Datashift NV - AI Engineer", { naam: "Datashift", plaats: "Mechelen" });
+  assert.deepEqual([b.functie, b.plaatsen, b.plaatsBedrijf], ["AI Engineer", [], "Mechelen"]);
+  assert.equal(rij("senior-dfir-gr", "Senior Incident Response", "Greece", "Senior Incident Response"), "buitenland");
+  assert.equal(rij("saigon", "Brand Designer", "", "Brand Designer | Base Design", { naam: "Base Design", plaats: "Brussel" }, "Location: On-site, Ho Chi Minh City"), "buitenland");
+  assert.deepEqual(rij("consultant", "Consultant", "", "Consultant", undefined, "A hybrid model in our Mechelen office.").plaatsen, ["Mechelen"]);
+});
+
+test("voegt één vacature met meerdere plaatsen samen en houdt een lijst apart", () => {
+  const adres = (stad, land = "BE") => ({ address: { addressLocality: stad, addressCountry: land } });
+  const van = (...j) => vindVacature(j);
+  assert.deepEqual(van(job({ jobLocation: adres("Leuven") }), job({ jobLocation: adres("Mechelen") })).plaatsen, ["Leuven", "Mechelen"]);
+  assert.equal(van(job(), job({ title: "Bakker" })), null);
+  assert.deepEqual(van(job({ employmentType: "FULLTIME_PERMANENT" })).contract, ["voltijds", "vast"]);
+  const naar = (v) => naarRij({ url: "https://x.be/jobs/a", vacature: v, tekst: lang, taal: "nl" }, { naam: "X" }, "nu");
+  assert.equal(naar(van(job({ jobLocation: adres("Tokyo", "JP") }))), "buitenland");
+  assert.equal(naar(van(job({ jobLocation: { address: "London, United Kingdom" } }))), "buitenland");
+  assert.equal(typeof naar(van(job({ jobLocation: [adres("Paris", "FR"), adres("Gent")] }))), "object");
+});
+
+test("zoekt precies genoeg", () => {
+  const v = (functie, plaatsen, meer = {}) => ({ url: functie, functie, bedrijf: "X", plaatsen, contract: [], kort: "", ...meer });
+  const lijst = { vacatures: [v("Business Analyst", ["2018 Antwerpen"]), v("Business Development Manager", ["Leuven"]), v("Junior Business & Technology Analyst", [], { plaatsBedrijf: "Leuven" }), v("Sales Representative", ["Leuven"], { kort: "international team" }), v("Business Analyst Intern", ["Brussels"], { contract: ["stage"] }), v("Verkoper", ["Regentschap"])] };
+  const f = (vraag) => zoek(lijst, vraag).vacatures.map((x) => x.functie);
+  assert.deepEqual(f({ functie: "business analyst", plaats: "Leuven" }), ["Junior Business & Technology Analyst"]);
+  assert.deepEqual(f({ functie: "stage" }), ["Business Analyst Intern"]);
+  assert.deepEqual(f({ functie: "stage", plaats: "Leuven" }), []);
+  assert.deepEqual(f({ plaats: "Bruxelles" }), ["Business Analyst Intern"]);
+  assert.deepEqual(f({ plaats: "Gent" }), []);
 });
 
 test("de API vraagt een sleutel", async () => {

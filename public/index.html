@@ -51,7 +51,7 @@
 <script>
   const $ = (id) => document.getElementById(id), uit = $("uit");
   const el = (naam, tekst, klas) => { const e = document.createElement(naam); if (tekst) e.textContent = tekst; if (klas) e.className = klas; return e; };
-  const regel = (v) => [v.bedrijf, (v.plaatsen || []).join(", "), (v.contract || []).join(", "), v.loon, v.deadline && "tot " + v.deadline].filter(Boolean).join(" · ");
+  const regel = (v) => [v.bedrijf, (v.plaatsen || []).join(", ") || (v.plaatsBedrijf ? "plaats niet vermeld, bedrijf zit in " + v.plaatsBedrijf : ""), (v.contract || []).join(", "), v.loon, v.deadline && "tot " + v.deadline].filter(Boolean).join(" · ");
   const link = (href, tekst) => { const a = el("a", tekst); if (/^https?:/.test(href)) a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };
   async function vraag(pad, body, knop) {
     uit.replaceChildren(el("p", "Even geduld...", "zacht")); knop.disabled = true;

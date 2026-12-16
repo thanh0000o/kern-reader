@@ -12,7 +12,7 @@
   { "naam": "Superellipse", "url": "https://superellipse.recruitee.com/", "plaats": "Mechelen" },
   { "naam": "Bluecrux", "url": "https://bluecrux.com/careers", "plaats": "Mechelen" },
   { "naam": "AXS Guard", "url": "https://www.axsguard.com/en_US/jobs", "plaats": "Mechelen" },
-  { "naam": "Datashift", "url": "https://datashift.recruitee.com/", "plaats": "Mechelen" },
+  { "naam": "Datashift", "url": "https://careers.datashift.eu/", "plaats": "Mechelen" },
   { "naam": "TBWA", "url": "https://tbwa.be/jobs/", "plaats": "Brussel" },
   { "naam": "iO", "url": "https://www.iodigital.com/en/careers", "plaats": "Brussel" },
   { "naam": "Superlinear", "url": "https://superlinear.eu/careers", "plaats": "Brussel" },
@@ -26,9 +26,7 @@
   { "naam": "Lovibond Drinks", "url": "https://www.lovibond-drinks.be/jobs/", "plaats": "Brussel" },
   { "naam": "Kanal", "url": "https://kanal.brussels/nl/jobs", "plaats": "Brussel" },
   { "naam": "Brussels Museums", "url": "https://www.brusselsmuseums.be/nl/jobs", "plaats": "Brussel" },
-  { "naam": "Promethea", "url": "https://www.promethea.be/nl/vacatures-en-stages/", "plaats": "Brussel" },
   { "naam": "DRIPL", "url": "https://www.drinkdripl.com/jobs/" },
-  { "naam": "Roularta", "url": "https://jobs.roularta.com/" },
-  { "naam": "In The Pocket", "url": "https://www.inthepocket.com/greenhouse-jobs/" },
+  { "naam": "Roularta", "url": "https://jobs.roularta.com/onze-jobs/" },
   { "naam": "Wieni", "url": "https://www.wieni.com/careers" }
 ]
