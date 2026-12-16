@@ -132,6 +132,10 @@ test("herkent functie, plaats en buitenland op sites zonder vaste gegevens", () 
   assert.equal(zoek({ vacatures: [a] }, { functie: "engineer", plaats: "Gent" }).gevonden, 0);
   const b = rij("ai-engineer", "Datashift NV - AI Engineer", "", "Datashift NV - AI Engineer", { naam: "Datashift", plaats: "Mechelen" });
   assert.deepEqual([b.functie, b.plaatsen, b.plaatsBedrijf], ["AI Engineer", [], "Mechelen"]);
+  const r = rij("operator-afwerking", "Operator Afwerking", "Jobs Operator Afwerking " + "Over ons en onze titels. ".repeat(12), "Operator Afwerking", { naam: "Roularta" });
+  assert.deepEqual(r.plaatsen, []);
+  const r2 = naarRij(verwerkPagina(`<title>Operator Afwerking</title><main><p>Operator Afwerking ${"Over ons en onze titels. ".repeat(12)}</p><h1>Operator Afwerking</h1><h3>contract onbepaalde duur - fulltime</h3><h3>Roeselare</h3><p>${lang}</p><a href="/x">Solliciteer nu</a></main>`, "https://x.be/vacature/operator-afwerking", true), { naam: "Roularta" }, "nu");
+  assert.deepEqual(r2.plaatsen, ["Roeselare"]);
   assert.equal(rij("senior-dfir-gr", "Senior Incident Response", "Greece", "Senior Incident Response"), "buitenland");
   assert.equal(rij("saigon", "Brand Designer", "", "Brand Designer | Base Design", { naam: "Base Design", plaats: "Brussel" }, "Location: On-site, Ho Chi Minh City"), "buitenland");
   assert.deepEqual(rij("consultant", "Consultant", "", "Consultant", undefined, "A hybrid model in our Mechelen office.").plaatsen, ["Mechelen"]);

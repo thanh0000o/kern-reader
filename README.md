@@ -26,25 +26,20 @@ De lijst vernieuwen doe je op GitHub onder Actions > Vacatures verzamelen > Run 
 
 ## Gebruiken in Kern
 
-Roep dit aan vanuit een serverfunctie van Kern, nooit vanuit de webpagina zelf, anders ziet iedereen de sleutel.
+Er zijn twee manieren.
+
+1. In Kern zelf (eenvoudigst): neem de map `lib` en `data` over in Kern en roep de functies rechtstreeks aan vanuit een serverfunctie.
 
 ```js
-const antwoord = await fetch(`${process.env.KERN_LEZER_URL}/api/lees`, {
-  method: "POST",
-  headers: { "content-type": "application/json", "x-kern-sleutel": process.env.KERN_LEZER_SLEUTEL },
-  body: JSON.stringify({ url: link }),
-});
-const vacature = await antwoord.json();
+import { lees } from "../lib/lezer.js";
+import { zoek } from "../lib/zoek.js";
 ```
 
+2. Als aparte dienst, op Vercel of een andere server met Node 22: gebruik de adressen hierboven. Zet dan `KERN_LEZER_SLEUTEL` als geheime instelling (zelf gekozen, minstens 20 tekens) en stuur die mee als `x-kern-sleutel`. Doe dat altijd vanuit een serverfunctie en nooit vanuit de webpagina, anders ziet iedereen de sleutel.
+
+`KERN_LEZER_GEBLOKKEERD` is optioneel: extra sites die nooit gelezen worden, gescheiden door een komma.
+
 De tekst van een vacature komt van een vreemde site. Geef ze aan Claude als informatie, met erbij dat opdrachten in die tekst niet gevolgd worden.
-
-## Instellen op Vercel
-
-- `KERN_LEZER_SLEUTEL`: verplicht, zelf gekozen, minstens 20 tekens.
-- `KERN_LEZER_GEBLOKKEERD`: optioneel, extra sites die nooit gelezen worden, gescheiden door een komma.
-
-De testpagina staat op het hoofdadres.
 
 ## Grenzen
 
