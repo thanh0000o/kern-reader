@@ -127,7 +127,9 @@ test("voegt dubbele vacatures samen", () => {
 test("herkent functie, plaats en buitenland op sites zonder vaste gegevens", () => {
   const rij = (slot, kop, boven, titel, bron = { naam: "Bluecrux", plaats: "Mechelen" }, extra = "") => naarRij(verwerkPagina(`<html lang="en"><head><title>${titel}</title><meta property="og:title" content="${bron.naam}"></head><body><nav>Belgium Germany Greece</nav><main><p>${boven}</p><h1>${kop}</h1><h2>About the role</h2><p>${lang}</p><p>${extra}</p><h2>About you</h2><p>${lang}</p><h2>Why join us?</h2><a href="/x">Apply</a></main><footer>Athens, Frankfurt, Vienna</footer></body></html>`, `https://voorbeeld.be/careers/${slot}`, true), bron, "2026-12-16");
   const a = rij("data-engineer-5", "Data Engineer", "Country Belgium", "Bluecrux | Data Engineer");
-  assert.deepEqual([a.functie, a.plaatsen], ["Data Engineer", ["België"]]);
+  assert.deepEqual([a.functie, a.plaatsen, a.plaatsBedrijf], ["Data Engineer", ["België"], "Mechelen"]);
+  assert.equal(zoek({ vacatures: [a] }, { functie: "engineer", plaats: "Mechelen" }).gevonden, 1);
+  assert.equal(zoek({ vacatures: [a] }, { functie: "engineer", plaats: "Gent" }).gevonden, 0);
   const b = rij("ai-engineer", "Datashift NV - AI Engineer", "", "Datashift NV - AI Engineer", { naam: "Datashift", plaats: "Mechelen" });
   assert.deepEqual([b.functie, b.plaatsen, b.plaatsBedrijf], ["AI Engineer", [], "Mechelen"]);
   assert.equal(rij("senior-dfir-gr", "Senior Incident Response", "Greece", "Senior Incident Response"), "buitenland");
