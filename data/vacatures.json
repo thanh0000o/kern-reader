@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T21:28:53.271Z",
+ "bijgewerkt": "2026-12-16T21:32:32.669Z",
  "vacatures": [
   {
    "url": "https://jobs.apptweak.com/o/backend-developer-aso-squad",
@@ -19,7 +19,7 @@
    "taal": "en",
    "kort": "We're looking for a motivated Back End Developer to join our team as we continue to scale. 🚀 You'll be responsible for helping us to bring AppTweak to the next level! For that, you will work in a multi-skilled team responsible for part of the AppTweak tool and infrastructure. You will take care of...",
    "bron": "AppTweak",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://jobs.apptweak.com/o/business-analyst-intern-3",
@@ -39,7 +39,7 @@
    "taal": "en",
    "kort": "We’re looking for a motivated student who wants to join our Revenue Operations team as a Business Analyst Intern. As Business Analyst Intern, you'll act as a supportive layer across every part of Business Operations - Sales, Marketing, Customer Success, and Finance. You'll help keep our business...",
    "bron": "AppTweak",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://jobs.apptweak.com/o/fullstack-engineer-apple-ads",
@@ -59,7 +59,7 @@
    "taal": "en",
    "kort": "We're looking for a Fullstack Engineer with a solid frontend background to join our team as we continue to scale. You'll help build the product mobile marketers use to run and optimise their Apple Ads campaigns, with a focus on the interfaces our customers rely on every day. The squad is growing...",
    "bron": "AppTweak",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://jobs.apptweak.com/o/fullstack-engineer-aso-squad",
@@ -79,7 +79,7 @@
    "taal": "en",
    "kort": "AppTweak is growing, and we are looking for a Fullstack Engineer with a strong frontend background to join the ASO Squad. ASO is the heart of AppTweak: the product mobile marketers open every day to track and improve their apps’ visibility and conversion on the App Store and Google Play. More than...",
    "bron": "AppTweak",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://jobs.apptweak.com/o/security-compliance-specialist",
@@ -99,7 +99,25 @@
    "taal": "en",
    "kort": "AppTweak is ISO 27001 certified, and our customers increasingly expect clear, reliable answers on how we protect their data. Maintaining this level of trust is no longer a side activity: it requires dedicated ownership, rigour, and continuity throughout the year, not only in the weeks before an...",
    "bron": "AppTweak",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://www.axsguard.com/jobs/it-support-specialist-124",
+   "functie": "IT Support Specialist",
+   "bedrijf": "AXS Guard",
+   "plaatsen": [
+    "België"
+   ],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": "Mechelen",
+   "taal": "nl",
+   "kort": "Contract Employee Ervaringsgebied Locatie Approach Cyber - Belgium Our IT team is growing ! Approach Cyber is a trusted cyber resilience partner supporting organisations across Belgium and Switzerland. With more than 25 years of experience, over 100 experts, and 1000+ happy clients, we help...",
+   "bron": "AXS Guard",
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.axsguard.com/jobs/linux-system-engineer-125",
@@ -113,11 +131,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "nl",
    "kort": "Contract Employee Ervaringsgebied Junior - Medior Locatie Approach Cyber - Belgium Engineer secure systems that matter Join our Delivery and Customer Service team as a Linux System Engineer and help customers resolve complex technical issues while strengthening and optimising their security. You...",
    "bron": "AXS Guard",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/senior-client-manager-supply-chain-transformations-1",
@@ -131,11 +149,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description As an Account Manager, you’ll focus on developing and expanding client relationships over time. You’ll work closely with our consulting delivery teams to drive impact and grow accounts...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/ai-data-scientist",
@@ -149,11 +167,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description About the role Country Belgium Expertise Technology & AI Apply here Bluecrux is moving fast on AI, and this role is where data science meets real supply chain problems. As AI & Data...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/anaplan-solution-architect-10",
@@ -167,11 +185,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description We’re seeking an experienced Anaplan Solution Architect to work closely with our clients, helping them navigate supply chain transformations and implement advanced planning systems like...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/data-engineer-5",
@@ -185,11 +203,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description As a Data Engineer, you play a pivotal role in bridging the gap between business and technology, ensuring the seamless integration of our Axon™ software into our clients' tech...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/freelance-supply-chain-planning-transformation-manager-german-speaking",
@@ -203,11 +221,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description As a Supply Chain Planning Transformation Manager, you will work with Bluecrux’ Anaplan practice to lead planning transformation projects for German-speaking clients. You will bring...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/software-engineer-4",
@@ -221,11 +239,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "About the role Join our Axon engineering team and help build the analytical backbone of our Digital Twin SaaS platform. You'll work alongside experienced engineers and grow your skills while building a product that makes a difference. A background in Computer Science, Software Engineering, or a...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/junior-supply-chain-consultant-september-2027",
@@ -239,11 +257,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description Kickstart your consulting career! Country Belgium Expertise Supply Chain Consulting Apply here About the role Join our Supply Chain Bootcamp in September and build a strong foundation...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/logistics-operations-consulting-manager-3",
@@ -257,11 +275,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description As a Logistics Operations Consulting Manager within our Supply Chain Operations practice, you help organizations translate their logistics and supply chain ambitions into practical,...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/logistics-operations-consulting-manager-fr-1",
@@ -275,11 +293,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description En tant que Manager au sein de notre équipe Logistics Operations, vous accompagnez les organisations dans la transformation de leurs ambitions supply chain en améliorations concrètes,...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/manager-supply-chain-operations-strategy-innovation-1",
@@ -293,11 +311,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description Help shape what comes next for supply chain operations. Country Belgium Expertise Supply Chain Consulting Apply here About the role As a Manager Supply Chain Operations Strategy &...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/sap-scm-solution-architect-1",
@@ -311,11 +329,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description At Bluecrux, we’re redefining supply chains by combining expert consulting with cutting-edge technology. As SAP Solution Architect, you’ll play a crucial role in our SAP transformation...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/sap-supply-chain-transformation-manager",
@@ -329,11 +347,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description At Bluecrux, we combine supply chain consulting with technology expertise to help clients transform their operations. As an SAP Supply Chain Transformation Manager, you combine solution...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/senior-manager-logistics-consulting-life-science-3",
@@ -347,11 +365,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description As a Senior Manager, you help clients improve the way they design, organize and run their supply chains, with a clear focus on logistics. You bring clarity to complex problems, guide...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/senior-omp-solution-consultant-1",
@@ -365,11 +383,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description As an OMP Solution Consultant, you will support international clients in transforming their end to end supply chain planning. You’ll work hands on on OMP implementations, helping design...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/software-engineer-5",
@@ -383,11 +401,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "About the role Join our Axon engineering team and help build the analytical backbone of our Digital Twin SaaS platform. You'll work alongside experienced engineers and grow your skills while building a product that makes a difference. A background in Computer Science, Software Engineering, or a...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/supply-chain-analytics-consultant-6",
@@ -401,11 +419,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description As we grow, we're excited to invite a skilled Supply Chain Analytics Consultant to join our Axon™ delivery team. In this role, you will work closely with customers and be a key...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://bluecrux.com/careers/supply-chain-solution-manager-1",
@@ -419,11 +437,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Mechelen",
    "taal": "en",
    "kort": "Helion Commercial Supply Planning For Biotech Organizations Discover Helion Back to careers Careers ↷ Description As we grow, we're excited to invite a skilled Solution Manager to join our Axon™ Solutions team. In this role, you will work closely with both our customers and our internal teams to...",
    "bron": "Bluecrux",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/netc-software-engineer",
@@ -443,7 +461,7 @@
    "taal": "en",
    "kort": "Craftzing is looking for a (freelance) senior .NET/C software engineer to build and launch digital platforms. About the job Craftzing is looking for a senior (.NET/C) software engineer to build and launch digital platforms. Someone who likes a complex challenge, talk to business about technical...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/digital-strategist-business-architect",
@@ -463,7 +481,7 @@
    "taal": "nl",
    "kort": "Craftzing is looking for a (Digital) Strategist / Business Architect: a business designer who defines the future direction organizations take with their experiences, through actionable strategies and tangible concepts. Someone who can get a room full of stakeholders aligned and turn ambiguity into...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/ai-transformation-lead",
@@ -483,7 +501,7 @@
    "taal": "en",
    "kort": "Craftzing is looking for an AI Transformation Lead who can get an organisation moving on AI, from the boardroom to the work floor. Someone who convinces C-level, owns the roadmap, and isn't afraid to roll up their sleeves for top-tier clients, such as Telenet, BNP, itsme®, and the Flemish...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/aiml-engineer",
@@ -504,7 +522,7 @@
    "taal": "en",
    "kort": "Craftzing and Sagacify are looking for an AI/ML Engineer who is as comfortable in a client workshop as in a codebase. Someone who does not see understanding a business problem and building the AI system that solves it as two separate jobs, but as two things that make each other better. Do you get...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/business-analyst",
@@ -525,7 +543,7 @@
    "taal": "nl",
    "kort": "We’re looking for a Business Analyst (medior/senior) to bridge client ambitions and digital solutions at Craftzing. Does that sound like you? Read on. About the job: As a Business Analyst at Craftzing, you'll be the strategic connector between client-business objectives and our digital delivery...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/business-project-manager",
@@ -545,7 +563,7 @@
    "taal": "en",
    "kort": "We’re looking for a seasoned business project manager to guide our teams in delivering impactful business solutions for top-tier clients such as Flemish Government, Proximus, BNP, and itsme®. Sounds like you? Keep on reading! What you'll do: - As a project manager, you will lead and manage the...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/data-solution-architect",
@@ -565,7 +583,7 @@
    "taal": "nl",
    "kort": "Craftzing is looking for a Data Solution Architect who can zoom out, stay vendor-agnostic, and make the right technical decisions in our clients' best interest. Someone who designs the data backbone of digital platforms for top-tier clients. Sounds like you? Keep on reading! About the job: As a...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/front-end-developer-freelance",
@@ -585,7 +603,7 @@
    "taal": "en",
    "kort": "Your components don't break. Neither do your standards. You know the feeling: a component you built two years ago still holds up in production, while the app around it has tripled in size. That's what we're after. We're looking for a freelance Front-end Developer who likes working in the Brussels...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/internship",
@@ -605,7 +623,7 @@
    "taal": "nl",
    "kort": "Are you eager to uncover the inner workings of a company? Are you excited about applying your expertise in digital strategy, UX, design, or development to real projects for our clients? Do you aspire to learn from seasoned professionals in your field? If so, keep reading! About the internship...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/ml-genai-team-lead-sagacify",
@@ -626,7 +644,7 @@
    "taal": "en",
    "kort": "Craftzing and Sagacify are looking for an ML & GenAI Team Lead who is as comfortable reviewing a pull request as coaching an engineer or running a client workshop. Someone who does not see building AI systems and growing the people who build them as a trade-off, but as two things that make each...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/project-manager-2",
@@ -646,7 +664,7 @@
    "taal": "en",
    "kort": "We’re looking for a seasoned program manager to guide top-tier clients such as Proximus, BNP, and itsme®. Sounds like you? Keep on reading! As a medior Program Manager, you are responsible for leading and delivering complex, strategic programs for one or more Craftzing customers. You will...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/quality-assurance-qa-test-engineer",
@@ -666,7 +684,7 @@
    "taal": "en",
    "kort": "Craftzing is looking for a QA & Test Engineer with a sharp eye for detail and a talent for automation. Someone who makes sure the digital products we build for top-tier clients hold up in the real world. Sounds like you? Keep on reading! About the job As a Test Engineer at Craftzing, you are the...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://craftzing.recruitee.com/o/solution-architect",
@@ -686,7 +704,7 @@
    "taal": "nl",
    "kort": "Craftzing is looking for a Solution Architect who can zoom out, stay vendor-agnostic, and make the right technical decisions in our clients' best interest. Someone who designs the technical backbone of digital platforms for top-tier clients. Sounds like you? Keep on reading! About the job: As a...",
    "bron": "Craftzing",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/ai-automation-consultant",
@@ -704,7 +722,7 @@
    "taal": "en",
    "kort": "About Datashift Datashift is a fast-growing consultancy team helping organizations turn data and AI into tangible business impact. We combine strategy, data and technology to solve real business challenges and guide our customers through their data and AI transformation journey. As AI adoption...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/ai-engineer",
@@ -724,7 +742,7 @@
    "taal": "en",
    "kort": "Job description Are you a versatile AI Engineer who uses technology as a means to solve real business problems? Do you enjoy challenging assumptions, uncovering the true needs behind a client’s request, and developing tailored AI solutions that make a lasting impact? Do you want to strengthen and...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/ai-governance-consultant",
@@ -742,7 +760,7 @@
    "taal": "en",
    "kort": "Job description Do you see the added value of artificial intelligence solutions in day to day life? And are you attracted by the idea to help clients progressing in this field in an ethical and responsible way? Let’s further discuss this over a cup of coffee! Joining Datashift means being part of a...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/ai-governance-engineer",
@@ -762,7 +780,7 @@
    "taal": "en",
    "kort": "Job description Data governance is changing fast. AI opens up many new possibilities for problems that have always been hard, from understanding the data landscape to making data easier to find, trust and use. In this role you help clients make governance work in modern data and AI environments....",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/ai-safety-value-consultant",
@@ -782,7 +800,7 @@
    "taal": "en",
    "kort": "Job description AI is moving from isolated experiments to something organisations have to run at scale: more use cases, more teams, more exposure. As AI becomes embedded in business processes and decision making, the stakes grow. Most organisations aren't equipped to manage the risks that come with...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/ai-transformation-lead",
@@ -802,7 +820,7 @@
    "taal": "en",
    "kort": "Job description AI is everywhere. What matters now is where it actually makes a difference. We are looking for a AI Transformation Lead who starts from business problems and turns them into concrete initiatives. You analyze processes, decide where AI adds value, and make sure those ideas get...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/ai-value-consultant",
@@ -822,7 +840,7 @@
    "taal": "en",
    "kort": "Job description AI is moving from isolated experiments to something organisations have to run at scale: more use cases, more teams, more exposure. Most companies aren't set up for it. They lack the operating model, the guardrails and the shared language to adopt AI responsibly and actually capture...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/analytics-engineer",
@@ -842,7 +860,7 @@
    "taal": "en",
    "kort": "Job description At Datashift, we’re looking for a senior Analytics Engineer. As an Analytics Engineer, you transform raw, messy data into clean, tested, trusted datasets that drive business decisions and create real value. You work at the intersection of software engineering and business...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/analytics-lead",
@@ -860,7 +878,7 @@
    "taal": "en",
    "kort": "Job description At Datashift, we cultivate a culture that values authenticity, innovation, and impactful work. We are a tight-knit crew of no-nonsense consultants who believe in excellence, maintain a sense of humor, and are committed to making a difference. We are currently seeking a hands-on...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/aws-data-platform-engineer",
@@ -878,7 +896,7 @@
    "taal": "en",
    "kort": "Job description As an AWS Data Platform Engineer, you will do much more than build data pipelines. You will help shape and evolve the AWS platform that powers data solutions, taking ownership from infrastructure and CI/CD to monitoring, security, and scalability. Acting as a Platform Engineer will...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/azure-data-architect",
@@ -896,7 +914,7 @@
    "taal": "en",
    "kort": "Job description Datashift is a fast-growing consultancy team focused on delivering solutions that answer business questions with data and facts. For one of our fastest-growing practices, we are seeking a skilled Azure Data Architect. Do you have at least 6 years of experience? Do you excel at...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/analytics-manager-2",
@@ -914,7 +932,7 @@
    "taal": "en",
    "kort": "Job description Are you a data professional with a passion for business intelligence and reporting? Do you thrive on leading teams, building client relationships, and driving real impact through data? Then this role might be your next big step. At Datashift, we’re looking for a BI Manager to lead...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/business-technology-analyst-start-in-september-2027",
@@ -932,7 +950,7 @@
    "taal": "en",
    "kort": "Job description Will you graduate next year and are you interested in data and AI? You are not afraid to be challenged intellectually and personally? If so, send us your CV and we’ll contact you for an interview and a cup of coffee. Your responsibilities - Bridge the gap between business &...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-ai-compliance-consultant",
@@ -950,7 +968,7 @@
    "taal": "en",
    "kort": "Job description Your role We are looking for a Data & AI Compliance Consultant who can help organizations navigate the evolving regulatory landscape around data, privacy and artificial intelligence, translating complex requirements into practical, workable solutions. You'll operate at the...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-ai-program-manager",
@@ -970,7 +988,7 @@
    "taal": "en",
    "kort": "Job description At Datashift, we believe that data and AI only create value when they lead to tangible business outcomes. That’s why we help organizations not only define their Data & AI strategy, but also successfully implement, adopt, and embed it throughout their business. The Data & AI Strategy...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-ai-strategy-lead",
@@ -988,7 +1006,7 @@
    "taal": "en",
    "kort": "Job description Demand for data & AI projects is growing fast. To keep up, we are looking for a Strategy Lead – Data & AI to lead engagements, accounts and teams. You take Data & AI engagements from strategy through implementation and make sure clients get real, measurable value out of data and AI....",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-engineer-2",
@@ -1006,7 +1024,7 @@
    "taal": "en",
    "kort": "- Case Studies - About - - Mechelen Job description Datashift is a fast-growing consultancy team with a focus on delivering solutions that answer business questions with data and facts. For one of our fastest growing practices, we are looking for a skilled Data Engineer. Do you have at least 3 to 6...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-governance-consultant",
@@ -1026,7 +1044,7 @@
    "taal": "en",
    "kort": "Job description Datashift is a very fast growing consultancy team with a focus on delivering solutions that answer business questions with data and facts. For one of our fastest growing practices, we are looking for a skilled Data Governance Consultant. As a Data Governance Consultant, you will...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-governance-consultant-5",
@@ -1044,7 +1062,7 @@
    "taal": "en",
    "kort": "Job description Your role Do you enjoy turning complex data challenges into practical solutions that make a lasting impact? At Datatrust Associates, we are looking for an experienced Data Governance Consultant who wants to broaden their expertise across industries, tackle complex regulatory and...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-governance-engineer",
@@ -1062,7 +1080,7 @@
    "taal": "en",
    "kort": "Job description Have you graduated with a master’s degree, already 3 to 5 years of experience in data governance and/or data management and are you eager to have an everlasting impact on clients? Do you want to build and grow a Data Governance team? Let's connect! Your responsibilities - Support...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-governance-specialist-1",
@@ -1080,7 +1098,7 @@
    "taal": "en",
    "kort": "Job description Your role We are looking for an experienced Data Governance Specialist with proven consulting experience across different industries, including the banking sector, and a strong understanding of regulatory frameworks such as BCBS239/RDARR. Key Responsibilities - Develop and implement...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-insights-analyst",
@@ -1098,7 +1116,7 @@
    "taal": "en",
    "kort": "Job description To further strengthen our Modern Data Platform Practice, we are currently looking for a skilled Data Insights Analyst. Do you enjoy bridging the gap between business and data? Are you passionate about turning data into actionable insights and helping stakeholders make better...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-product-analyst",
@@ -1117,7 +1135,7 @@
    "taal": "en",
    "kort": "Job description Are you passionate about driving value from data and turning it into actionable insights? Join our dynamic data consulting team as a Data Product Analyst, where you will manage data as a product for clients across a wide range of industries. Acting as the bridge between business...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-product-analyst-2",
@@ -1135,7 +1153,7 @@
    "taal": "en",
    "kort": "Job description Are you passionate about driving value from data and turning it into actionable insights? Join our dynamic data consulting team as a Senior Functional Data Analyst, where you will manage data needs for our clients across various industries. This role acts as a liaison between...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-quality-analyst",
@@ -1153,7 +1171,7 @@
    "taal": "en",
    "kort": "Job description Introduction For one of our fast growing practices, we are looking for a Data Quality Analyst. If the following questions spark your curiosity, this role might be exactly what you’re looking for: - How do you define “good data quality” when working with unstructured data such as...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-quality-consultant",
@@ -1172,7 +1190,7 @@
    "taal": "en",
    "kort": "Job description Introduction For one of our fastest growing practices we are looking for a Data Quality Assurance Specialist. Do you have 3 to 5 years of experience of which at least 2 to 3 years in the field of data analysis and/or data quality? And the prospect of helping to grow a company that...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/bi-analytics-manager-2",
@@ -1190,7 +1208,7 @@
    "taal": "en",
    "kort": "Job description Are you passionate about data science, machine learning and advanced analytics? Do you have the leadership skills to guide a team and the strategic mindset to help clients unlock the full potential of their data? Then this role is for you. At Datashift, we’re looking for a Data...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-strategist",
@@ -1208,7 +1226,7 @@
    "taal": "en",
    "kort": "Job description At Datashift we believe in the power of data, analytics and AI to solve the complex challenges in today's industries. As a Data Strategist you set the direction: where data and AI will create value, what has to be built first, and how the organisation must be set up to keep it...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/founding-sales",
@@ -1228,7 +1246,7 @@
    "taal": "en",
    "kort": "Job description Enada.ai is a startup within the Datashift group. We believe ideas are cheap and building is fast, but traction is everything. We take new propositions from intake to closed deal: AI-first where possible, with people where it matters. We're in private beta, running on Datashift's...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/genbi-manager",
@@ -1246,7 +1264,7 @@
    "taal": "en",
    "kort": "Job description Are you a data professional with a strong vision for the future of analytics? Do you get energy from building capabilities, guiding teams and shaping nextgeneration analytical solutions powered by semantic modelling and modern data engineering? Then this might be your next career...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/gen-ai-engineer",
@@ -1266,7 +1284,7 @@
    "taal": "en",
    "kort": "Job description We are looking for a Generative AI Engineer (GenAI) to strengthen our Artificial Intelligence team at Datashift. In this role you'll build GenAI applications that solve real business problems and take these applications from prototype all the way to production, deploying them...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/junior-ai-consultant-start-in-september-2027",
@@ -1286,7 +1304,7 @@
    "taal": "en",
    "kort": "Job description Will you graduate in 2026 and do you want to build real-life AI solutions? At Datashift you join a hands-on team that uses data, machine learning and generative AI to solve concrete business problems. Your responsibilities - Translate business questions into concrete AI use cases...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/junior-data-ai-strategy-analyst-start-in-september-2027",
@@ -1306,7 +1324,7 @@
    "taal": "en",
    "kort": "Job description Are you about to graduate with a master’s degree and eager to kick-start your career in strategy, data and AI? Do you enjoy solving complex problems, turning insights into clear recommendations, and challenging the status quo with analytical thinking? If so, we’d love to meet you....",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/junior-data-engineer-start-in-september-2027",
@@ -1324,7 +1342,7 @@
    "taal": "en",
    "kort": "Job description Will you graduate next year and are you interested in starting your career in a Data Engeering role? Then we are delighted to receive your personal application and we’ll contact you for an interview and a (virtual) cup of coffee. Your responsibilities - Develop your skills to build...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-governance-consultant-2-3",
@@ -1342,7 +1360,7 @@
    "taal": "en",
    "kort": "Job description Are you a recent graduate with a Master’s degree and 0 to 3 years of experience in data governance or data management? Are you eager to make a lasting impact on clients and help shape the future of data governance? Do you want to be part of building a high-performing Data Governance...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-governance-consultant-2-5",
@@ -1360,7 +1378,7 @@
    "taal": "en",
    "kort": "Job description At Datashift, we turn data into valuable insights. Within our rapidly growing Data Governance practice, we are looking for a Junior Solution Architect who is eager to grow into a key role in designing future-proof data governance solutions. Your Role As a Junior Solution Architect...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/office-assistant",
@@ -1380,7 +1398,7 @@
    "taal": "en",
    "kort": "Job description As Datashift grows, our offices in Mechelen, Leuven and Antwerp need someone who makes sure the day-to-day operations simply work: the fleet is sorted, new colleagues receive a warm welcome and get everything they need to hit the ground running, IT requests don't fall through the...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/power-bi-consultant",
@@ -1400,7 +1418,7 @@
    "taal": "en",
    "kort": "To further grow our Modern Data Platform Practice, we are currently looking for a skilled Power BI Consultant. Do you have at least 3 years of experience in designing and building data solutions with Power BI? You want to further develop your abilities & knowledge by working together with highly...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/product-owner-1",
@@ -1418,7 +1436,7 @@
    "taal": "en",
    "kort": "Job description At Datashift, we foster a culture that values authenticity, innovation, and impactful work. We are a close-knit team of no-nonsense consultants who believe in excellence, maintain a sense of humor, and are committed to making a difference To further grow our data governance...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/purview-consultant-1",
@@ -1436,7 +1454,7 @@
    "taal": "en",
    "kort": "Job description Datashift is a very fast growing consultancy team with a focus on delivering solutions that answer business questions with data and facts. For one of our fastest growing practices, we are looking for a skilled Purview Consultant. As a Purview Consultant, you will play a crucial role...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/data-scientist-2-3",
@@ -1454,7 +1472,7 @@
    "taal": "en",
    "kort": "Job description With the ever growing impact of AI solutions in business processes comes an equally important growing need for companies to manage risks and compliancy with AI governance frameworks in their use of AI. We are looking for a consultant who can guide clients towards safe, compliant and...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/senior-ai-engineer",
@@ -1474,7 +1492,7 @@
    "taal": "en",
    "kort": "Job description At Datashift, we’re looking for a Senior AI Engineer who excels in crafting challenging technical solutions that deliver business value. Do you build and leverage AI technologies as a means to solve real business problems? Do you have a proven track record of challenging assumptions...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/senior-data-ai-strategy-consultant",
@@ -1493,7 +1511,7 @@
    "taal": "en",
    "kort": "Job description Demand for our Data & AI strategy services is growing fast. To keep up, we are looking for senior consultants to join our team. As a Senior Strategy Consultant – Data & AI, you lead Data & AI engagements all the way from strategy to implementation, helping clients get real,...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/senior-data-protection-professional-1",
@@ -1511,7 +1529,7 @@
    "taal": "en",
    "kort": "Job description Your role We are seeking an experienced DPO/Privacy Expert with a strong background in Privacy and Data Protection. The successful candidate will support organizations in addressing their privacy, data protection, and compliance challenges while helping them prepare for new and...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/senior-data-quality-consultant",
@@ -1531,7 +1549,7 @@
    "taal": "en",
    "kort": "Job description For one of our fast growing practices, we are looking for a Senior Data Quality Consultant. Do you have 5 to 8+ years of experience in supporting data (quality) initiatives And acting as a trusted data advisor at our clients? And the prospect of helping to grow a company that...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/senior-genbi-consultant-1",
@@ -1549,7 +1567,7 @@
    "taal": "en",
    "kort": "Job description Do you believe the way people interact with data is about to change fundamentally? Do you get energy from building conversational analytics through semantic models that business users actually trust and use? Datashift is looking for a Senior GenBI Consultant to strengthen this...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/senior-manager-risk-data-reporting",
@@ -1567,7 +1585,7 @@
    "taal": "en",
    "kort": "Job description We are seeking an experienced Senior Manager with a strong background in Banking and/or Insurance, specializing in BCBS239 and RDARR (Risk Data Aggregation and Risk Reporting). The successful candidate will act as a trusted advisor to financial institutions, helping them understand,...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.datashift.eu/o/senior-recruiter",
@@ -1585,7 +1603,7 @@
    "taal": "en",
    "kort": "Datashift is growing fast. That’s why we’re looking for an experienced recruiter who does more than fill vacancies. We’re looking for someone who wants to actively help build our organization. Someone who sees recruitment as a strategic growth driver. Someone who gets energy from finding,...",
    "bron": "Datashift",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.drinkdripl.com/jobs/account-executive",
@@ -1603,7 +1621,7 @@
    "taal": "en",
    "kort": "What’s in it for you? - You will help build the customer base and sales organisation of an early-stage startup with global potential. - This goes hand in hand with a steep personal growth curve: in the short term, scaling the sales motion in current markets and, in the longer term, the opportunity...",
    "bron": "DRIPL",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.drinkdripl.com/jobs/demand-gen-marketeer",
@@ -1621,7 +1639,7 @@
    "taal": "en",
    "kort": "The job in short Dripl puts Refill Points in offices across Belgium and the Netherlands: healthy, functional drinks at the touch of a button, minus the plastic bottles and cans. As our Demand Gen Marketeer, your job is to run the engine that turns attention into pipeline: paid media, HubSpot,...",
    "bron": "DRIPL",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.drinkdripl.com/jobs/junior-videographer-student-freelance",
@@ -1639,7 +1657,7 @@
    "taal": "en",
    "kort": "Junior video creative · Brussels · Several days per month · Student job or freelance Camera in hand, story in mind? One day you’re filming behind the scenes at our office, a few days later you’re interviewing the people who drink Dripl at work every day, or capturing an office tour at some of the...",
    "bron": "DRIPL",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.iodigital.com/en-be/careers/medior-digitale-project-manager",
@@ -1660,7 +1678,7 @@
    "taal": "en",
    "kort": "Ready to take the lead on projects that make a real impact? From revamping the digital workflow for national newspapers to shaping a country's digital identity, you'll manage the kind of projects that matter. As a Medior Digital Project Manager at iO, you are the trusted link between our clients'...",
    "bron": "iO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.iodigital.com/en-be/careers/medior-digital-project-manager",
@@ -1681,7 +1699,7 @@
    "taal": "en",
    "kort": "Ready to take the lead on projects that make a real impact? From revamping the digital workflow for national newspapers to shaping a country's digital identity, you'll manage the kind of projects that matter. As a Medior Digital Project Manager at iO, you are the trusted link between our clients'...",
    "bron": "iO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.jobs.leexi.ai/en/jobs/account-manager-customer-success-9",
@@ -1699,7 +1717,7 @@
    "taal": "en",
    "kort": "Join Leexi You have already proven yourself in Customer Success or Account Management and you want to support major accounts in their adoption of AI? Leexi is hiring an Account Manager / Customer Success Manager in Brussels. Leexi is developing an AI suite for note-taking and conversational...",
    "bron": "Leexi",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.jobs.leexi.ai/en/jobs/business-development-representative-14",
@@ -1717,7 +1735,7 @@
    "taal": "en",
    "kort": "Entreprise : Leexi est un SaaS B2B AI Notetaker. Récompenses : - Meilleure entreprise d'IA en Belgique 2025 - Prix belge de l'innovation ISA 2025 - Prix de l'innovation \"l'étincelle d'Argent\" 2026 en France Certifications : - ISO 27001 - conformité au règlement européen sur l’IA (EU AI Act) -...",
    "bron": "Leexi",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.jobs.leexi.ai/en/jobs/junior-account-manager-customer-success-20",
@@ -1735,7 +1753,7 @@
    "taal": "en",
    "kort": "Join Leexi Are you looking to kick-start your career in Customer Success at the heart of AI, within a fast-growing scale-up? Leexi is recruiting a Junior Account Manager in Brussels. Leexi is developing an AI suite for note-taking and conversational intelligence for the B2B sector: recording,...",
    "bron": "Leexi",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.jobs.leexi.ai/en/jobs/product-designer-permanent-8",
@@ -1753,7 +1771,7 @@
    "taal": "en",
    "kort": "Join Leexi: Have you already proven yourself in product design? Do you want to be at the heart of the evolution of a future product? Are you comfortable working with AI? Leexi is hiring a Product Designer in Brussels. Leexi is developing an AI suite for note-taking and conversational intelligence...",
    "bron": "Leexi",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.jobs.leexi.ai/en/jobs/sales-account-executive-permanent-3",
@@ -1771,7 +1789,7 @@
    "taal": "en",
    "kort": "Join Leexi Do you want to help companies make the most of AI, within a fast-growing scale-up? Leexi is hiring an Account Executive in Brussels. Leexi is developing a B2B AI notetaker suite to enhance daily productivity. We are in full expansion in the European market. A few benchmarks: - Best AI...",
    "bron": "Leexi",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.jobs.leexi.ai/en/jobs/sales-development-representative-stage-6",
@@ -1789,7 +1807,7 @@
    "taal": "en",
    "kort": "Desired duration of 6 months - Start date: January 2027 Leexi in a few words: Leexi is a B2B conversational intelligence SaaS and an AI note-taking software. The tool has recently been awarded multiple times: best AI company in Belgium in 2025, Innovative Starters Awards 2025, and Silver Spark at...",
    "bron": "Leexi",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://luzmo.recruitee.com/o/sales-development-representative-3",
@@ -1809,7 +1827,7 @@
    "taal": "en",
    "kort": "Help shape the future of outbound at Luzmo Are you energized by starting conversations, opening doors, and speaking with businesses every day? Do you enjoy connecting with people, uncovering opportunities, and helping companies rethink how they use data? Then this might be the role for you. Who we...",
    "bron": "Luzmo",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/soe-junior-consultant-be",
@@ -1823,11 +1841,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium (Junior) Security Operations Engineering Consultant Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/chief-information-security-officer",
@@ -1841,11 +1859,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Chief Information Security Officer Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the mission: NVISO is...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/cyber-incident-manager",
@@ -1859,11 +1877,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Cyber Incident Manager Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the mission: NVISO is here to...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/cyber-strategy-architecture-internship-cyber-safe-behaviour",
@@ -1877,11 +1895,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Who are we? NVISO is a pure-play cyber security consulting firm: our team is composed of security professionals who each have their specific field of expertise, ranging from Information Security Governance, Risk & Compliance to Incident Response, Penetration Testing, CSIRT/SOC, Software Security,...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/cyber-strategy-and-architecture-manager-be",
@@ -1895,11 +1913,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Cyber Strategy & Architecture Manager Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the mission: NVISO...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/cybersecurity-project-manager-be",
@@ -1913,11 +1931,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Cybersecurity Project Manager Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the mission: NVISO is here...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/key-account-manager-benelux",
@@ -1931,11 +1949,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Key Account Manager BeNeLux We are hiring a Senior Key Account Manager to grow our footprint in the BeNeLux region through a 70% focus on winning net-new logos and 30% on strategically expanding a portfolio of named accounts. This is a quota-carrying, individual-contributor role for a...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/principal-cyber-strategy-architecture-consultant-be",
@@ -1949,11 +1967,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Principal Cyber Strategy & Architecture Consultant Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/innovation-product-manager",
@@ -1967,11 +1985,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Product Manager Who are we? NVISO is a pure-play cybersecurity consulting firm that helps organizations prevent, detect and respond to cyber threats. Our specialists bring expertise across information security governance, risk and compliance, incident response, penetration testing, software...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/senior-cyber-strategy-architecture-consultant-be",
@@ -1985,11 +2003,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Senior Cyber Strategy & Architecture Consultant Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/dfir_be",
@@ -2003,11 +2021,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Senior Incident Response Consultant Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the mission: NVISO is...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/senior-red-teamer-be",
@@ -2021,11 +2039,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Senior Red Teamer Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the mission: NVISO is here to protect...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/senior-security-operations-engineering-consultant_be",
@@ -2039,11 +2057,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Senior Security Operations Engineering Consultant Who are we? NVISO is a pure-play cybersecurity consulting firm that helps organizations prevent, detect and respond to cyber threats. Our specialists bring expertise across information security governance, risk and compliance, incident...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/senior-security-operations-engineering-manager-be-2",
@@ -2057,11 +2075,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Senior Security Operations Engineering Manager Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/senior-soc-architect-be",
@@ -2075,11 +2093,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Senior SOC Architect Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the mission: NVISO is here to protect...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/software-engineer-nviso-labs-be",
@@ -2093,11 +2111,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Software Engineer Who are we? The innovation mission of NVISO is to leverage technology as a pivotal enabler for pioneering cyber security services that have a positive impact on our customers, brand exposure, and bottom line. The Labs team collaborates with all business units by offering...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/solution-architecture-nviso-labs",
@@ -2111,11 +2129,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Solution Architect Who are we? The innovation mission of NVISO is to leverage technology as a pivotal enabler for pioneering cyber security services that have a positive impact on our customers, brand exposure and bottom-line. The Labs team collaborates with all business units by offering...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.nviso.eu/job/threat-intelligence-be",
@@ -2129,11 +2147,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Brussel",
    "taal": "en",
    "kort": "Belgium Threat Intelligence Consultant Are you already experienced in the world of security and would you like to develop yourself technically and in your career? At NVISO you have the opportunity and we look forward to getting to know you! Who are we? It all starts with the mission: NVISO is here...",
    "bron": "NVISO",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.panenco.com/careers/engineering-manager",
@@ -2147,11 +2165,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Leuven",
    "taal": "en",
    "kort": "Panenco is a boutique software studio in Belgium. We build next-gen B2B SaaS products and enterprise AI solutions, always with an entrepreneurial spirit. We're a small team of the best and brightest, looking for 10x people who love to tackle challenging problems. We give you significant ownership...",
    "bron": "Panenco",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.panenco.com/careers/growth-marketing-specialist",
@@ -2165,11 +2183,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Leuven",
    "taal": "en",
    "kort": "Panenco is a boutique software studio in Belgium and Ukraine. We build next-gen B2B SaaS products and enterprise AI solutions with an entrepreneurial spirit. We're a small team looking for high-impact people who love challenging problems, take ownership, and execute fast. About the role As a Growth...",
    "bron": "Panenco",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.panenco.com/careers/product-manager",
@@ -2183,11 +2201,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Leuven",
    "taal": "en",
    "kort": "Panenco is a boutique software studio in Belgium. We build next-gen B2B SaaS products and enterprise AI solutions, always with an entrepreneurial spirit. We're a small team of the best and brightest, looking for 10x people who love to tackle challenging problems. We give you significant ownership...",
    "bron": "Panenco",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.panenco.com/careers/software-engineer-fullstack-senior",
@@ -2201,11 +2219,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Leuven",
    "taal": "en",
    "kort": "Panenco is a boutique software studio in Belgium. We build next-gen B2B SaaS products and enterprise AI solutions, always with an entrepreneurial spirit. We're a small team of the best and brightest, looking for 10x people who love to tackle challenging problems. We give you significant ownership...",
    "bron": "Panenco",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.panenco.com/careers/software-engineer-fullstack",
@@ -2219,11 +2237,11 @@
    "loon": null,
    "geplaatst": null,
    "deadline": null,
-   "plaatsBedrijf": null,
+   "plaatsBedrijf": "Leuven",
    "taal": "en",
    "kort": "Panenco is a boutique software studio in Belgium. We build next-gen B2B SaaS products and enterprise AI solutions, always with an entrepreneurial spirit. We're a small team of the best and brightest, looking for 10x people who love to tackle challenging problems. We give you significant ownership...",
    "bron": "Panenco",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/account-manager-nl-and-fr",
@@ -2243,7 +2261,7 @@
    "taal": "en",
    "kort": "✔ Bridgebuilder✔ Client oriented ✔ Strong communicator In just five years, we’ve grown from an ambitious start-up to the fastest-growing Cybersecurity Awareness Platform in the world. Today, we protect over 1.5 million users across 5,000 organizations, together with 300+ partners worldwide. From 5...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/business-development-manager",
@@ -2263,7 +2281,7 @@
    "taal": "en",
    "kort": "Phished is a dynamic and innovative SaaS company operating at the intersection of technology and growth. We are proud to be the driving force behind a leading technology company, with ambitious plans to double its growth by 2024. As marketing-focused organisations, we recognise the pivotal role...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/chief-financial-officer-cfo",
@@ -2283,7 +2301,7 @@
    "taal": "nl",
    "kort": "✔ Analytische geest ✔ Sterk met cijfers ✔ Vertrouwenspersoon In slechts vijf jaar zijn we uitgegroeid van een ambitieuze start-up tot het snelst groeiende Cybersecurity Awareness Platform ter wereld. Vandaag beschermen we meer dan 1,5 miljoen gebruikers in 5.000 organisaties, samen met 300+...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/chief-people-officer",
@@ -2303,7 +2321,7 @@
    "taal": "en",
    "kort": "✔ Builder ✔ Doer ✔ Sparring partner In just five years, we’ve grown from an ambitious start-up into the fastest-growing Cybersecurity Awareness Platform in the world. Today we protect more than 1.5 million users in 5,000 organisations, together with 300+ partners worldwide. From 5 employees to an...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/content-marketeer",
@@ -2323,7 +2341,7 @@
    "taal": "en",
    "kort": "Phished helps organisations reduce human cyber risk. We combine AI-driven security awareness training with Zero-Trust email and browser protection. More than 7,500 organisations, 400 partners and 2 million users rely on us. Now we want to be in the media more often. When a major phishing wave or...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/experienced-product-engineer",
@@ -2343,7 +2361,7 @@
    "taal": "en",
    "kort": "✔ Coder✔ Creative ✔ Technical In just five years, we’ve grown from an ambitious start-up to the fastest-growing Cybersecurity Awareness Platform in the world. Today, we protect over 1.5 million users across 5,000 organizations, together with 300+ partners worldwide. From 5 employees to an...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/gl-accountant",
@@ -2363,7 +2381,7 @@
    "taal": "nl",
    "kort": "✔ Analytisch ✔ Cijfermatig ✔ Accountant In slechts vijf jaar zijn we uitgegroeid van een ambitieuze start-up tot het snelst groeiende Cybersecurity Awareness Platform ter wereld. Vandaag beschermen we meer dan 1,5 miljoen gebruikers in 5.000 organisaties, samen met 300+ partners wereldwijd. Van 5...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/key-account-manager",
@@ -2383,7 +2401,7 @@
    "taal": "en",
    "kort": "✔ Bridge builder ✔ Customer-focused ✔ Trusted advisor In just five years, we have grown from an ambitious start-up into the fastest-growing Cybersecurity Awareness Platform in the world. Today we protect more than 1.5 million users across 5,000 organisations, together with 300+ partners worldwide....",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/marketing-manager",
@@ -2403,7 +2421,7 @@
    "taal": "nl",
    "kort": "✔ Strateeg ✔ Leider ✔ Resultaatgericht In slechts vijf jaar zijn we uitgegroeid van een ambitieuze start-up tot het snelst groeiende Cybersecurity Awareness Platform ter wereld. Vandaag beschermen we meer dan 1,5 miljoen gebruikers in 5.000 organisaties, samen met 300+ partners wereldwijd. Van 5...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/partnership-manager-benelux",
@@ -2423,7 +2441,7 @@
    "taal": "en",
    "kort": "✔ Expert solution seller ✔ Customer oriented ✔ Strong communicator Phished is a fast-growing tech scale-up that helps organisations improve their cybersecurity. Using a unique, fully automated training platform, employees are trained to recognise and correctly deal with real cyber-attacks. This is...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://careers.phished.io/l/en/o/sales-development-representative",
@@ -2443,7 +2461,335 @@
    "taal": "en",
    "kort": "In just five years, we've grown from an ambitious start-up to the fastest-growing Cybersecurity Awareness Platform in the world. Today, we protect over 1.5 million users across 5,000 organizations, together with 300+ partners worldwide. From 5 employees to an international team of more than 70...",
    "bron": "Phished",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/account-manager-digital/",
+   "functie": "Account Manager Digital",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Digitale dealmaker met commerciële flair Ready to create media with impact? We innoveren elke dag in een digitale wereld waar sterke content en slimme advertenties samenkomen. Als Account Manager Digital vertaal jij de kracht van onze sterke merken naarlink online campagnes die...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/account-manager-regio-antwerpen/",
+   "functie": "Account Manager regio Antwerpen",
+   "bedrijf": "Roularta",
+   "plaatsen": [
+    "Antwerpen"
+   ],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Bruggenbouwer tussen klanten en de digitale toekomst. Dare it, share it! Bij RLM geloven we in jouw vermogen om niet alleen commerciële kansen te zien, maar ze ook om te zetten in duurzame samenwerkingen. Als accountmanager denk je in succesvolle oplossingen, samen met jouw partners...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/account-manager-regio-gent/",
+   "functie": "Account Manager Regio Gent",
+   "bedrijf": "Roularta",
+   "plaatsen": [
+    "Gent"
+   ],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Bruggenbouwer tussen klanten en de digitale toekomst. Dare it, share it! Bij RLM geloven we in jouw vermogen om niet alleen commerciële kansen te zien, maar ze ook om te zetten in duurzame samenwerkingen. Als accountmanager denk je in succesvolle oplossingen, samen met jouw partners...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/account-manager-sterck-by-trends-west-vlaanderen/",
+   "functie": "Account Manager Sterck by Trends West-Vlaanderen",
+   "bedrijf": "Roularta",
+   "plaatsen": [
+    "België"
+   ],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Geeft ondernemingen een boost! Ben jij een commerciële krak met een passie voor netwerken? Dan hebben we jou nodig! Als verantwoordelijke voor de commerciële uitbouw van onze klantenportefeuille in West-Vlaanderen, ben jij de spil die de commerciële doelstellingen van onze magazine...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/account-manager-trends-vlaams-brabant/",
+   "functie": "Account Manager Trends (Vlaams-Brabant)",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Jouw drive. Onze media-impact. Shape it, sell it! Je vertaalt de noden van ondernemers naar sterke campagnes en zorgt dat onze oplossingen écht impact maken. Jij bent het aanspreekpunt voor klanten en prospects in jouw regio en tilt hun communicatie naar een hoger niveau. Verkoop Je...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/account-manager-trends-z/",
+   "functie": "Account Manager Trends Z",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Jouw drive. Onze zakelijke impact. Shape it. Sell it. Grow it. Je vertaalt de noden van ondernemers en sectoren naar impactvolle TV-campagnes en crossmediale oplossingen. Je werkt hiervoor ook nauw samen met de crossmediale sector account. TV solutions verkoop Je beheert en...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/applicatie-expert-e-commerce/",
+   "functie": "Applicatie Expert E-Commerce",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie De drijvende kracht achter onze e-commerce platformen. Build it, optimize it! Als Application Expert binnen het Customer Lifecycle Team zorg jij ervoor dat onze e-commerce tools en platformen maximaal bijdragen aan de groei van onze digitale business. Je combineert technische...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/brand-manager/",
+   "functie": "Brand Manager",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Jij tilt Libelle, Libelle Lekker, Libelle Radio en Femmes d'Aujourd'hui naar een hoger niveau. Make it matter! Als Brand Manager ben je mee verantwoordelijk voor de groei en de toekomst van een aantal sterke mediamerken: Libelle, Libelle Lekker, Libelle Radio en Femmes d'Aujourd'hui....",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/customer-care-agent/",
+   "functie": "Customer Care Agent",
+   "bedrijf": "Roularta",
+   "plaatsen": [
+    "België"
+   ],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Jij zorgt voor een uitstekende klantenbeleving en tevreden lezers. Als Customer Care Agent ben jij het aanspreekpunt voor onze (potentiële) lezers en abonnees in België en Nederland. Je beantwoordt vragen over abonnementen, producten en diensten en zorgt voor een vlotte, persoonlijke...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/customer-service-medewerker-tbi/",
+   "functie": "Customer Service Medewerker TBI",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Jij zorgt ervoor dat klanten kunnen rekenen op een snelle, correcte en persoonlijke dienstverlening. Happy customers, lasting relationships. Als Customer Service Medewerker bij Trends Business Information ben jij het eerste aanspreekpunt voor onze klanten. Je luistert, denkt mee in...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/data-engineer/",
+   "functie": "Data Engineer",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Onmisbare schakel achter betrouwbare, schaalbare en toekomstgerichte data-oplossingen. Make it, Own it! Als Data Engineer zorg jij ervoor dat data op het juiste moment, op de juiste plaats en in de juiste vorm beschikbaar is voor rapportering, analyses en datagedreven besluitvorming....",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/digital-communicatie-officer/",
+   "functie": "Digital Communicatie Officer",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie E‑commerce, events & travel. Dream it? Team it! Als Digital Communicatie Expert E-commerce, events & travel maak je deel uit van het Line Extensions team. Line Extensions omvat alle extra producten, diensten en activiteiten die worden ontwikkeld vanuit een bestaand, sterk mediamerk,...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/drukker/",
+   "functie": "Drukker",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie expert in drukwerk dat blijft plakken, op papier én bij de lezer Tint it, print it! Jij stuurt de drukgroepen als een echte vakman aan en zorgt voor een feilloos, stabiel en topkwalitatief drukproces. Ready to roll met de top van de Belgische media? Regelen, afstellen, perfectioneren...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/head-of-business-intelligence-revenu-management/",
+   "functie": "Head of Business intelligence & revenu management",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie De drijvende kracht achter datagedreven commerciële groei. Als Head of BI & Revenue Management zorg jij ervoor dat data leidt tot betere commerciële en strategische beslissingen binnen Marketing & Revenue Management in België en Nederland. Je combineert Revenue Management, Business...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/operator-afwerking/",
+   "functie": "Operator Afwerking",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Gedreven machine-guru met een hart voor print Gather it, perfect it! Klaar om het hart van onze drukkerij te laten kloppen? Treed toe tot ons bruisende productieteam en maak de magie van onze drukkerij van dichtbij mee. Expert van de verzamelhechter Jij hebt de technische skills om...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/partnership-expert/",
+   "functie": "Partnership Expert",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Bouw mee aan strategische partnerships met impact Connect it, grow it! Als Expert Partnerships bouw je bruggen tussen Roularta, Mijn Magazines en sterke externe partners. Je vertaalt onze ambitieuze groeistrategie naar duurzame samenwerkingen die meerwaarde creëren voor zowel onze...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/partnership-manager-mijn-magazines/",
+   "functie": "Partnership Manager Mijn Magazines",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Slimme strateeg met neus voor partnerships. Innovate it, elevate it! Je bent de commerciële kracht achter de B2B-aanpak van Mijn Magazines. Samen met de Brand Manager bouw je doelgerichte partnertrajecten uit die niet alleen nieuwe leads genereren, maar ook abonnees aan ons binden én...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/project-manager/",
+   "functie": "Project Manager",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie De schakel tussen content, creatie en commercieel succes. Connect it, create it, elevate it! Als Project Manager van Roularta Brand Studio ben jij de verbindende kracht tussen interne (sales, redactie, creatie) en externe (klanten, partners) stakeholders. Vanaf de start ben je nauw...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/sector-account-manager/",
+   "functie": "Sector Account Manager",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Bouw relaties. Creëer impact. Realiseer groei. Analyze it. Advise it. Grow it! Als Sector Account Manager voor de sectoren IT, Telecom en Public Sector ben jij verantwoordelijk voor de verkoop van reclame-oplossingen binnen het volledige media-aanbod van Roularta Media. Connect...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
+  },
+  {
+   "url": "https://jobs.roularta.com/vacature/solution-architect/",
+   "functie": "Solution Architect",
+   "bedrijf": "Roularta",
+   "plaatsen": [],
+   "thuiswerk": false,
+   "contract": [],
+   "loon": null,
+   "geplaatst": null,
+   "deadline": null,
+   "plaatsBedrijf": null,
+   "taal": "nl",
+   "kort": "Over je missie Jouw architectuur maakt onze digitale transformatie mogelijk. Create it, Elevate it! Als Medior Solution Architect combineer je jouw technische ervaring met je eerste stappen in architectuur. Je helpt mee om ons solutionlandschap stap voor stap te vereenvoudigen, moderniseren en...",
+   "bron": "Roularta",
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://spott.io/jobs/account-executive-german-speaking",
@@ -2463,7 +2809,7 @@
    "taal": "en",
    "kort": "Own the full sales cycle for German-speaking recruitment agencies, from first demo to signed deal, and help build Spott's playbook in the DACH region.",
    "bron": "Spott",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://spott.io/jobs/account-executive-6",
@@ -2483,7 +2829,7 @@
    "taal": "en",
    "kort": "Own the full sales motion at Spott, the YC-backed AI-native recruitment platform. Bring our ATS & CRM to more agencies and help them close more placements.",
    "bron": "Spott",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://spott.io/jobs/business-development-representative-5",
@@ -2503,7 +2849,7 @@
    "taal": "en",
    "kort": "Own outbound for Benelux recruitment agencies: research, reach out, and book qualified meetings to fuel our sales pipeline.",
    "bron": "Spott",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://spott.io/jobs/business-development-representative-fr",
@@ -2523,7 +2869,7 @@
    "taal": "en",
    "kort": "Be the first voice French-speaking agencies hear from Spott, and the reason they want a demo.",
    "bron": "Spott",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://spott.io/jobs/customer-success",
@@ -2543,7 +2889,7 @@
    "taal": "en",
    "kort": "Own the success of our smaller accounts: get them live fast and help them get more out of Spott every month.",
    "bron": "Spott",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://spott.io/jobs/enterprise-account-executive",
@@ -2563,7 +2909,7 @@
    "taal": "en",
    "kort": "Own Spott's biggest agency deals in Benelux, managing complex, multi-stakeholder sales cycles to close contracts with 50+ user agencies.",
    "bron": "Spott",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://spott.io/jobs/software-engineer-backend-5",
@@ -2583,7 +2929,7 @@
    "taal": "en",
    "kort": "Every candidate, client, and placement runs through our backend. You'll ensure it delivers exactly what our customers need.",
    "bron": "Spott",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.wieni.com/careers/digital-project-manager",
@@ -2599,7 +2945,7 @@
    "taal": "en",
    "kort": "Full time, Remote position but with the ability to travel around Belgium, Employee Leuven, Antwerp or Ghent. YOUR ROLE Wieni designs and develops web applications that excel in performance and user-friendliness for partners such as Play Media, DNS Belgium, UZ Leuven, BRUZZ, ... We need a strong...",
    "bron": "Wieni",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   },
   {
    "url": "https://www.zenjoy.be/en/jobs/software-engineer",
@@ -2615,7 +2961,7 @@
    "taal": "en",
    "kort": "Are you the software engineer we're looking for? Do you have a passion for building scalable web applications with impact? Interested in DevOps? We are looking for an experienced software engineer to strengthen our team in Leuven. This job is perfect for me, because... - I am an experienced...",
    "bron": "Zenjoy",
-   "gezien": "2026-12-16T21:28:53.271Z"
+   "gezien": "2026-12-16T21:32:32.669Z"
   }
  ],
  "bronnen": [
@@ -2631,9 +2977,9 @@
    "naam": "AXS Guard",
    "status": "ok",
    "links": 5,
-   "vacatures": 1,
+   "vacatures": 2,
    "fouten": 0,
-   "geen_vacature": 4
+   "geen_vacature": 3
   },
   {
    "naam": "Base Design",
@@ -2779,9 +3125,9 @@
    "naam": "Roularta",
    "status": "ok",
    "links": 22,
-   "vacatures": 0,
+   "vacatures": 20,
    "fouten": 0,
-   "geen_vacature": 22
+   "geen_vacature": 2
   },
   {
    "naam": "Shown",
