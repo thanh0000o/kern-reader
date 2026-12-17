@@ -1,4 +1,4 @@
-// Zoekt nieuwe Belgische bedrijven met een open jobpagina:  npm run ontdek
+// Zoekt nieuwe Belgische werkgevers en hun jobpagina:  npm run ontdek
 import { readFileSync, writeFileSync } from "node:fs";
 import { ontdek } from "../lib/ontdek.js";
 
@@ -9,4 +9,4 @@ try { stand = JSON.parse(readFileSync(new URL("ontdekt.json", map), "utf8")); } 
 const uit = await ontdek(stand, bronnen);
 writeFileSync(new URL("ontdekt.json", map), JSON.stringify(uit.stand, null, 1) + "\n");
 console.log(uit.verslag);
-console.log(`${uit.stand.bronnen.length} bedrijven ontdekt in totaal.`);
+console.log(`${uit.stand.bronnen.length} werkgevers ontdekt in totaal.`);

@@ -77,6 +77,8 @@
     uit.replaceChildren(el("h2", !j.bijgewerkt ? "De lijst is nog leeg" : j.gevonden === 1 ? "1 vacature" : j.gevonden + " vacatures"));
     if (!j.bijgewerkt) uit.append(el("p", "Laat eerst de vacatures verzamelen.", "zacht"));
     for (const v of j.vacatures) { const a = el("article"), h = el("h3"); h.append(link(v.url, v.functie)); a.append(h, el("p", regel(v), "zacht"), el("div", v.kort)); uit.append(a); }
+    if (j.zelfKijken?.length) { uit.append(el("h2", "Kijk zelf even bij")); for (const b of j.zelfKijken) { const a = el("article"), h = el("h3"); h.append(link(b.url, b.naam)); a.append(h, el("div", b.melding)); uit.append(a); } }
+    if (j.zoekElders?.length) { const p = el("p", "Zoek hetzelfde op: "); j.zoekElders.forEach((z, i) => p.append(i ? ", " : "", link(z.url, z.naam))); uit.append(p); }
   };
 </script>
 </body>

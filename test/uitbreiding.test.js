@@ -4,9 +4,11 @@ import http from "node:http";
 import { lees, foto } from "../lib/lezer.js";
 import { openBrowser, vindChrome } from "../lib/browser.js";
 import { vindFeed, leesFeed } from "../lib/feeds.js";
-import { verzamel, vacatureLinks } from "../lib/verzamel.js";
+import { verzamel, vacatureLinks, naarRij } from "../lib/verzamel.js";
 import { ontdek } from "../lib/ontdek.js";
 import { werkBij, zoekBedrijven } from "../lib/databank.js";
+import { zelfKijken, zoekElders } from "../lib/zelfkijken.js";
+import { vindVacature } from "../lib/vacature.js";
 import { vergeetRobots } from "../lib/regels.js";
 
 const lang = "Je werkt samen met klanten, ontwerpers en ontwikkelaars aan digitale projecten. ".repeat(6);
@@ -45,15 +47,15 @@ const paginas = {
   "/weigert": (r) => { r.statusCode = 403; r.end("nee"); },
   "/api/offers/": json(offers),
   "/recruitee": (r) => r.end(`<p>${lang}</p><script src="https://cdn.recruitee.com/x.js"></script>`),
-  "/collinfo.json": json([{ id: "CC-TEST" }]),
+  "/start": (r) => r.end(`<nav><a href="/over">Over ons</a><a href="https://www.linkedin.com/company/x/jobs">Jobs</a><a href="/werken-bij-ons">Werken bij ons</a><a href="/nieuws/jobs-in-de-zorg">Nieuws over een heel lange titel met jobs in de zorg erin</a></nav><p>${lang}</p>`),
 };
 const server = http.createServer((q, r) => {
   const u = new URL(q.url, "http://x");
   bezoek.push(u.pathname);
   r.setHeader("content-type", "text/html; charset=utf-8");
-  if (u.pathname === "/CC-TEST-index") {
-    if (u.searchParams.has("showNumPages")) return r.end('{"pages": 1}');
-    return r.end([{ url: "https://zorg.recruitee.com/o/verpleegkundige-gent", languages: "nld" }, { url: "https://elders.recruitee.com/o/job", languages: "eng" }, { url: "https://leeg.recruitee.com/nl", languages: "nld" }, { url: "https://al.recruitee.com/o/job-leuven", languages: "nld" }].map((x) => JSON.stringify(x)).join("\n"));
+  if (u.pathname === "/sparql") {
+    const w = (naam, site, sector) => ({ naam: { value: naam }, site: { value: site }, plaats: { value: "Gent" }, sectoren: { value: sector || "" } });
+    return r.end(JSON.stringify({ results: { bindings: [w("Ziekenhuis Voorbeeld", `${basis}/start`, "gezondheidszorg"), w("Dicht NV", `${basis}/weigert`), w("Weg NV", `${basis}/bestaat-niet`), w("Al Gekend", "https://algekend.be"), w("Weg NV", `${basis}/dubbel`)] } }));
   }
   const p = paginas[u.pathname];
   if (!p) { r.statusCode = 404; return r.end("weg"); }
@@ -95,15 +97,32 @@ test("gebruikt de open lijst van een bedrijf en houdt België over", async () =>
   assert.equal(uit.bronnen[0].buitenland, 1);
 });
 
-test("ontdekt nieuwe Belgische bedrijven en onthoudt wie al bekeken is", async () => {
-  const opties = { ...lokaal, index: basis, pauze: 0, feedBasis: (n) => (n === "zorg" ? basis : `${basis}/leeg`) };
-  const een = await ontdek(undefined, [{ url: "https://al.recruitee.com/" }], opties);
-  assert.deepEqual(een.stand.bronnen.map((b) => [b.naam, b.url]), [["Zorg Voorbeeld", "https://zorg.recruitee.com/"]]);
-  assert.deepEqual(Object.keys(een.stand.bekeken).sort(), ["leeg", "zorg"]);
-  const twee = await ontdek(een.stand, [], opties);
-  assert.deepEqual(Object.keys(twee.stand.bekeken).sort(), ["al", "leeg", "zorg"]);
-  assert.equal(twee.stand.bronnen.length, 1);
-  assert.deepEqual(twee.verslag.nieuw, []);
+test("ontdekt werkgevers, ook wie ons weigert, en onthoudt wie al bekeken is", async () => {
+  const opties = { ...lokaal, wikidata: `${basis}/sparql`, pauze: 0 };
+  const een = await ontdek(undefined, [{ naam: "Al Gekend", url: "https://algekend.be/jobs" }], opties);
+  assert.deepEqual(een.stand.bronnen.map((b) => [b.naam, new URL(b.url).pathname, b.dicht || false]), [["Dicht NV", "/weigert", true], ["Ziekenhuis Voorbeeld", "/werken-bij-ons", false]]);
+  assert.deepEqual(een.stand.bronnen[1].sectoren, ["gezondheidszorg"]);
+  assert.deepEqual(een.verslag, { werkgevers: 4, bekeken: 3, jobpagina: 1, dicht: 1, zonder: 1 });
+  assert.equal((await ontdek(een.stand, [], opties)).verslag.bekeken, 1);
+});
+
+test("raadt aan om zelf te kijken als we niet kunnen lezen", () => {
+  const b = (naam, meer) => ({ naam, url: `https://${naam}.be`, plaatsen: ["Leuven"], sectoren: [], openVacatures: 0, status: "ok", ...meer });
+  const lijst = [b("zorg", { status: "niet_toegelaten", sectoren: ["gezondheidszorg"] }), b("stil", { sectoren: ["media"] }), b("echtleeg", { leesbaar: "leeg" }), b("werft", { openVacatures: 3 }), b("weg", { status: "niet_gevonden" }), b("ver", { plaatsen: ["Luik"], status: "site_weigert" })];
+  const n = (v) => zelfKijken(lijst, v).map((x) => x.naam);
+  assert.deepEqual(n({ plaats: "Louvain" }), ["zorg", "stil"]);
+  assert.deepEqual(n({ sector: "gezondheid" }), ["zorg"]);
+  assert.deepEqual(n({ plaats: "Liège" }), ["ver"]);
+  assert.match(zelfKijken(lijst, { sector: "zorg" })[0].melding, /Kijk zelf even/);
+  assert.equal(new URL(zoekElders({ functie: "kok & bakker", plaats: "Gent" })[1].url).searchParams.get("keywords"), "kok & bakker");
+  assert.deepEqual(zoekElders({}), []);
+});
+
+test("laat jobs in het buitenland uit een feed zonder land weg", () => {
+  const rij = (stad) => naarRij({ url: "https://x/1", uitFeed: true, tekst: lang, vacature: vindVacature([{ "@type": "JobPosting", title: "Engineer", description: lang, jobLocation: [{ address: { addressLocality: stad } }] }]) }, { naam: "X" }, "nu");
+  assert.equal(rij("Glasgow (UK)"), "buitenland");
+  assert.equal(rij("Springfield"), "buitenland");
+  assert.equal(typeof rij("Leuven (BE)"), "object");
 });
 
 test("houdt een databank bij van bedrijven en vroegere vacatures", () => {
