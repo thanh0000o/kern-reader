@@ -47,6 +47,8 @@ const paginas = {
   "/weigert": (r) => { r.statusCode = 403; r.end("nee"); },
   "/api/offers/": json(offers),
   "/recruitee": (r) => r.end(`<p>${lang}</p><script src="https://cdn.recruitee.com/x.js"></script>`),
+  "/werken-bij-ons": (r) => r.end(`<p>${lang}</p><a href="/jobs/elektricien">Elektricien</a>`),
+  "/jobs/elektricien": (r) => r.end(`<title>Elektricien</title><main><h1>Elektricien</h1><p>Locatie: Gent</p><h2>Jouw profiel</h2><p>${lang}</p><h2>Wij bieden</h2><p>Solliciteer nu.</p></main>`),
   "/start": (r) => r.end(`<nav><a href="/over">Over ons</a><a href="https://www.linkedin.com/company/x/jobs">Jobs</a><a href="/werken-bij-ons">Werken bij ons</a><a href="/nieuws/jobs-in-de-zorg">Nieuws over een heel lange titel met jobs in de zorg erin</a></nav><p>${lang}</p>`),
 };
 const server = http.createServer((q, r) => {
@@ -108,11 +110,12 @@ test("ontdekt werkgevers, ook wie ons weigert, en onthoudt wie al bekeken is", a
 
 test("raadt aan om zelf te kijken als we niet kunnen lezen", () => {
   const b = (naam, meer) => ({ naam, url: `https://${naam}.be`, plaatsen: ["Leuven"], sectoren: [], openVacatures: 0, status: "ok", ...meer });
-  const lijst = [b("zorg", { status: "niet_toegelaten", sectoren: ["gezondheidszorg"] }), b("stil", { sectoren: ["media"] }), b("echtleeg", { leesbaar: "leeg" }), b("werft", { openVacatures: 3 }), b("weg", { status: "niet_gevonden" }), b("ver", { plaatsen: ["Luik"], status: "site_weigert" })];
+  const lijst = [b("zorg", { status: "niet_toegelaten", sectoren: ["gezondheidszorg"] }), b("stil", { sectoren: ["media"] }), b("echtleeg", { leesbaar: "leeg" }), b("werft", { openVacatures: 3 }), b("weg", { status: "niet_gevonden" }), b("ver", { plaatsen: ["Luik"], sectoren: ["brouwerij"], status: "site_weigert" })];
   const n = (v) => zelfKijken(lijst, v).map((x) => x.naam);
-  assert.deepEqual(n({ plaats: "Louvain" }), ["zorg", "stil"]);
+  assert.deepEqual(n({ plaats: "Louvain" }), []);
+  assert.deepEqual(n({ functie: "Verpleegkundige", plaats: "Louvain" }), ["zorg"]);
   assert.deepEqual(n({ sector: "gezondheid" }), ["zorg"]);
-  assert.deepEqual(n({ plaats: "Liège" }), ["ver"]);
+  assert.deepEqual(n({ functie: "kok", plaats: "Liège" }), ["ver"]);
   assert.match(zelfKijken(lijst, { sector: "zorg" })[0].melding, /Kijk zelf even/);
   assert.equal(new URL(zoekElders({ functie: "kok & bakker", plaats: "Gent" })[1].url).searchParams.get("keywords"), "kok & bakker");
   assert.deepEqual(zoekElders({}), []);
@@ -167,6 +170,14 @@ test("de browser volgt dezelfde regels", chrome, async () => {
     await assert.rejects(streng.foto("http://localhost/"), code("verboden_adres"));
     assert.deepEqual(bezoek, []);
   } finally { await los.sluit(); await streng.sluit(); }
+});
+
+test("volgt één klik verder naar de echte lijst en laat rommel weg", async () => {
+  const uit = await verzamel([{ naam: "Ver", url: `${basis}/start` }], undefined, { ...lokaal, pauze: 0 });
+  assert.deepEqual(uit.vacatures.map((v) => v.functie), ["Elektricien"]);
+  const l = (h) => vacatureLinks(h, "https://x.be/careers");
+  assert.deepEqual(l('<a href="/careers/frequently-asked-questions">x</a><a href="/careers/available-jobs">x</a><a href="/careers/innovators-day">x</a>'), []);
+  assert.deepEqual(l('<a href="/jobs/detail?jobid=123&utm=1">x</a>'), ["https://x.be/jobs/detail?jobid=123&utm=1"]);
 });
 
 test("slaat pdf's over die geen vacature zijn", () => {
