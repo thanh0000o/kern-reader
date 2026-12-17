@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/kern-zon.png" alt="Kern: a coral sun drawn in crayon" width="220">
+  <img src="docs/kern-logo.png" alt="Kern: a coral sun over green hills, drawn in crayon" width="220">
 </p>
 
 <p align="center">
