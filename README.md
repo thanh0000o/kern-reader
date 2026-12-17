@@ -17,7 +17,7 @@
 
 ## English
 
-Kern-lezer ("Kern reader") reads job pages and turns them into clean, structured vacancies. It visits the career pages of a chosen set of companies, keeps the jobs based in Belgium and stores them in one searchable list. Kern uses that list to find vacancies for its users.
+Kern-lezer ("Kern reader") reads job pages and turns them into clean, structured vacancies. It visits the career pages of a chosen set of companies, keeps the jobs based in Belgium and stores them in one searchable list. It is built to supply Kern with vacancies for its users. The connection with Kern is still in development.
 
 It runs on its own code. There is no scraping subscription and no fee per search.
 
@@ -123,7 +123,7 @@ Call the API from a server only. A key used in the browser is visible to everyon
 
 ## Nederlands
 
-Kern-lezer leest jobpagina's en maakt er nette, gestructureerde vacatures van. Het bezoekt de jobpagina's van een gekozen reeks bedrijven, houdt de jobs in België over en bewaart ze in één doorzoekbare lijst. Kern gebruikt die lijst om vacatures te vinden voor zijn gebruikers.
+Kern-lezer leest jobpagina's en maakt er nette, gestructureerde vacatures van. Het bezoekt de jobpagina's van een gekozen reeks bedrijven, houdt de jobs in België over en bewaart ze in één doorzoekbare lijst. Het is gemaakt om Kern vacatures te leveren voor zijn gebruikers. De koppeling met Kern is nog in ontwikkeling.
 
 Het draait op eigen code. Er is geen scraping-abonnement en geen kost per zoekopdracht.
 
