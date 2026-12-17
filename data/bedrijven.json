@@ -2,15 +2,14 @@
  {
   "naam": "'t Grom",
   "url": "https://www.tgrom.be/vacatures",
-  "plaatsen": [
-   "Waver"
-  ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [
    "museum"
   ],
   "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -54,13 +53,13 @@
   "url": "https://accentjobs.be/nl/vacatures",
   "plaatsen": [
    "Roeselare",
-   "9220 Hamme",
-   "9700 Oudenaarde",
-   "9900 Eeklo",
-   "8501 Heule",
-   "2240 Zandhoven",
-   "9000 Gent",
-   "9200 Baasrode"
+   "3550 Heusden-Zolder",
+   "8470 Gistel",
+   "9880 Aalter",
+   "9050 Gentbrugge",
+   "9120 Kallo",
+   "8000 Brugge",
+   "2000 Antwerpen"
   ],
   "openVacatures": 21,
   "vroegereVacatures": 0,
@@ -183,17 +182,18 @@
   "naam": "Agristo",
   "url": "https://jobs.agristo.com/en",
   "plaatsen": [
-   "Wielsbeke"
+   "Wielsbeke",
+   "Wielsbeke Headquarters"
   ],
-  "openVacatures": 0,
+  "openVacatures": 3,
   "vroegereVacatures": 0,
   "sectoren": [
    "levensmiddelenindustrie"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "pagina",
+  "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Algemeen Ziekenhuis Jan Portaels",
@@ -258,8 +258,8 @@
   "plaatsen": [
    "Gent"
   ],
-  "openVacatures": 15,
-  "vroegereVacatures": 0,
+  "openVacatures": 8,
+  "vroegereVacatures": 7,
   "sectoren": [],
   "via": "pagina",
   "status": "ok",
@@ -305,8 +305,8 @@
    "District Antwerpen",
    "Antwerpen"
   ],
-  "openVacatures": 9,
-  "vroegereVacatures": 0,
+  "openVacatures": 5,
+  "vroegereVacatures": 4,
   "sectoren": [
    "instelling voor hoger onderwijs"
   ],
@@ -339,8 +339,8 @@
    "Brussel",
    "Brussels"
   ],
-  "openVacatures": 7,
-  "vroegereVacatures": 0,
+  "openVacatures": 5,
+  "vroegereVacatures": 2,
   "sectoren": [],
   "via": "recruitee",
   "status": "ok",
@@ -539,15 +539,14 @@
  {
   "naam": "AZ Sint-Lucas",
   "url": "https://www.stlucas.be/vacatures/?modal=1",
-  "plaatsen": [
-   "8310 Brugge"
-  ],
-  "openVacatures": 1,
+  "plaatsen": [],
+  "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
    "ziekenhuis"
   ],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -811,15 +810,14 @@
  {
   "naam": "BICS",
   "url": "https://jobs.proximus.com/be/en/proximus-global",
-  "plaatsen": [
-   "Brussel"
-  ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [
    "telecommunicatie"
   ],
   "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -844,8 +842,8 @@
   "plaatsen": [
    "Mechelen"
   ],
-  "openVacatures": 16,
-  "vroegereVacatures": 1,
+  "openVacatures": 15,
+  "vroegereVacatures": 2,
   "sectoren": [],
   "via": "pagina",
   "status": "ok",
@@ -897,13 +895,10 @@
    "2018 Antwerpen",
    "2200 Herentals",
    "2300 Turnhout",
-   "2340 Beerse",
-   "4700 Eupen",
-   "4960 Malmedy",
-   "4140 Sprimont"
+   "2340 Beerse"
   ],
-  "openVacatures": 9,
-  "vroegereVacatures": 0,
+  "openVacatures": 4,
+  "vroegereVacatures": 5,
   "sectoren": [],
   "via": "pagina",
   "status": "ok",
@@ -932,8 +927,8 @@
    "Bon Secours",
    "Leuven"
   ],
-  "openVacatures": 6,
-  "vroegereVacatures": 0,
+  "openVacatures": 5,
+  "vroegereVacatures": 1,
   "sectoren": [
    "brouwerijsector",
    "brouwerij"
@@ -1001,8 +996,8 @@
    "Bavikhove",
    "Antwerpen"
   ],
-  "openVacatures": 4,
-  "vroegereVacatures": 0,
+  "openVacatures": 3,
+  "vroegereVacatures": 1,
   "sectoren": [
    "brouwerijsector",
    "brouwerij"
@@ -1242,8 +1237,8 @@
    "Alken",
    "Mechelen"
   ],
-  "openVacatures": 8,
-  "vroegereVacatures": 0,
+  "openVacatures": 3,
+  "vroegereVacatures": 5,
   "sectoren": [
    "brouwerijsector",
    "brouwerij"
@@ -1538,15 +1533,13 @@
   "plaatsen": [
    "Leuven",
    "Antwerp",
-   "Antwerpen / Gent",
    "Antwerp / Ghent",
    "Woluwe",
-   "Antwerpen",
-   "Gent",
+   "Antwerpen / Gent",
    "Flexible"
   ],
-  "openVacatures": 13,
-  "vroegereVacatures": 1,
+  "openVacatures": 8,
+  "vroegereVacatures": 6,
   "sectoren": [
    "digitaal bureau",
    "software"
@@ -1579,8 +1572,8 @@
   "plaatsen": [
    "Mechelen"
   ],
-  "openVacatures": 4,
-  "vroegereVacatures": 0,
+  "openVacatures": 3,
+  "vroegereVacatures": 1,
   "sectoren": [
    "software"
   ],
@@ -1628,13 +1621,13 @@
   "url": "https://datashift.recruitee.com/",
   "plaatsen": [
    "Mechelen",
-   "antwerpen",
    "Mechelen/Leuven/Gent",
+   "antwerpen",
    "Antwerpen",
    "Leuven"
   ],
-  "openVacatures": 50,
-  "vroegereVacatures": 0,
+  "openVacatures": 20,
+  "vroegereVacatures": 30,
   "sectoren": [
    "data",
    "consultancy"
@@ -1914,8 +1907,8 @@
   "sectoren": [
    "voeding en drank"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "pagina",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -2461,8 +2454,8 @@
   "sectoren": [
    "non-profitorganisatie"
   ],
-  "via": "browser",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2506,15 +2499,14 @@
  {
   "naam": "Evangelische Theologische Faculteit Leuven",
   "url": "https://www.etf.edu/etf/organisatie/vacatures/",
-  "plaatsen": [
-   "Leuven"
-  ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [
    "universiteit"
   ],
   "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -2750,7 +2742,7 @@
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Geneeskundemuseum",
@@ -2933,8 +2925,8 @@
    "Gent, East Flanders, Belgium, Glasgow City, Scotland, United Kingdom, Leuven, Belgium, München, Bavaria, Germany",
    "Gent (BE)"
   ],
-  "openVacatures": 13,
-  "vroegereVacatures": 1,
+  "openVacatures": 8,
+  "vroegereVacatures": 6,
   "sectoren": [
    "software",
    "cybersecurity"
@@ -2981,8 +2973,8 @@
    "1340 Ottignies-Louvain-la-Neuve",
    "1050 Ixelles"
   ],
-  "openVacatures": 8,
-  "vroegereVacatures": 0,
+  "openVacatures": 7,
+  "vroegereVacatures": 1,
   "sectoren": [
    "instelling voor hoger onderwijs"
   ],
@@ -3274,8 +3266,8 @@
    "Gent",
    "Belgium"
   ],
-  "openVacatures": 21,
-  "vroegereVacatures": 0,
+  "openVacatures": 18,
+  "vroegereVacatures": 3,
   "sectoren": [
    "digitaal bureau",
    "software"
@@ -3291,10 +3283,11 @@
   "plaatsen": [
    "Zwijnaarde"
   ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -3400,14 +3393,14 @@
   "url": "https://www.iodigital.com/en/careers",
   "plaatsen": [
    "Brussel",
-   "Herentals",
-   "Gent",
    "Antwerpen",
+   "Herentals",
    "Bruxelles",
-   "Brussels"
+   "Brussels",
+   "Gent"
   ],
-  "openVacatures": 47,
-  "vroegereVacatures": 2,
+  "openVacatures": 22,
+  "vroegereVacatures": 27,
   "sectoren": [
    "digitaal bureau",
    "marketing"
@@ -3776,7 +3769,7 @@
   "sectoren": [
    "onderzoeksinstituut"
   ],
-  "via": "browser",
+  "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -3793,7 +3786,7 @@
    "universiteit"
   ],
   "via": null,
-  "status": "site_fout",
+  "status": "te_traag",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -3882,15 +3875,15 @@
   "plaatsen": [
    "Mechelen"
   ],
-  "openVacatures": 0,
+  "openVacatures": 2,
   "vroegereVacatures": 0,
   "sectoren": [
    "farmaceutische industrie"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "pagina",
+  "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Landbouwmuseum 'De Nostalgie'",
@@ -3983,15 +3976,15 @@
   "plaatsen": [
    "Raamsdonksveer"
   ],
-  "openVacatures": 0,
+  "openVacatures": 2,
   "vroegereVacatures": 0,
   "sectoren": [
    "detailhandel"
   ],
-  "via": "browser",
+  "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Leexi",
@@ -4027,12 +4020,13 @@
   "plaatsen": [
    "Meulebeke"
   ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [
    "textielindustrie"
   ],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -4210,9 +4204,8 @@
   "sectoren": [
    "levensmiddelenindustrie"
   ],
-  "via": "pagina",
-  "leesbaar": "leeg",
-  "status": "ok",
+  "via": null,
+  "status": "te_traag",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -4383,15 +4376,15 @@
   "naam": "Museum Plantin-Moretus",
   "url": "https://www.museumplantinmoretus.be/nl/werken-bij-het-museum-plantin-moretus",
   "plaatsen": [],
-  "openVacatures": 0,
+  "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [
    "museum"
   ],
-  "via": null,
-  "status": "te_traag",
+  "via": "pagina",
+  "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Museum van de Mijnwerkerswoning",
@@ -4481,9 +4474,8 @@
   "sectoren": [
    "overheidsagentschap"
   ],
-  "via": "pagina",
-  "leesbaar": "leeg",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -4553,8 +4545,8 @@
   "plaatsen": [
    "Brussel"
   ],
-  "openVacatures": 18,
-  "vroegereVacatures": 0,
+  "openVacatures": 16,
+  "vroegereVacatures": 2,
   "sectoren": [
    "cybersecurity"
   ],
@@ -4633,8 +4625,8 @@
    "Brussel",
    "Brussels, Belgium"
   ],
-  "openVacatures": 4,
-  "vroegereVacatures": 0,
+  "openVacatures": 3,
+  "vroegereVacatures": 1,
   "sectoren": [
    "reclame",
    "marketing"
@@ -4889,8 +4881,8 @@
   "plaatsen": [
    "Leuven"
   ],
-  "openVacatures": 12,
-  "vroegereVacatures": 11,
+  "openVacatures": 7,
+  "vroegereVacatures": 16,
   "sectoren": [
    "software",
    "cybersecurity"
@@ -4925,7 +4917,8 @@
   "sectoren": [
    "recreatieparkindustrie"
   ],
-  "via": "browser",
+  "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -4971,8 +4964,8 @@
    "Leuven",
    "Leuven Hybrid"
   ],
-  "openVacatures": 5,
-  "vroegereVacatures": 0,
+  "openVacatures": 4,
+  "vroegereVacatures": 1,
   "sectoren": [
    "software"
   ],
@@ -5127,8 +5120,9 @@
   "sectoren": [
    "onderzoeksinstituut"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -5236,7 +5230,8 @@
   "naam": "RTL Belgium",
   "url": "https://jobs.rtlbelgium.be/careers/home",
   "plaatsen": [
-   "Schaarbeek"
+   "Schaarbeek",
+   "Brussel"
   ],
   "openVacatures": 4,
   "vroegereVacatures": 0,
@@ -5270,8 +5265,8 @@
   "sectoren": [
    "museum"
   ],
-  "via": null,
-  "status": "te_traag",
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -5282,8 +5277,8 @@
    "Mechelen",
    "Antwerp"
   ],
-  "openVacatures": 7,
-  "vroegereVacatures": 0,
+  "openVacatures": 5,
+  "vroegereVacatures": 2,
   "sectoren": [
    "software"
   ],
@@ -5331,8 +5326,8 @@
    "Brussel",
    "Brussels"
   ],
-  "openVacatures": 7,
-  "vroegereVacatures": 0,
+  "openVacatures": 2,
+  "vroegereVacatures": 5,
   "sectoren": [
    "consultancy"
   ],
@@ -5512,13 +5507,14 @@
   "plaatsen": [
    "Haarlem"
   ],
-  "openVacatures": 3,
-  "vroegereVacatures": 0,
+  "openVacatures": 0,
+  "vroegereVacatures": 3,
   "sectoren": [
    "detailhandel",
    "winkelketen"
   ],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -5575,8 +5571,8 @@
    "Mouscron",
    "Kerksken"
   ],
-  "openVacatures": 18,
-  "vroegereVacatures": 0,
+  "openVacatures": 11,
+  "vroegereVacatures": 8,
   "sectoren": [],
   "via": "pagina",
   "status": "ok",
@@ -5883,8 +5879,8 @@
    "Spotz-On",
    "2627 Schelle"
   ],
-  "openVacatures": 7,
-  "vroegereVacatures": 0,
+  "openVacatures": 6,
+  "vroegereVacatures": 1,
   "sectoren": [
    "entertainmentindustrie"
   ],
@@ -5928,8 +5924,8 @@
   "plaatsen": [
    "Brussel"
   ],
-  "openVacatures": 5,
-  "vroegereVacatures": 0,
+  "openVacatures": 4,
+  "vroegereVacatures": 1,
   "sectoren": [],
   "via": "recruitee",
   "status": "ok",
@@ -6317,9 +6313,8 @@
   "sectoren": [
    "universiteit"
   ],
-  "via": "pagina",
-  "leesbaar": "leeg",
-  "status": "ok",
+  "via": null,
+  "status": "te_traag",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -6574,7 +6569,7 @@
    "Speur- en ontwikkelingswerk op biotechnologisch gebied",
    "Overig speur- en ontwikkelingswerk op natuurwetenschappelijk gebied"
   ],
-  "via": "browser",
+  "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -6629,12 +6624,13 @@
   "plaatsen": [
    "Lebbeke"
   ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [
    "levensmiddelenindustrie"
   ],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
