@@ -134,7 +134,7 @@ test("herkent functie, plaats en buitenland op sites zonder vaste gegevens", () 
   assert.deepEqual([b.functie, b.plaatsen, b.plaatsBedrijf], ["AI Engineer", [], "Mechelen"]);
   const r = rij("operator-afwerking", "Operator Afwerking", "Jobs Operator Afwerking " + "Over ons en onze titels. ".repeat(12), "Operator Afwerking", { naam: "Roularta" });
   assert.deepEqual(r.plaatsen, []);
-  const r2 = naarRij(verwerkPagina(`<title>Operator Afwerking</title><main><p>Operator Afwerking ${"Over ons en onze titels. ".repeat(12)}</p><h1>Operator Afwerking</h1><h3>contract onbepaalde duur - fulltime</h3><h3>Roeselare</h3><p>${lang}</p><a href="/x">Solliciteer nu</a></main>`, "https://x.be/vacature/operator-afwerking", true), { naam: "Roularta" }, "nu");
+  const r2 = naarRij(verwerkPagina(`<title>Operator Afwerking</title><main><p>Operator Afwerking ${"Over ons en onze titels. ".repeat(12)}</p><h1>Operator Afwerking</h1><h3>contract onbepaalde duur - fulltime</h3><h3>Roeselare</h3><p>${lang}</p><a href="/x">Solliciteer nu</a></main>`, "https://x.be/vacature/operator-afwerking", true), { naam: "Roularta" }, "2026-12-16");
   assert.deepEqual(r2.plaatsen, ["Roeselare"]);
   assert.equal(rij("senior-dfir-gr", "Senior Incident Response", "Greece", "Senior Incident Response"), "buitenland");
   assert.equal(rij("saigon", "Brand Designer", "", "Brand Designer | Base Design", { naam: "Base Design", plaats: "Brussel" }, "Location: On-site, Ho Chi Minh City"), "buitenland");
@@ -147,7 +147,7 @@ test("voegt één vacature met meerdere plaatsen samen en houdt een lijst apart"
   assert.deepEqual(van(job({ jobLocation: adres("Leuven") }), job({ jobLocation: adres("Mechelen") })).plaatsen, ["Leuven", "Mechelen"]);
   assert.equal(van(job(), job({ title: "Bakker" })), null);
   assert.deepEqual(van(job({ employmentType: "FULLTIME_PERMANENT" })).contract, ["voltijds", "vast"]);
-  const naar = (v) => naarRij({ url: "https://x.be/jobs/a", vacature: v, tekst: lang, taal: "nl" }, { naam: "X" }, "nu");
+  const naar = (v) => naarRij({ url: "https://x.be/jobs/a", vacature: v, tekst: lang, taal: "nl" }, { naam: "X" }, "2026-12-16");
   assert.equal(naar(van(job({ jobLocation: adres("Tokyo", "JP") }))), "buitenland");
   assert.equal(naar(van(job({ jobLocation: { address: "London, United Kingdom" } }))), "buitenland");
   assert.equal(typeof naar(van(job({ jobLocation: [adres("Paris", "FR"), adres("Gent")] }))), "object");
