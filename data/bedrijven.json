@@ -43,8 +43,8 @@
   "sectoren": [
    "biotechnologie"
   ],
-  "via": "pagina",
-  "status": "ok",
+  "via": null,
+  "status": "te_traag",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -54,12 +54,12 @@
   "plaatsen": [
    "Roeselare",
    "3550 Heusden-Zolder",
-   "8470 Gistel",
-   "9880 Aalter",
-   "9050 Gentbrugge",
-   "9120 Kallo",
-   "8000 Brugge",
-   "2000 Antwerpen"
+   "9810 Nazareth-De Pinte",
+   "2550 Kontich",
+   "2000 Antwerpen",
+   "8020 Oostkamp",
+   "9810 Eke",
+   "3830 Wellen"
   ],
   "openVacatures": 21,
   "vroegereVacatures": 0,
@@ -185,8 +185,8 @@
    "Wielsbeke",
    "Wielsbeke Headquarters"
   ],
-  "openVacatures": 2,
-  "vroegereVacatures": 1,
+  "openVacatures": 3,
+  "vroegereVacatures": 0,
   "sectoren": [
    "levensmiddelenindustrie"
   ],
@@ -258,8 +258,8 @@
   "plaatsen": [
    "Gent"
   ],
-  "openVacatures": 7,
-  "vroegereVacatures": 8,
+  "openVacatures": 8,
+  "vroegereVacatures": 7,
   "sectoren": [],
   "via": "pagina",
   "status": "ok",
@@ -1829,14 +1829,13 @@
   "plaatsen": [
    "Gent"
   ],
-  "openVacatures": 0,
+  "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [],
-  "via": "pagina",
-  "leesbaar": "leeg",
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Dhollandia",
@@ -2146,8 +2145,8 @@
   "sectoren": [
    "verzekering"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "pagina",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -2733,12 +2732,13 @@
   "naam": "Gemeentelijk Museum Gevaert-Minne",
   "url": "https://www.sint-martens-latem.be/vacatures",
   "plaatsen": [],
-  "openVacatures": 1,
+  "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
    "museum"
   ],
   "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -2830,8 +2830,8 @@
   "sectoren": [
    "non-profitorganisatie"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -3082,8 +3082,9 @@
   "sectoren": [
    "museum"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -3314,8 +3315,8 @@
   "plaatsen": [
    "Antwerpen"
   ],
-  "openVacatures": 5,
-  "vroegereVacatures": 1,
+  "openVacatures": 6,
+  "vroegereVacatures": 0,
   "sectoren": [
    "wetenschappelijk onderzoek",
    "onderzoeksinstituut"
@@ -3403,8 +3404,8 @@
    "digitaal bureau",
    "marketing"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "recruitee",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -3434,8 +3435,8 @@
   "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "pagina",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -4107,8 +4108,8 @@
   "sectoren": [
    "museum"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -4332,7 +4333,7 @@
   "naam": "Museum Gust De Smet",
   "url": "https://www.sint-martens-latem.be/vacatures",
   "plaatsen": [],
-  "openVacatures": 1,
+  "openVacatures": 2,
   "vroegereVacatures": 0,
   "sectoren": [
    "museum"
@@ -4456,7 +4457,7 @@
    "wetenschappelijk onderzoek",
    "onderzoeksinstituut"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -4473,9 +4474,8 @@
   "sectoren": [
    "overheidsagentschap"
   ],
-  "via": "pagina",
-  "leesbaar": "leeg",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -4612,7 +4612,7 @@
    "softwareindustrie",
    "softwarebedrijf"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -4686,9 +4686,8 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [],
-  "via": "browser",
-  "leesbaar": "leeg",
-  "status": "ok",
+  "via": null,
+  "status": "te_traag",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -5120,8 +5119,9 @@
   "sectoren": [
    "onderzoeksinstituut"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -5229,7 +5229,8 @@
   "naam": "RTL Belgium",
   "url": "https://jobs.rtlbelgium.be/careers/home",
   "plaatsen": [
-   "Schaarbeek"
+   "Schaarbeek",
+   "Brussel"
   ],
   "openVacatures": 4,
   "vroegereVacatures": 0,
@@ -5521,12 +5522,13 @@
   "naam": "Sint-Elisabethgasthuis",
   "url": "https://www.zas.be/jobs",
   "plaatsen": [],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [
    "ziekenhuis"
   ],
   "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -5567,11 +5569,11 @@
    "Mouscron",
    "Kerksken"
   ],
-  "openVacatures": 11,
-  "vroegereVacatures": 8,
+  "openVacatures": 12,
+  "vroegereVacatures": 7,
   "sectoren": [],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "pagina",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
