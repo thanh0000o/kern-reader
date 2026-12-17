@@ -115,6 +115,7 @@ test("raadt aan om zelf te kijken als we niet kunnen lezen", () => {
   assert.deepEqual(n({ plaats: "Louvain" }), []);
   assert.deepEqual(n({ functie: "Verpleegkundige", plaats: "Louvain" }), ["zorg"]);
   assert.deepEqual(n({ sector: "gezondheid" }), ["zorg"]);
+  assert.deepEqual(zelfKijken([b("azvoorbeeld", { sectoren: ["ziekenhuis"], status: "site_weigert" })], { sector: "gezondheidszorg" }).map((x) => x.naam), ["azvoorbeeld"]);
   assert.deepEqual(n({ functie: "kok", plaats: "Liège" }), ["ver"]);
   assert.match(zelfKijken(lijst, { sector: "zorg" })[0].melding, /Kijk zelf even/);
   assert.equal(new URL(zoekElders({ functie: "kok & bakker", plaats: "Gent" })[1].url).searchParams.get("keywords"), "kok & bakker");
