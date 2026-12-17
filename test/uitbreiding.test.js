@@ -91,6 +91,14 @@ test("leest een pdf en herkent er een vacature in", async () => {
   assert.equal(uit.bronnen[0].oude_pdf, 2);
 });
 
+test("vindt een goede titel voor een pdf", () => {
+  const rij = (naam, titels, tekst) => naarRij({ url: `https://x.be/uploads/${naam}.pdf`, vacature: null, taal: null, titels, tekst, inhoudTekst: tekst, pdf: { datum: "2026-12-01" } }, { naam: "Solidar", plaats: "Brussel" }, "2026-12-16").functie;
+  const rest = `${lang} Jouw profiel: nauwkeurig. Wij bieden: een contract. Solliciteer nu.`;
+  assert.equal(rij("job-ad_communications-and-membership-coordinator-kopie-1", ["Coordinator!"], `We zoeken een Communications and Membership\nCoordinator! ${rest}`), "Communications and Membership Coordinator");
+  assert.equal(rij("Vacature_Data_en_AI_analist", ["Vacature Data- en AI-analist"], `Vacature Data- en AI-analist ${rest}`), "Data- en AI-analist");
+  assert.equal(rij("vacature-bakker", ["Waarom kiezen voor X?", "Bakker"], `Bakker ${rest}`), "Bakker");
+});
+
 test("herkent wervingssystemen aan links, kaders en eigen domeinen", () => {
   const f = (html, url = "https://bedrijf.be/jobs", kaders) => vindFeed(html, url, kaders);
   assert.deepEqual(f('<a href="https://acme.recruitee.com/o/x">'), { soort: "recruitee", naam: "acme" });

@@ -42,8 +42,20 @@ flowchart LR
 1. **Discover.** It takes Belgian employers from Wikidata, an open database, and looks for the jobs link on their website.
 2. **Collect.** Many companies publish their jobs as an open feed (Recruitee, Greenhouse, Lever, Workable, Ashby or Breezy). If there is a feed, it reads that. Otherwise it follows the links on the career page, with a real browser when the page needs JavaScript.
 3. **Read.** Web pages and PDFs become clean text with the job title, company, location, contract, salary and deadline where the page states them.
-4. **Filter.** Jobs abroad and expired jobs are dropped. Search results merge duplicates.
-5. **Search.** Kern searches the stored list, so more users do not mean more visits to those websites.
+4. **Filter.** Jobs abroad and jobs that are no longer open are dropped. Search results merge duplicates.
+5. **Search.** Kern searches the stored list, then checks on the website whether the results it is about to show are still open.
+
+### Only open jobs
+
+Old postings often stay online for years, so a vacancy has to pass these checks:
+
+- The closing date has not passed. If there is no separate field for it, the date is read from the text in Dutch, French or English.
+- It was posted less than six months ago. Without a posting date, the age of the web page counts.
+- The page does not say that the job is filled or closed.
+- A PDF needs a recent date: a closing date, the date the file was made or the date in its address.
+- It is an actual job. Open applications and volunteer work are left out.
+
+Just before showing results, `/api/zoek` opens the vacancies on the original websites. If one is gone or redirects to the job overview, it is dropped. The field `nagekeken` is `true` when that check worked and `false` when the website did not let us check. The outcome is remembered for an hour. A vacancy that has not been seen for 31 days is no longer shown, so the list needs a refresh at least once a month.
 
 ### When a website cannot be read
 
@@ -88,7 +100,9 @@ const response = await fetch(`${process.env.KERN_LEZER_URL}/api/zoek`, {
       "bedrijf": "Example Studio",
       "plaatsen": ["Brussel"],
       "contract": ["voltijds", "vast"],
+      "geplaatst": "2026-12-01",
       "deadline": null,
+      "nagekeken": true,
       "url": "https://example.com/jobs/project-manager"
     }
   ]
@@ -171,8 +185,20 @@ flowchart LR
 1. **Ontdekken.** Het haalt Belgische werkgevers uit Wikidata, een open databank, en zoekt op hun website de link naar de jobs.
 2. **Verzamelen.** Veel bedrijven publiceren hun jobs als open lijst (Recruitee, Greenhouse, Lever, Workable, Ashby of Breezy). Is die er, dan leest het die. Anders volgt het de links op de jobpagina, met een echte browser als de pagina JavaScript nodig heeft.
 3. **Lezen.** Webpagina's en pdf's worden propere tekst, met functie, bedrijf, plaats, contract, loon en deadline als de pagina die vermeldt.
-4. **Filteren.** Jobs in het buitenland en verlopen jobs vallen weg. Zoekresultaten voegen dubbels samen.
-5. **Zoeken.** Kern zoekt in de bewaarde lijst. Meer gebruikers betekent dus niet meer bezoeken aan die websites.
+4. **Filteren.** Jobs in het buitenland en jobs die niet meer open staan vallen weg. Zoekresultaten voegen dubbels samen.
+5. **Zoeken.** Kern zoekt in de bewaarde lijst en kijkt daarna op de website zelf of de resultaten die het wil tonen nog open staan.
+
+### Alleen open jobs
+
+Oude vacatures blijven vaak jaren online staan. Daarom gelden deze regels:
+
+- De uiterste datum is niet voorbij. Is er geen apart veld voor, dan wordt de datum uit de tekst gehaald, in het Nederlands, Frans of Engels.
+- Ze is minder dan zes maanden geleden geplaatst. Zonder datum telt hoe oud de webpagina is.
+- De pagina zegt niet dat de job ingevuld of gesloten is.
+- Een pdf heeft een recente datum nodig: een uiterste datum, de dag waarop het bestand gemaakt is of de datum in het adres.
+- Het is een echte job. Open sollicitaties en vrijwilligerswerk tellen niet mee.
+
+Vlak voor het tonen opent `/api/zoek` de vacatures op de websites zelf. Is er een verdwenen of stuurt ze door naar het overzicht, dan valt ze weg. Het veld `nagekeken` is `true` als die controle gelukt is en `false` als de website ons niet liet kijken. De uitkomst wordt een uur onthouden. Een vacature die 31 dagen niet meer gezien is, wordt niet meer getoond. De lijst moet dus minstens één keer per maand vernieuwd worden.
 
 ### Als een website niet te lezen is
 

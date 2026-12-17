@@ -14,9 +14,11 @@ const vorige = lees("vacatures.json");
 let browser = null;
 try { browser = await openBrowser(); } catch (fout) { console.error("Browser start niet:", fout.message.split("\n")[0]); }
 console.log(browser ? "Browser staat klaar." : "Zonder browser: pagina's met JavaScript lukken niet.");
-let uit;
-try { uit = await verzamel(bronnen, vorige, { browser }); } finally { await browser?.sluit(); }
+let uit, verdwenen = [];
+try { uit = await verzamel(bronnen, vorige, { browser, verdwenen: (l) => { verdwenen = l; } }); } finally { await browser?.sluit(); }
 console.table(uit.bronnen);
+console.log(`Uit de lijst gehaald: ${verdwenen.length}`);
+for (const v of verdwenen) console.log(`- ${v.reden} | ${v.bron} | ${v.functie} | ${v.url}`);
 if (!uit.bronnen.some((b) => b.status === "ok")) {
   console.error("Geen enkele site was bereikbaar. De oude lijst blijft staan.");
   process.exitCode = 1;
