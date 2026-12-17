@@ -157,6 +157,10 @@ Call the API from a server only. A key used in the browser is visible to everyon
 | `data/bedrijven.json` | The employer database |
 | `data/archief.json` | Vacancies that have closed, kept for a year |
 
+### What comes next
+
+Kern Reader will collect vacancies once a day for all users together. The Kern coach will then pick the right ones for each person, based on their resume, interests and region. When a sector has too few jobs, employers from that sector will be added. The full plan is in [docs/plan.md](docs/plan.md) (Dutch).
+
 ### Current limits
 
 - It searches its own list and not the whole web.
@@ -263,6 +267,10 @@ Roep de API alleen vanaf een server aan. Een sleutel in de browser is voor ieder
 | `data/vacatures.json` | De open vacatures |
 | `data/bedrijven.json` | De databank met werkgevers |
 | `data/archief.json` | Vacatures die gesloten zijn, één jaar bewaard |
+
+### Wat nog komt
+
+Kern Reader zal één keer per dag vacatures ophalen voor alle gebruikers samen. De coach van Kern kiest daarna per persoon wat past, op basis van cv, interesses en regio. Heeft een sector te weinig jobs, dan komen er bedrijven uit die sector bij. Het volledige plan staat in [docs/plan.md](docs/plan.md).
 
 ### Huidige grenzen
 
