@@ -24,7 +24,7 @@ Stand op 17 december 2026: 426 bedrijven en 469 vacatures.
 | Pharma en biotech | 12 | 8 |
 | Hotels en horeca | 1 | 0 |
 
-Sectoren met veel kleine zaken, zoals horeca, hebben waarschijnlijk ook een API nodig, bijvoorbeeld die van VDAB.
+Daarom gaat Kern Reader samenwerken met API's voor vacatures, bijvoorbeeld die van VDAB. Dat is vooral nodig in sectoren met veel kleine zaken, zoals horeca. Vacatures uit een API komen in dezelfde vorm in de lijst als die van de jobpagina's, zodat Kern op één plek kan zoeken.
 
 ## Nog te beslissen
 

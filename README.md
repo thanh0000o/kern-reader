@@ -28,6 +28,25 @@ Kern Reader reads job pages and turns them into clean, structured vacancies. It 
 
 It runs on its own code. There is no scraping subscription and no fee per search.
 
+### The goal
+
+Kern is a job application coach for people looking for work in Belgium. Users talk with the coach about their experience, their interests and the kind of job they want. The coach should then be able to show them jobs that fit and that are open today. Someone who wants to work in pharma gets a different list from someone who wants to work in a hotel.
+
+Kern Reader is the part that finds those jobs. It already reads the career pages of employers. Later it will work together with vacancy APIs, such as the one from VDAB, the Flemish employment service. Employers' own websites show jobs that may not be on the large job boards, and the APIs add the many smaller employers that Kern Reader does not know yet. Kern then has one place to search, whatever the source.
+
+| Part | Status |
+| --- | --- |
+| Find Belgian employers and read their career pages | Working |
+| Filter out old, closed and foreign jobs | Working |
+| Check just before showing that a job is still open | Working |
+| Connect with Kern and its coach | Planned |
+| Choose jobs per person, based on resume, interests and region | Planned |
+| Add jobs from vacancy APIs | Planned |
+| Refresh the list every day | Planned |
+| Add employers in sectors users ask for | Planned |
+
+The full plan is in [docs/plan.md](docs/plan.md) (Dutch).
+
 ### How it works
 
 ```mermaid
@@ -157,10 +176,6 @@ Call the API from a server only. A key used in the browser is visible to everyon
 | `data/bedrijven.json` | The employer database |
 | `data/archief.json` | Vacancies that have closed, kept for a year |
 
-### What comes next
-
-Kern Reader will collect vacancies once a day for all users together. The Kern coach will then pick the right ones for each person, based on their resume, interests and region. When a sector has too few jobs, employers from that sector will be added. The full plan is in [docs/plan.md](docs/plan.md) (Dutch).
-
 ### Current limits
 
 - It searches its own list and not the whole web.
@@ -175,6 +190,25 @@ Kern Reader will collect vacancies once a day for all users together. The Kern c
 Kern Reader leest jobpagina's en maakt er nette, gestructureerde vacatures van. Het zoekt Belgische werkgevers, bezoekt hun jobpagina's, houdt de jobs in België over en bewaart ze in één doorzoekbare lijst. Wil een website niet gelezen worden, dan raadt het de werkzoekende aan om daar zelf te gaan kijken. Het is gemaakt om Kern vacatures te leveren voor zijn gebruikers. De koppeling met Kern is nog in ontwikkeling.
 
 Het draait op eigen code. Er is geen scraping-abonnement en geen kost per zoekopdracht.
+
+### De bedoeling
+
+Kern is een sollicitatiecoach voor mensen die werk zoeken in België. Gebruikers praten met de coach over hun ervaring, hun interesses en het soort job dat ze willen. Daarna moet de coach jobs kunnen tonen die bij hen passen en die vandaag open staan. Wie in pharma wil werken, krijgt een andere lijst dan wie in een hotel wil werken.
+
+Kern Reader is het deel dat die jobs vindt. Het leest nu al de jobpagina's van werkgevers. Later gaat het samenwerken met API's voor vacatures, zoals die van VDAB. Op de websites van werkgevers staan jobs die misschien niet op de grote jobsites staan, en de API's vullen aan met de vele kleinere werkgevers die Kern Reader nog niet kent. Zo kan Kern op één plek zoeken, van waar de vacature ook komt.
+
+| Onderdeel | Stand |
+| --- | --- |
+| Belgische werkgevers vinden en hun jobpagina's lezen | Werkt |
+| Oude, gesloten en buitenlandse jobs eruit halen | Werkt |
+| Vlak voor het tonen nakijken of een job nog open staat | Werkt |
+| Koppelen met Kern en de coach | Gepland |
+| Jobs kiezen per persoon, op basis van cv, interesses en regio | Gepland |
+| Jobs uit API's voor vacatures toevoegen | Gepland |
+| De lijst elke dag vernieuwen | Gepland |
+| Werkgevers toevoegen in sectoren waar gebruikers naar vragen | Gepland |
+
+Het volledige plan staat in [docs/plan.md](docs/plan.md).
 
 ### Hoe het werkt
 
@@ -267,10 +301,6 @@ Roep de API alleen vanaf een server aan. Een sleutel in de browser is voor ieder
 | `data/vacatures.json` | De open vacatures |
 | `data/bedrijven.json` | De databank met werkgevers |
 | `data/archief.json` | Vacatures die gesloten zijn, één jaar bewaard |
-
-### Wat nog komt
-
-Kern Reader zal één keer per dag vacatures ophalen voor alle gebruikers samen. De coach van Kern kiest daarna per persoon wat past, op basis van cv, interesses en regio. Heeft een sector te weinig jobs, dan komen er bedrijven uit die sector bij. Het volledige plan staat in [docs/plan.md](docs/plan.md).
 
 ### Huidige grenzen
 
