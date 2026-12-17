@@ -62,6 +62,7 @@ const paginas = {
   "/vacature/dicht-1237": (r) => r.end(`<h1>Bakker</h1><p>Deze vacature is helaas niet meer beschikbaar.</p><p>${lang}</p>`),
   "/storing-lijst": (r) => r.end(`<p>${lang}</p><a href="/jobs/elektricien">A</a><a href="/jobs/storing">B</a><a href="/jobs/verwijderd">C</a>`),
   "/jobs/storing": (r) => { r.statusCode = 503; r.end("even niet"); },
+  "/leeg": (r) => r.end(`<p>${lang}</p>`),
   "/start": (r) => r.end(`<nav><a href="/over">Over ons</a><a href="https://www.linkedin.com/company/x/jobs">Jobs</a><a href="/werken-bij-ons">Werken bij ons</a><a href="/nieuws/jobs-in-de-zorg">Nieuws over een heel lange titel met jobs in de zorg erin</a></nav><p>${lang}</p>`),
 };
 const server = http.createServer((q, r) => {
@@ -213,6 +214,8 @@ test("houdt een vacature een week bij als haar pagina even niet werkt", async ()
   const draai = async (dagen) => (await verzamel([{ naam: "X", url: `${basis}/storing-lijst` }], { vacatures: [rij("/jobs/storing", dagen), rij("/jobs/verwijderd", dagen)] }, { ...lokaal, pauze: 0 })).vacatures.map((v) => v.functie);
   assert.deepEqual(await draai(2), ["/jobs/storing", "Elektricien"]);
   assert.deepEqual(await draai(9), ["Elektricien"]);
+  const leeg = async (dagen) => (await verzamel([{ naam: "X", url: `${basis}/leeg` }], { vacatures: [rij("/jobs/a", dagen)] }, { ...lokaal, pauze: 0 })).vacatures.length;
+  assert.deepEqual([await leeg(2), await leeg(9)], [1, 0]);
 });
 
 test("kijkt vlak voor het tonen of een vacature nog open staat", async () => {
