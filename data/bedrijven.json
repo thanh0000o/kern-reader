@@ -1,1 +1,417 @@
-[]
+[
+ {
+  "naam": "AppTweak",
+  "url": "https://jobs.apptweak.com/",
+  "plaatsen": [
+   "Brussel",
+   "Brussels"
+  ],
+  "openVacatures": 5,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "AXS Guard",
+  "url": "https://www.axsguard.com/en_US/jobs",
+  "plaatsen": [
+   "Mechelen"
+  ],
+  "openVacatures": 2,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Base Design",
+  "url": "https://basedesign.com/jobs",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Bluecrux",
+  "url": "https://bluecrux.com/careers",
+  "plaatsen": [
+   "Mechelen"
+  ],
+  "openVacatures": 16,
+  "vroegereVacatures": 1,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Boondoggle",
+  "url": "https://www.boondoggle.eu/jobs",
+  "plaatsen": [
+   "Leuven"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brussels Museums",
+  "url": "https://www.brusselsmuseums.be/nl/jobs",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 2,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Craftzing",
+  "url": "https://craftzing.recruitee.com/",
+  "plaatsen": [
+   "Leuven",
+   "Antwerp",
+   "Antwerpen / Gent",
+   "Antwerp / Ghent",
+   "Woluwe",
+   "Antwerpen",
+   "Gent",
+   "Flexible"
+  ],
+  "openVacatures": 13,
+  "vroegereVacatures": 1,
+  "via": "recruitee",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Datashift",
+  "url": "https://careers.datashift.eu/",
+  "plaatsen": [
+   "Mechelen",
+   "Antwerpen",
+   "Leuven",
+   "Gent"
+  ],
+  "openVacatures": 48,
+  "vroegereVacatures": 3,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "DRIPL",
+  "url": "https://www.drinkdripl.com/jobs/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 3,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Guardsquare",
+  "url": "https://www.guardsquare.com/careers",
+  "plaatsen": [
+   "Leuven",
+   "Leuven (BE)",
+   "Gent, East Flanders, Belgium, Glasgow City, Scotland, United Kingdom, Leuven, Belgium, München, Bavaria, Germany",
+   "Gent (BE)",
+   "Glasgow (UK)"
+  ],
+  "openVacatures": 14,
+  "vroegereVacatures": 0,
+  "via": "greenhouse",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "House of Communication",
+  "url": "https://www.house-of-communication.com/be/en/career.html",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "iO",
+  "url": "https://www.iodigital.com/en/careers",
+  "plaatsen": [
+   "Brussel",
+   "Herentals",
+   "Gent",
+   "Antwerpen",
+   "Bruxelles",
+   "Brussels"
+  ],
+  "openVacatures": 47,
+  "vroegereVacatures": 2,
+  "via": "recruitee",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Kanal",
+  "url": "https://kanal.brussels/nl/jobs",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Leexi",
+  "url": "https://www.jobs.leexi.ai/en/jobs",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 6,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Lovibond Drinks",
+  "url": "https://www.lovibond-drinks.be/jobs/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Luzmo",
+  "url": "https://luzmo.recruitee.com/",
+  "plaatsen": [
+   "Leuven"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "via": "recruitee",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "NVISO",
+  "url": "https://www.nviso.eu/jobs",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 18,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Panenco",
+  "url": "https://www.panenco.com/careers",
+  "plaatsen": [
+   "Leuven"
+  ],
+  "openVacatures": 5,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Phished",
+  "url": "https://careers.phished.io/l/en/",
+  "plaatsen": [
+   "Leuven",
+   "3000 Leuven"
+  ],
+  "openVacatures": 11,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Remy Communication",
+  "url": "https://remy-communication.be/jobs",
+  "plaatsen": [
+   "Leuven"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Roularta",
+  "url": "https://jobs.roularta.com/onze-jobs/",
+  "plaatsen": [
+   "Antwerpen",
+   "Gent"
+  ],
+  "openVacatures": 21,
+  "vroegereVacatures": 1,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Shown",
+  "url": "https://shown.io/en/careers",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Sirona",
+  "url": "https://www.sirona.tech/careers",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Spott",
+  "url": "https://spott.io/careers",
+  "plaatsen": [
+   "Leuven",
+   "Leuven, Belgium"
+  ],
+  "openVacatures": 7,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Statik",
+  "url": "https://www.statik.be/jobs",
+  "plaatsen": [
+   "Leuven"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Superellipse",
+  "url": "https://superellipse.recruitee.com/",
+  "plaatsen": [
+   "Mechelen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "recruitee",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Superlinear",
+  "url": "https://superlinear.eu/careers",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 5,
+  "vroegereVacatures": 0,
+  "via": "recruitee",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "TBWA",
+  "url": "https://tbwa.be/jobs/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Wieni",
+  "url": "https://www.wieni.com/careers",
+  "plaatsen": [
+   "Leuven",
+   "Antwerpen",
+   "Gent"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Zenjoy",
+  "url": "https://www.zenjoy.be/en/jobs",
+  "plaatsen": [
+   "Leuven"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ }
+]
