@@ -13,7 +13,7 @@
   <a href="#nederlands"><img src="https://img.shields.io/badge/LEES%20IN%20HET%20NEDERLANDS-F4705F?style=for-the-badge" alt="Lees in het Nederlands"></a>
 </p>
 
-<h1 align="center">Kern-lezer</h1>
+<h1 align="center">Kern Reader</h1>
 
 <p align="center">
   The vacancy reader behind Kern, for job seekers in Belgium.<br>
@@ -24,7 +24,7 @@
 
 ## English
 
-Kern-lezer ("Kern reader") reads job pages and turns them into clean, structured vacancies. It visits the career pages of a chosen set of companies, keeps the jobs based in Belgium and stores them in one searchable list. It is built to supply Kern with vacancies for its users. The connection with Kern is still in development.
+Kern Reader reads job pages and turns them into clean, structured vacancies. It visits the career pages of a chosen set of companies, keeps the jobs based in Belgium and stores them in one searchable list. It is built to supply Kern with vacancies for its users. The connection with Kern is still in development.
 
 It runs on its own code. There is no scraping subscription and no fee per search.
 
@@ -32,7 +32,7 @@ It runs on its own code. There is no scraping subscription and no fee per search
 
 ```mermaid
 flowchart LR
-  A[Career pages] --> B[Kern-lezer]
+  A[Career pages] --> B[Kern Reader]
   B --> C[(Vacancy list)]
   C --> D[Kern]
   E[Link pasted by a user] --> B
@@ -130,7 +130,7 @@ Call the API from a server only. A key used in the browser is visible to everyon
 
 ## Nederlands
 
-Kern-lezer leest jobpagina's en maakt er nette, gestructureerde vacatures van. Het bezoekt de jobpagina's van een gekozen reeks bedrijven, houdt de jobs in België over en bewaart ze in één doorzoekbare lijst. Het is gemaakt om Kern vacatures te leveren voor zijn gebruikers. De koppeling met Kern is nog in ontwikkeling.
+Kern Reader leest jobpagina's en maakt er nette, gestructureerde vacatures van. Het bezoekt de jobpagina's van een gekozen reeks bedrijven, houdt de jobs in België over en bewaart ze in één doorzoekbare lijst. Het is gemaakt om Kern vacatures te leveren voor zijn gebruikers. De koppeling met Kern is nog in ontwikkeling.
 
 Het draait op eigen code. Er is geen scraping-abonnement en geen kost per zoekopdracht.
 
@@ -138,7 +138,7 @@ Het draait op eigen code. Er is geen scraping-abonnement en geen kost per zoekop
 
 ```mermaid
 flowchart LR
-  A[Jobpagina's] --> B[Kern-lezer]
+  A[Jobpagina's] --> B[Kern Reader]
   B --> C[(Vacaturelijst)]
   C --> D[Kern]
   E[Link van een gebruiker] --> B
