@@ -1,5 +1,16 @@
 <p align="center">
-  <img src="docs/kern-banner.webp" alt="Kern" width="100%">
+  <img src="docs/kern-logo.png" alt="Kern" width="220">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-in%20development-F4705F" alt="Status: in development">
+  <img src="https://img.shields.io/badge/node-22%2B-5B8C5A" alt="Node.js 22 or later">
+  <img src="https://img.shields.io/badge/region-Belgium-12372A" alt="Region: Belgium">
+</p>
+
+<p align="center">
+  <a href="#english"><img src="https://img.shields.io/badge/READ%20IN%20ENGLISH-12372A?style=for-the-badge" alt="Read in English"></a>
+  <a href="#nederlands"><img src="https://img.shields.io/badge/LEES%20IN%20HET%20NEDERLANDS-F4705F?style=for-the-badge" alt="Lees in het Nederlands"></a>
 </p>
 
 <h1 align="center">Kern-lezer</h1>
@@ -7,10 +18,6 @@
 <p align="center">
   The vacancy reader behind Kern, for job seekers in Belgium.<br>
   <em>De vacaturelezer achter Kern, voor werkzoekenden in België.</em>
-</p>
-
-<p align="center">
-  <a href="#english">English</a> · <a href="#nederlands">Nederlands</a>
 </p>
 
 ---
