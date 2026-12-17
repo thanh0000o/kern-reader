@@ -9,6 +9,7 @@
   "scripts": {
     "test": "node --test",
     "lees": "node bin/lees.js",
+    "zoek": "node bin/zoek.js",
     "verzamel": "node bin/verzamel.js",
     "foto": "node bin/foto.js",
     "ontdek": "node bin/ontdek.js"

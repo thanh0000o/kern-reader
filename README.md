@@ -124,6 +124,7 @@ npm run lees -- https://example.com/vacancy   # read one page
 npm run foto -- https://example.com shot.png  # take a screenshot
 npm run ontdek                                # find new Belgian employers
 npm run verzamel                              # refresh the vacancy list
+npm run zoek -- "project manager" Brussel     # search, only open jobs
 ```
 
 The browser features use the Chrome already installed on the computer. Without Chrome everything else keeps working.
@@ -230,6 +231,7 @@ npm run lees -- https://voorbeeld.be/vacature   # één pagina lezen
 npm run foto -- https://voorbeeld.be beeld.png  # een screenshot maken
 npm run ontdek                                  # nieuwe Belgische werkgevers zoeken
 npm run verzamel                                # de vacaturelijst vernieuwen
+npm run zoek -- "project manager" Brussel       # zoeken, alleen open jobs
 ```
 
 De browserfuncties gebruiken de Chrome die al op de computer staat. Zonder Chrome blijft de rest werken.
