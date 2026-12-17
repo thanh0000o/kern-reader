@@ -185,8 +185,8 @@
    "Wielsbeke",
    "Wielsbeke Headquarters"
   ],
-  "openVacatures": 3,
-  "vroegereVacatures": 0,
+  "openVacatures": 2,
+  "vroegereVacatures": 1,
   "sectoren": [
    "levensmiddelenindustrie"
   ],
@@ -258,8 +258,8 @@
   "plaatsen": [
    "Gent"
   ],
-  "openVacatures": 8,
-  "vroegereVacatures": 7,
+  "openVacatures": 7,
+  "vroegereVacatures": 8,
   "sectoren": [],
   "via": "pagina",
   "status": "ok",
@@ -842,8 +842,8 @@
   "plaatsen": [
    "Mechelen"
   ],
-  "openVacatures": 15,
-  "vroegereVacatures": 2,
+  "openVacatures": 17,
+  "vroegereVacatures": 0,
   "sectoren": [],
   "via": "pagina",
   "status": "ok",
@@ -996,8 +996,8 @@
    "Bavikhove",
    "Antwerpen"
   ],
-  "openVacatures": 3,
-  "vroegereVacatures": 1,
+  "openVacatures": 4,
+  "vroegereVacatures": 0,
   "sectoren": [
    "brouwerijsector",
    "brouwerij"
@@ -1800,10 +1800,11 @@
   "plaatsen": [
    "Zwijndrecht"
   ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [],
   "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -2145,8 +2146,8 @@
   "sectoren": [
    "verzekering"
   ],
-  "via": "pagina",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -2215,15 +2216,14 @@
  {
   "naam": "Euronext",
   "url": "https://www.euronext.com/en/about/careers",
-  "plaatsen": [
-   "Brussel"
-  ],
-  "openVacatures": 1,
-  "vroegereVacatures": 1,
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 2,
   "sectoren": [
    "financiële dienstverlening"
   ],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -2454,8 +2454,8 @@
   "sectoren": [
    "non-profitorganisatie"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2733,13 +2733,12 @@
   "naam": "Gemeentelijk Museum Gevaert-Minne",
   "url": "https://www.sint-martens-latem.be/vacatures",
   "plaatsen": [],
-  "openVacatures": 0,
+  "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [
    "museum"
   ],
   "via": "pagina",
-  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -2973,8 +2972,8 @@
    "1340 Ottignies-Louvain-la-Neuve",
    "1050 Ixelles"
   ],
-  "openVacatures": 7,
-  "vroegereVacatures": 1,
+  "openVacatures": 8,
+  "vroegereVacatures": 0,
   "sectoren": [
    "instelling voor hoger onderwijs"
   ],
@@ -3083,9 +3082,8 @@
   "sectoren": [
    "museum"
   ],
-  "via": "pagina",
-  "leesbaar": "leeg",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -3316,8 +3314,8 @@
   "plaatsen": [
    "Antwerpen"
   ],
-  "openVacatures": 6,
-  "vroegereVacatures": 0,
+  "openVacatures": 5,
+  "vroegereVacatures": 1,
   "sectoren": [
    "wetenschappelijk onderzoek",
    "onderzoeksinstituut"
@@ -3405,8 +3403,8 @@
    "digitaal bureau",
    "marketing"
   ],
-  "via": "recruitee",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -3436,8 +3434,8 @@
   "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [],
-  "via": "pagina",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -3769,7 +3767,7 @@
   "sectoren": [
    "onderzoeksinstituut"
   ],
-  "via": "pagina",
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -3786,7 +3784,7 @@
    "universiteit"
   ],
   "via": null,
-  "status": "te_traag",
+  "status": "site_fout",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -4109,8 +4107,8 @@
   "sectoren": [
    "museum"
   ],
-  "via": "browser",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -4204,8 +4202,9 @@
   "sectoren": [
    "levensmiddelenindustrie"
   ],
-  "via": null,
-  "status": "te_traag",
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -4333,7 +4332,7 @@
   "naam": "Museum Gust De Smet",
   "url": "https://www.sint-martens-latem.be/vacatures",
   "plaatsen": [],
-  "openVacatures": 2,
+  "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [
    "museum"
@@ -4457,7 +4456,7 @@
    "wetenschappelijk onderzoek",
    "onderzoeksinstituut"
   ],
-  "via": "browser",
+  "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -4474,8 +4473,9 @@
   "sectoren": [
    "overheidsagentschap"
   ],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -4612,7 +4612,7 @@
    "softwareindustrie",
    "softwarebedrijf"
   ],
-  "via": "browser",
+  "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -5120,9 +5120,8 @@
   "sectoren": [
    "onderzoeksinstituut"
   ],
-  "via": "browser",
-  "leesbaar": "leeg",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -5230,8 +5229,7 @@
   "naam": "RTL Belgium",
   "url": "https://jobs.rtlbelgium.be/careers/home",
   "plaatsen": [
-   "Schaarbeek",
-   "Brussel"
+   "Schaarbeek"
   ],
   "openVacatures": 4,
   "vroegereVacatures": 0,
@@ -5522,9 +5520,7 @@
  {
   "naam": "Sint-Elisabethgasthuis",
   "url": "https://www.zas.be/jobs",
-  "plaatsen": [
-   "Antwerpen"
-  ],
+  "plaatsen": [],
   "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [
@@ -5574,8 +5570,8 @@
   "openVacatures": 11,
   "vroegereVacatures": 8,
   "sectoren": [],
-  "via": "pagina",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -5924,8 +5920,8 @@
   "plaatsen": [
    "Brussel"
   ],
-  "openVacatures": 4,
-  "vroegereVacatures": 1,
+  "openVacatures": 3,
+  "vroegereVacatures": 2,
   "sectoren": [],
   "via": "recruitee",
   "status": "ok",
@@ -6313,8 +6309,9 @@
   "sectoren": [
    "universiteit"
   ],
-  "via": null,
-  "status": "te_traag",
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -6569,7 +6566,7 @@
    "Speur- en ontwikkelingswerk op biotechnologisch gebied",
    "Overig speur- en ontwikkelingswerk op natuurwetenschappelijk gebied"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
