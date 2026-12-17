@@ -1,6 +1,6 @@
 {
   "name": "kern-lezer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -9,13 +9,17 @@
   "scripts": {
     "test": "node --test",
     "lees": "node bin/lees.js",
-    "verzamel": "node bin/verzamel.js"
+    "verzamel": "node bin/verzamel.js",
+    "foto": "node bin/foto.js",
+    "ontdek": "node bin/ontdek.js"
   },
   "dependencies": {
     "@mozilla/readability": "0.6.0",
     "ipaddr.js": "2.5.0",
     "linkedom": "0.18.15",
+    "playwright-core": "1.66.0",
     "robots-parser": "3.1.2",
-    "turndown": "7.2.5"
+    "turndown": "7.2.5",
+    "unpdf": "3.1.0"
   }
 }

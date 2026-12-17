@@ -1,6 +1,7 @@
 {
   "functions": {
     "api/zoek.js": { "maxDuration": 10, "includeFiles": "data/vacatures.json" },
+    "api/bedrijven.js": { "maxDuration": 10, "includeFiles": "data/bedrijven.json" },
     "api/*.js": { "maxDuration": 60 }
   }
 }

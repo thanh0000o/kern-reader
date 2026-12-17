@@ -33,7 +33,7 @@ const paginas = {
   "/geheim/1": (r) => r.end(blad(null)),
   "/leeg": (r) => r.end('<html><body><div id="app"></div><script src="app.js"></script></body></html>'),
   "/weigert": (r) => { r.statusCode = 403; r.end("nee"); },
-  "/groot": (r) => { r.setHeader("content-encoding", "gzip"); r.end(zlib.gzipSync(Buffer.alloc(8 * 1024 * 1024, "a"))); },
+  "/groot": (r) => { r.setHeader("content-encoding", "gzip"); r.end(zlib.gzipSync(Buffer.alloc(12 * 1024 * 1024, "a"))); },
   "/traag": () => {},
 };
 const server = http.createServer((q, r) => {
@@ -95,7 +95,7 @@ test("vindt links en leest meerdere pagina's", async () => {
   const l = await links(`${basis}/lijst`, { ...lokaal, zoek: "vacature" });
   assert.deepEqual(l.links.map((x) => new URL(x.url).pathname).sort(), ["/vacature/bakker-gent-1002", "/vacature/projectcoordinator-leuven-1001", "/vacature/projectcoordinator-oud-1003"]);
   const alles = await links(`${basis}/lijst`, lokaal);
-  assert.ok(!alles.links.some((x) => /geheim|pdf|elders/.test(x.url)));
+  assert.ok(!alles.links.some((x) => /geheim|elders/.test(x.url)));
   const s = await site(`${basis}/lijst`, { ...lokaal, zoek: "vacature", max: 2, pauze: 0 });
   assert.equal(s.paginas.length, 2);
   assert.equal(s.gevonden, 3);
