@@ -1,26 +1,136 @@
 [
  {
-  "naam": "Aartsbisdom Mechelen-Brussel",
-  "url": "http://www.kerknet.be/aartsbisdom",
+  "naam": "'t Grom",
+  "url": "https://www.tgrom.be/vacatures",
   "plaatsen": [
-   "Mechelen"
+   "Waver"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "A.S.Adventure",
+  "url": "https://www.asadventure.com/nl/asa/werken-bij-asadventure.html",
+  "plaatsen": [
+   "Hoboken"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
+  "sectoren": [
+   "winkelketen"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Ablynx",
+  "url": "https://jobs.sanofi.com/",
+  "plaatsen": [
+   "Gent",
+   "Geel"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "biotechnologie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Accent (Accent Jobs)",
+  "url": "https://accentjobs.be/nl/vacatures",
+  "plaatsen": [
+   "Roeselare",
+   "9220 Hamme",
+   "9700 Oudenaarde",
+   "9900 Eeklo",
+   "8501 Heule",
+   "2240 Zandhoven",
+   "9000 Gent",
+   "9200 Baasrode"
+  ],
+  "openVacatures": 21,
+  "vroegereVacatures": 0,
   "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Ace & Tate",
+  "url": "https://www.aceandtate.com/",
+  "plaatsen": [
+   "Amsterdam"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel",
+   "opticien"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "Abdij van Westmalle",
-  "url": "https://www.trappistwestmalle.be/jobs/",
-  "plaatsen": [],
+  "naam": "ADEPS",
+  "url": "https://www.sport-adeps.be/emploi",
+  "plaatsen": [
+   "4031 Angleur"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Advocaten Zonder Grenzen",
+  "url": "https://asf.be/join-us/",
+  "plaatsen": [
+   "Brussels Hoofdstedelijk Gewest"
+  ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "AGC Glass Europe",
+  "url": "https://www.agc-glass.eu/en/careers",
+  "plaatsen": [
+   "Louvain-la-Neuve"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "bouwmateriaal"
+  ],
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -43,6 +153,120 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Agentschap voor Buitenlandse Handel",
+  "url": "https://abh-ace.be/fr/vacancies",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Agoria",
+  "url": "http://www.agoria.be",
+  "plaatsen": [
+   "Brussels Hoofdstedelijk Gewest"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Agristo",
+  "url": "https://jobs.agristo.com/en",
+  "plaatsen": [
+   "Wielsbeke"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "levensmiddelenindustrie"
+  ],
+  "via": null,
+  "status": "niet_bereikbaar",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Algemeen Ziekenhuis Jan Portaels",
+  "url": "https://jobs.azjp.be/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Algemeen Ziekenhuis Sint-Maarten",
+  "url": "https://www.azsintmaarten.be/werken-bij-az-sint-maarten",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Aliaxis",
+  "url": "https://aliaxis.wd3.myworkdayjobs.com/fr-FR/Aliaxis_EMEA",
+  "plaatsen": [
+   "Stedelijk gebied Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "site_weigert",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Amnesty International Belgique Francophone Asbl",
+  "url": "https://www.amnesty.be/travailler-amnesty/jobs-stages-volontariats/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Anglo Belgian Corporation",
+  "url": "https://www.abc-engines.com/en/careers",
+  "plaatsen": [
+   "Gent"
+  ],
+  "openVacatures": 15,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
   "naam": "Anheuser-Busch InBev",
   "url": "https://www.ab-inbev.com/careers",
   "plaatsen": [
@@ -51,13 +275,45 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
   "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "Antwerp Management School",
+  "url": "https://www.antwerpmanagementschool.be/en/program/career-management-services",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "AP Hogeschool Antwerpen",
+  "url": "https://www.ap.be/waarom-werken-bij-ap",
+  "plaatsen": [
+   "District Antwerpen",
+   "Antwerpen"
+  ],
+  "openVacatures": 9,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "instelling voor hoger onderwijs"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "APOPO",
@@ -67,7 +323,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
@@ -90,6 +348,85 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "Aquafin",
+  "url": "https://jobs.aquafin.be/",
+  "plaatsen": [
+   "Aartselaar"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "afvalwaterzuivering"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Aquarium-Muséum",
+  "url": "https://www.aquarium-museum.uliege.be/cms/c_12768793/nl/aquamuse-vacatures",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Arbeitsamt der Deutschsprachigen Gemeinschaft",
+  "url": "https://adg.be/desktopdefault.aspx/tabid-5307/",
+  "plaatsen": [
+   "Sankt Vith"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Arentshuis",
+  "url": "http://www.museabrugge.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Argenta Groep",
+  "url": "https://www.argenta.be/nl/werken-bij-argenta.html",
+  "plaatsen": [
+   "Belgiëlei"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "bankwezen",
+   "financiële dienstverlening",
+   "financiële sector",
+   "bank"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Argenx SE",
   "url": "https://argenx.com/",
   "plaatsen": [
@@ -100,6 +437,55 @@
   "sectoren": [
    "biotechnologie"
   ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "AVA",
+  "url": "https://jobs.ava.be/",
+  "plaatsen": [
+   "Temse",
+   "Brugge",
+   "Sint-Niklaas",
+   "Lier",
+   "Turnhout"
+  ],
+  "openVacatures": 6,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel",
+   "winkelketen"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "AVEVE",
+  "url": "https://jobs.arvesta.eu/?locale=nl_NL",
+  "plaatsen": [
+   "Leuven"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "AVR",
+  "url": "https://jobs.avr.be/nl",
+  "plaatsen": [
+   "Roeselare"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -120,6 +506,131 @@
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "AZ Jan Palfijn",
+  "url": "https://www.janpalfijn.be/vacature",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "AZ Maria Middelares Gent",
+  "url": "https://www.mariamiddelares.be/nl/professionals/jobs",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "AZ Sint-Lucas",
+  "url": "https://www.stlucas.be/vacatures/?modal=1",
+  "plaatsen": [
+   "8310 Brugge"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "AZ Zeno",
+  "url": "https://azzeno.be/zeno-beats",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Azelis Group",
+  "url": "https://www.azelis.com/en/about-azelis/careers",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Bancontact Payconiq Company",
+  "url": "https://www.bancontact.com/nl/over-ons/jobs",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "financiële dienstverlening"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Bank Degroof Petercam",
+  "url": "https://www.degroofpetercam.com/nl-be/jobs-finance",
+  "plaatsen": [
+   "Stedelijk gebied Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "bankwezen",
+   "bank"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Bank Nagelmackers",
+  "url": "https://www.nagelmackers.be/nl/werken-bij-nagelmackers",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "private banking",
+   "bank"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
  },
  {
   "naam": "Barco",
@@ -149,9 +660,23 @@
    "design",
    "branding"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Baugnez 44 Historical Center",
+  "url": "http://www.baugnez44.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -168,21 +693,9 @@
    "Vervaardiging van artikelen van draad en van kettingen en veren",
    "Vervaardiging van machines voor de metaalbewerking"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
-  "sinds": "2026-12-17",
-  "laatsteVacature": null
- },
- {
-  "naam": "Belfort van Brugge",
-  "url": "http://www.museabrugge.be",
-  "plaatsen": [],
-  "openVacatures": 0,
-  "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -203,29 +716,12 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Besix Group",
-  "url": "https://www.besix.com/nl/careers",
+  "naam": "Belgisch Telematicaonderzoeksnetwerk",
+  "url": "https://www.belnet.be/nl/jobs/werken-bij-belnet",
   "plaatsen": [
-   "Brussels Hoofdstedelijk Gewest"
+   "World Trade Center Ⅲ"
   ],
   "openVacatures": 1,
-  "vroegereVacatures": 0,
-  "sectoren": [
-   "bouw"
-  ],
-  "via": "pagina",
-  "status": "ok",
-  "sinds": "2026-12-17",
-  "laatsteVacature": "2026-12-17"
- },
- {
-  "naam": "Bisdom Antwerpen",
-  "url": "https://www.otheo.be/vacatures",
-  "plaatsen": [
-   "Antwerpen",
-   "Gent"
-  ],
-  "openVacatures": 2,
   "vroegereVacatures": 0,
   "sectoren": [],
   "via": "pagina",
@@ -234,10 +730,25 @@
   "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "bisdom Brugge",
-  "url": "https://www.otheo.be/vacatures?f%5B0%5D=vacancies_subsite%3A3&page=0",
+  "naam": "Bellerose",
+  "url": "https://bellerose.com/pages/team",
   "plaatsen": [
-   "Brugge"
+   "Brussel",
+   "Antwerpen"
+  ],
+  "openVacatures": 4,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "BelOrta",
+  "url": "https://belorta.be/nl/werken-bij-belorta",
+  "plaatsen": [
+   "Sint-Katelijne-Waver"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
@@ -248,44 +759,81 @@
   "laatsteVacature": null
  },
  {
-  "naam": "bisdom Gent",
-  "url": "https://www.kerknet.be/organisatie/bisdom-gent",
+  "naam": "Beobank",
+  "url": "https://www.beobank.be/nl/jobs.html",
   "plaatsen": [
-   "Gent"
+   "Brussel"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
+  "sectoren": [
+   "bankwezen"
+  ],
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "bisdom Luik",
-  "url": "http://liege.diocese.be/",
+  "naam": "Besix Group",
+  "url": "https://www.besix.com/nl/careers",
   "plaatsen": [
-   "Luik"
+   "Brussels Hoofdstedelijk Gewest"
   ],
   "openVacatures": 0,
-  "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
-  "sinds": "2026-12-17",
-  "laatsteVacature": null
- },
- {
-  "naam": "Bisdom Namen",
-  "url": "https://diocesedenamur.be/offres-demploi/",
-  "plaatsen": [
-   "Namen"
+  "vroegereVacatures": 1,
+  "sectoren": [
+   "bouw"
   ],
-  "openVacatures": 0,
-  "vroegereVacatures": 0,
-  "sectoren": [],
   "via": "pagina",
   "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "BEUC",
+  "url": "https://www.beuc.eu/jobs-calls",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "BICS",
+  "url": "https://jobs.proximus.com/be/en/proximus-global",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "telecommunicatie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Bister",
+  "url": "https://www.bister.be/fr/travailler-chez-bister",
+  "plaatsen": [
+   "Achêne"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -296,8 +844,8 @@
   "plaatsen": [
    "Mechelen"
   ],
-  "openVacatures": 17,
-  "vroegereVacatures": 0,
+  "openVacatures": 16,
+  "vroegereVacatures": 1,
   "sectoren": [],
   "via": "pagina",
   "status": "ok",
@@ -315,25 +863,11 @@
   "sectoren": [
    "financiële dienstverlening",
    "bankwezen",
-   "financiële sector"
+   "financiële sector",
+   "bank"
   ],
   "via": null,
   "status": "niet_toegelaten",
-  "sinds": "2026-12-17",
-  "laatsteVacature": null
- },
- {
-  "naam": "Board of European Students of Technology",
-  "url": "https://career.best-eu.org/european-opportunities/",
-  "plaatsen": [
-   "Brussel"
-  ],
-  "openVacatures": 0,
-  "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
-  "leesbaar": "leeg",
-  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -349,7 +883,7 @@
    "reclame",
    "digitaal bureau"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -377,6 +911,108 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "Brandweer in België",
+  "url": "http://www.securitecivile.be/CivieleVeiligheid/Wiezijnwij/Deoperationeleeenheden/tabid/62/language/fr-BE/Default.aspx",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brasserie Caulier",
+  "url": "https://jobs.brasseriecaulier.beer/index.aspx",
+  "plaatsen": [
+   "Péruwelz",
+   "Bon Secours",
+   "Leuven"
+  ],
+  "openVacatures": 6,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Brasserie du Brabant",
+  "url": "http://www.labrasseriedubrabant.net/",
+  "plaatsen": [
+   "Baisy-Thy"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brasserie Lupulus",
+  "url": "https://lupulus.be/rejoignez-lequipe",
+  "plaatsen": [
+   "Bovigny"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brasserie St-Feuillien",
+  "url": "https://st-feuillien.com/en/jobs/",
+  "plaatsen": [
+   "Le Rœulx"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brouwerij Bavik",
+  "url": "https://brouwerijdebrabandere.be/nl/jobs",
+  "plaatsen": [
+   "Bavikhove",
+   "Antwerpen"
+  ],
+  "openVacatures": 4,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
   "naam": "Brouwerij De Halve Maan",
   "url": "https://www.halvemaan.be/nl/jobs",
   "plaatsen": [
@@ -385,12 +1021,46 @@
   "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
   "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Brouwerij De Koninck",
+  "url": "https://www.dekoninck.be/nl/vacatures",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brouwerij Dilewyns",
+  "url": "https://www.vicaris.be/en/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
  },
  {
   "naam": "Brouwerij Duvel Moortgat",
@@ -401,7 +1071,8 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
   "via": "pagina",
   "leesbaar": "leeg",
@@ -418,7 +1089,8 @@
   "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
   "via": "pagina",
   "status": "ok",
@@ -434,10 +1106,79 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
   "via": "pagina",
   "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brouwerij Lefebvre",
+  "url": "https://www.brasserielefebvre.be",
+  "plaatsen": [
+   "Kenast"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brouwerij Martens",
+  "url": "https://martens.jobtoolz.com/nl",
+  "plaatsen": [
+   "Bocholt"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brouwerij Palm",
+  "url": "https://royalswinkels.com/nl/carriere",
+  "plaatsen": [
+   "Londerzeel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brouwerij Roman",
+  "url": "https://www.roman.be/pages/vacatures",
+  "plaatsen": [
+   "Oudenaarde"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -451,9 +1192,45 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
   "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brouwerij Val-Dieu",
+  "url": "https://www.val-dieu.com/jobs/",
+  "plaatsen": [
+   "Abdij van Val-Dieu"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Brouwerij Van Steenberge",
+  "url": "https://www.vansteenberge.com/jobs/",
+  "plaatsen": [
+   "Ertvelde"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -462,31 +1239,19 @@
   "naam": "Brouwerijen Alken-Maes",
   "url": "https://jobs.alken-maes.com/?agegate=true",
   "plaatsen": [
+   "Alken",
    "Mechelen"
   ],
-  "openVacatures": 0,
+  "openVacatures": 8,
   "vroegereVacatures": 0,
   "sectoren": [
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
-  "via": "browser",
+  "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
- },
- {
-  "naam": "Bruegel",
-  "url": "http://www.bruegel.org",
-  "plaatsen": [
-   "Brussel"
-  ],
-  "openVacatures": 0,
-  "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
-  "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Brussels Museums",
@@ -506,15 +1271,33 @@
   "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "BUSINESSEUROPE",
-  "url": "https://www.businesseurope.eu/about-us/job-vacancies/",
+  "naam": "C&A",
+  "url": "https://www.c-and-a.com/eu/en/corporate/company/careers/start",
   "plaatsen": [
-   "Brussels Hoofdstedelijk Gewest"
+   "Vilvoorde",
+   "Westerlo",
+   "Antwerpen"
+  ],
+  "openVacatures": 2,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Cambio CarSharing",
+  "url": "https://www.cambio.be/nl-vla/jobs",
+  "plaatsen": [
+   "Bremen"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "bedrijfs- en beroepsverenigingen, vakbonden"
+   "autodelen"
   ],
   "via": "pagina",
   "leesbaar": "leeg",
@@ -523,18 +1306,15 @@
   "laatsteVacature": null
  },
  {
-  "naam": "C&A",
-  "url": "https://www.c-and-a.com/eu/en/corporate/company/careers/start",
+  "naam": "Carmeuse",
+  "url": "https://www.carmeuse.com/eu-en/rock-your-career",
   "plaatsen": [
-   "Vilvoorde"
+   "Louvain-la-Neuve"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [
-   "detailhandel"
-  ],
-  "via": "pagina",
-  "leesbaar": "leeg",
+  "sectoren": [],
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -548,7 +1328,9 @@
   "sectoren": [
    "detailhandel",
    "distributiekanaal",
-   "e-commerce"
+   "e-commerce",
+   "winkelketen",
+   "supermarktketen"
   ],
   "via": null,
   "status": "niet_toegelaten",
@@ -556,14 +1338,93 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Christen-Democratisch en Vlaams",
-  "url": "http://www.cdenv.be",
-  "plaatsen": [],
+  "naam": "CBC Banque & Assurance",
+  "url": "https://www.cbc.be/jobs/fr.html?zone=topnav",
+  "plaatsen": [
+   "Namen"
+  ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "CHIREC",
+  "url": "https://jobs.chirec.be/fr/home.aspx",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "CHU UCLouvain Namur",
+  "url": "https://emploi.chuuclnamur.be/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Civiele Bescherming",
+  "url": "https://civieleveiligheid.be/fr/jobs",
+  "plaatsen": [
+   "Brussels Hoofdstedelijk Gewest"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Clarebout Potatoes",
+  "url": "https://jobs.clarebout.com/",
+  "plaatsen": [
+   "Nieuwkerke"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "ClientEarth",
+  "url": "https://jobs.clientearth.org/",
+  "plaatsen": [
+   "Londen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -575,7 +1436,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -604,12 +1467,47 @@
   "naam": "Colruyt Group",
   "url": "https://jobs.colruytgroup.com/nl/",
   "plaatsen": [
-   "Halle"
+   "Halle",
+   "3010 Kessel-Lo",
+   "1930 Nossegem",
+   "9170 Sint-Gillis-Waas",
+   "9100 Sint-Niklaas",
+   "2430 Vorst (Kempen)"
+  ],
+  "openVacatures": 5,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "Detailhandel in niet-gespecialiseerde winkels waarbij voedings- en genotmiddelen overheersen"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Commandobunker van Kemmel",
+  "url": "https://warheritage.be/nl/jobs",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Coolblue",
+  "url": "https://www.coolblue.nl/vacatures",
+  "plaatsen": [
+   "Rotterdam"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "Detailhandel in niet-gespecialiseerde winkels waarbij voedings- en genotmiddelen overheersen"
+   "consumentenelektronica-industrie"
   ],
   "via": "pagina",
   "leesbaar": "leeg",
@@ -618,16 +1516,19 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Commissie van Bisschoppen van de Europese Gemeenschap",
-  "url": "https://www.comece.eu/job-opportunities/",
+  "naam": "COS",
+  "url": "https://www.cos.com/",
   "plaatsen": [
-   "Brussel"
+   "Londen"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "browser",
-  "status": "ok",
+  "sectoren": [
+   "kledingindustrie",
+   "kledingdetailhandel"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -651,6 +1552,23 @@
    "software"
   ],
   "via": "recruitee",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Crelan",
+  "url": "https://www.crelan.be/nl/jobs",
+  "plaatsen": [
+   "Brussels Hoofdstedelijk Gewest"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "financiële dienstverlening",
+   "bank"
+  ],
+  "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -689,6 +1607,23 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Damiaanactie",
+  "url": "https://damiaanactie.be/kom-in-actie/werken-bij-damiaanactie/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Datashift",
   "url": "https://datashift.recruitee.com/",
   "plaatsen": [
@@ -710,6 +1645,34 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "DATS 24",
+  "url": "https://dats24.be/nl/particulier/jobs",
+  "plaatsen": [
+   "Halle"
+  ],
+  "openVacatures": 5,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "recruitee",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "De Eenhoorn",
+  "url": "https://eenhoorn.be/vacatures/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "uitgeverij"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "De Lijn",
   "url": "https://jobs.delijn.be/",
   "plaatsen": [
@@ -720,6 +1683,161 @@
   "sectoren": [
    "openbaar vervoer"
   ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "De Persgroep",
+  "url": "http://www.persgroep.be",
+  "plaatsen": [
+   "Kobbegem"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "uitgeverij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "De Proefbrouwerij",
+  "url": "https://proefbrouwerij.com/jobs",
+  "plaatsen": [
+   "Hijfte"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "De Struise Brouwers",
+  "url": "https://struise.com/",
+  "plaatsen": [
+   "Oostvleteren"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "brouwerijsector",
+   "brouwerij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "De Watergroep",
+  "url": "https://jobs.dewatergroep.be/",
+  "plaatsen": [
+   "Schaarbeek"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Deceuninck",
+  "url": "https://www.deceuninck.com/en/jobs.html",
+  "plaatsen": [
+   "Hooglede"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Delacre",
+  "url": "https://www.fbccareers.com/fbcgroup",
+  "plaatsen": [
+   "Dilbeek"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Delhaize",
+  "url": "https://jobs.delhaize.be/be/nl",
+  "plaatsen": [
+   "Sint-Jans-Molenbeek"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel",
+   "alcoholindustrie",
+   "supermarktketen"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "DEME",
+  "url": "https://www.deme-group.com/careers",
+  "plaatsen": [
+   "Zwijndrecht"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Departement Welzijn, Volksgezondheid en Gezin",
+  "url": "https://www.vlaanderen.be/departement-zorg/werken-voor-departement-zorg",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "DevGen",
+  "url": "https://jobs.syngenta.com/",
+  "plaatsen": [
+   "Gent"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
   "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
@@ -727,8 +1845,50 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Dhollandia",
+  "url": "https://www.dhollandia.com/",
+  "plaatsen": [
+   "Lokeren"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "DIVA",
+  "url": "https://divamuseum.be/de/node/114",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "domein van de grotten van Han",
+  "url": "https://grotte-de-han.be/jobs",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "DPG Media",
-  "url": "https://www.dpgmediagroup.com/",
+  "url": "https://www.dpgmedia.be/nl",
   "plaatsen": [
    "Antwerpen"
   ],
@@ -754,8 +1914,8 @@
   "sectoren": [
    "voeding en drank"
   ],
-  "via": "pagina",
-  "status": "ok",
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
  },
@@ -776,18 +1936,80 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Eclipse Foundation",
-  "url": "https://www.eclipse.org/careers/",
+  "naam": "École pratique des hautes études commerciales",
+  "url": "https://www.ephec.be/travailler-lephec-faconner-lavenir-cultiver-lengagement-contribuer-la-reussite",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "universiteit"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Econocom",
+  "url": "https://www.econocom.com/careers/",
+  "plaatsen": [
+   "Elsene"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "IT-dienstverlening"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "ECOPOWER",
+  "url": "https://ecopower.be/vacatures",
+  "plaatsen": [
+   "Berchem"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Éditions Racine",
+  "url": "https://www.racine.be/fr-be/emploi-stage",
   "plaatsen": [
    "Brussel"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "softwareontwikkeling"
+   "uitgeven",
+   "uitgeverij"
   ],
   "via": "browser",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "EDPnet",
+  "url": "http://www.edpnet.be",
+  "plaatsen": [
+   "Sint-Niklaas"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "telecommunicatie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -797,15 +2019,34 @@
   "plaatsen": [
    "Irvine"
   ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [
    "medisch hulpmiddel"
   ],
   "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Ekoplaza",
+  "url": "https://www.solliciteren-udea.nl/vacatures-ekoplaza/overzicht",
+  "plaatsen": [
+   "Veghel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "levensmiddelenwinkel",
+   "supermarktketen"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
  },
  {
   "naam": "Elia Group",
@@ -818,6 +2059,38 @@
   "sectoren": [],
   "via": null,
   "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Elium",
+  "url": "https://elium.com/careers",
+  "plaatsen": [
+   "Louvain-la-Neuve"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "softwareindustrie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Enabel",
+  "url": "https://www.enabel.be/work-with-us/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -836,23 +2109,26 @@
   "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "Erasmus Student Network",
-  "url": "http://www.esn.org",
-  "plaatsen": [
-   "Brussel"
-  ],
+  "naam": "Erasmusziekenhuis",
+  "url": "https://www.erasme.be/nl/jobs-0",
+  "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "Erasmusziekenhuis",
-  "url": "https://www.erasme.be/nl/jobs-0",
-  "plaatsen": [],
+  "naam": "Etex Group",
+  "url": "https://www.etexgroup.com/en-us/join-our-team/",
+  "plaatsen": [
+   "Brussel"
+  ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [],
@@ -863,18 +2139,85 @@
   "laatsteVacature": null
  },
  {
-  "naam": "EUROCONTROL",
-  "url": "https://www.eurocontrol.int/careers",
+  "naam": "Ethias",
+  "url": "https://jobs.ethias.be/",
+  "plaatsen": [
+   "Luik",
+   "Gent",
+   "Mechelen",
+   "Sint-Niklaas"
+  ],
+  "openVacatures": 3,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "verzekering"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "EUFIC",
+  "url": "https://www.eufic.org/en/who-we-are/work-at-eufic",
   "plaatsen": [
    "Brussel"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "EuroFIR",
+  "url": "https://www.eurofir.org/why-join-eurofir-aisbl/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "Eurogenerics",
+  "url": "http://www.eg.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "farmaceutische industrie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Eurogentec",
+  "url": "https://www.eurogentec.com/en/job-list",
+  "plaatsen": [
+   "Luik",
+   "Angleur"
+  ],
+  "openVacatures": 5,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "biotechnologie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Euronext",
@@ -882,8 +2225,8 @@
   "plaatsen": [
    "Brussel"
   ],
-  "openVacatures": 2,
-  "vroegereVacatures": 0,
+  "openVacatures": 1,
+  "vroegereVacatures": 1,
   "sectoren": [
    "financiële dienstverlening"
   ],
@@ -893,16 +2236,53 @@
   "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "European Banking Federation",
-  "url": "https://ebf.eu/about-us/work-with-us",
+  "naam": "Europabank",
+  "url": "https://www.europabank.be/nl/werken-bij-europabank",
   "plaatsen": [
-   "Brussel"
+   "Gent"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_bereikbaar",
+  "sectoren": [
+   "financiële dienstverlening",
+   "bankwezen",
+   "bank"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "EuropaBio",
+  "url": "https://www.europabio.org/vacancies/",
+  "plaatsen": [
+   "Stedelijk gebied Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "biotechnologie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "European Association for Quality Assurance in Higher Education",
+  "url": "https://www.enqa.eu/news/job-opportunity-at-anvur-evaluation-specialist-in-the-internationalisation-unit/",
+  "plaatsen": [
+   "Brussels Hoofdstedelijk Gewest"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "kwaliteitszorg",
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -914,24 +2294,10 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
-  "leesbaar": "leeg",
-  "status": "ok",
-  "sinds": "2026-12-17",
-  "laatsteVacature": null
- },
- {
-  "naam": "European Digital Rights",
-  "url": "https://edri.org/take-action/careers/",
-  "plaatsen": [
-   "Brussel"
+  "sectoren": [
+   "non-profitorganisatie"
   ],
-  "openVacatures": 0,
-  "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
-  "leesbaar": "leeg",
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -944,46 +2310,63 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "European Jeugdforum",
-  "url": "https://jobs.youthforum.org/en",
+  "naam": "European Foundation for Management Development",
+  "url": "https://jobs.efmdglobal.org/",
   "plaatsen": [
    "Brussel"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "onderwijs",
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "European Payments Initiative",
-  "url": "https://careers.epicompany.eu/",
+  "naam": "European Organisation for Research and Treatment of Cancer",
+  "url": "https://www.eortc.org/careers/",
   "plaatsen": [
-   "Brussel",
-   "Brussels",
-   "Paris",
-   "Berlin",
-   "Amsterdam",
-   "Madrid"
+   "Sint-Lambrechts-Woluwe"
   ],
-  "openVacatures": 4,
+  "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "financiële dienstverlening"
+   "non-profitorganisatie"
   ],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": "2026-12-17"
+  "laatsteVacature": null
+ },
+ {
+  "naam": "European Peacebuilding Liaison Office",
+  "url": "https://www.blbe.be/nl/vacatures",
+  "plaatsen": [
+   "Brussels Hoofdstedelijk Gewest"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
  },
  {
   "naam": "European Pharmaceutical Students' Association",
@@ -993,22 +2376,42 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "European Policy Centre",
-  "url": "https://www.epc.eu/vacancies/",
+  "naam": "European Platform for Rehabilitation",
+  "url": "https://www.epr.eu/who-we-are/members/join-us/",
   "plaatsen": [
    "Brussel"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "European Public Real Estate Association",
+  "url": "https://www.epra.com/who-we-are/career-opportunities",
+  "plaatsen": [
+   "Stedelijk gebied Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1023,26 +2426,13 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "hoger onderwijs"
+   "hoger onderwijs",
+   "non-profitorganisatie"
   ],
   "via": null,
   "status": "site_weigert",
   "sinds": "2026-12-17",
   "laatsteVacature": null
- },
- {
-  "naam": "European Union National Institutes for Culture",
-  "url": "https://eunic.eu/news/job-opportunity-network-manager",
-  "plaatsen": [
-   "Brussel"
-  ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
-  "status": "ok",
-  "sinds": "2026-12-17",
-  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "European University Association",
@@ -1052,7 +2442,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1066,36 +2458,26 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "Europees netwerk van transmissiesysteembeheerders voor elektriciteit",
-  "url": "https://careers.entsoe.eu/",
+  "naam": "Europese Vereniging van Conservatoria",
+  "url": "https://aec-music.eu/vacancies/",
   "plaatsen": [
-   "Brussel",
-   "1000 Bruxelles"
+   "Brussel"
   ],
-  "openVacatures": 4,
-  "vroegereVacatures": 0,
-  "sectoren": [
-   "elektriciteitstransmissie"
-  ],
-  "via": "pagina",
-  "status": "ok",
-  "sinds": "2026-12-17",
-  "laatsteVacature": "2026-12-17"
- },
- {
-  "naam": "Europese Federatie van Journalisten",
-  "url": "https://europeanjournalists.org/about-efj/jobs-and-opportunities/",
-  "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "muziekonderwijs",
+   "non-profitorganisatie"
+  ],
   "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
@@ -1103,18 +2485,23 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Europese Radio-unie",
-  "url": "https://ebu.ch",
+  "naam": "Eurostar Groep",
+  "url": "https://www.eurostar.com/us-en/about-eurostar/careers",
   "plaatsen": [
-   "Genève"
+   "Sint-Gillis",
+   "Brussels",
+   "Bruxelles"
   ],
-  "openVacatures": 0,
+  "openVacatures": 14,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
+  "sectoren": [
+   "holdings",
+   "Verhuur en lease van andere machines en werktuigen en andere materiële goederen"
+  ],
+  "via": "workable",
+  "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Evangelische Theologische Faculteit Leuven",
@@ -1124,7 +2511,9 @@
   ],
   "openVacatures": 1,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "universiteit"
+  ],
   "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1139,9 +2528,38 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [],
-  "via": "pagina",
-  "leesbaar": "leeg",
+  "via": "browser",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Exmar",
+  "url": "http://www.exmar.be/",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "koopvaardij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Fabricom",
+  "url": "https://www.equans.be",
+  "plaatsen": [
+   "Sint-Joost-ten-Node"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -1164,17 +2582,21 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Film Fest Gent",
-  "url": "https://www.filmfestival.be/nl/over-ffg/jobs",
-  "plaatsen": [],
-  "openVacatures": 0,
+  "naam": "FARYS",
+  "url": "https://jobs.farys.be/",
+  "plaatsen": [
+   "Gent"
+  ],
+  "openVacatures": 1,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "watervoorziening",
+   "afvalwaterzuivering"
+  ],
   "via": "pagina",
-  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Finance Watch",
@@ -1184,9 +2606,26 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Fintro",
+  "url": "https://www.fintro.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "bankwezen",
+   "bank"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -1237,12 +2676,47 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Forges de Zeebrugge",
+  "url": "https://www.fz.be/careers",
+  "plaatsen": [
+   "Herstal"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "luchtvaartindustrie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Fort Napoleon",
   "url": "https://www.fort-napoleon.be/nl/vacatures",
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Foundation for European Progressive Studies",
+  "url": "https://feps-europe.eu/careers/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "wetenschappelijk onderzoek",
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1254,8 +2728,40 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "onderzoeksinstituut"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Gemeentelijk Museum Gevaert-Minne",
+  "url": "https://www.sint-martens-latem.be/vacatures",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
   "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Geneeskundemuseum",
+  "url": "https://www.museemedecine.be/jobs-stages/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1269,11 +2775,41 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "Gezellehuis",
+  "url": "http://www.museabrugge.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "GEZINSBOND",
+  "url": "https://www.gezinsbond.be/wie-zijn-we/organisatie/vacatures",
+  "plaatsen": [
+   "Elsene"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "GfK",
@@ -1286,9 +2822,25 @@
   "sectoren": [
    "marktonderzoek"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Global Action in the Interest of Animals",
+  "url": "https://www.gaia.be/fr/propos/jobs",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": null,
+  "status": "niet_bereikbaar",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -1303,8 +2855,9 @@
   "sectoren": [
    "auto-industrie",
    "intelligente transportsystemen",
+   "ruimtevaartindustrie",
    "informatie- en communicatietechnologie",
-   "ruimtevaartindustrie"
+   "luchtvaartindustrie"
   ],
   "via": "browser",
   "status": "ok",
@@ -1312,26 +2865,44 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Green European Foundation",
-  "url": "https://gef.eu/about/?tab=Vacancies",
+  "naam": "Goudwisselkantoor",
+  "url": "https://www.goudwisselkantoor.nl/",
   "plaatsen": [
-   "Brussel"
+   "Klaaswaal"
   ],
-  "openVacatures": 2,
+  "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
-  "status": "ok",
+  "sectoren": [
+   "goudindustrie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
-  "laatsteVacature": "2026-12-17"
+  "laatsteVacature": null
  },
  {
-  "naam": "Gruuthusemuseum",
-  "url": "https://www.museabrugge.be/bezoek-onze-musea/onze-musea-en-monumenten/gruuthusemuseum",
-  "plaatsen": [],
+  "naam": "Greenyard",
+  "url": "https://careers-greenyard.cvw.io/",
+  "plaatsen": [
+   "Sint-Katelijne-Waver"
+  ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Gruuthusemuseum",
+  "url": "https://www.museabrugge.be/en/visit-our-museums/our-museums-and-monuments/gruuthusemuseum",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
@@ -1345,7 +2916,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
@@ -1372,6 +2945,96 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "Guides Catholiques de Belgique",
+  "url": "https://www.guides.be/offres-d-emploi",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Hansen Transmissions",
+  "url": "https://www.zf.com/mobile/en/careers/careers.html",
+  "plaatsen": [
+   "Edegem"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Haute École Léonard de Vinci",
+  "url": "https://www.vinci.be/fr/emploi",
+  "plaatsen": [
+   "1200 Woluwe-Saint-Lambert",
+   "1340 Ottignies-Louvain-la-Neuve",
+   "1050 Ixelles"
+  ],
+  "openVacatures": 8,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "instelling voor hoger onderwijs"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Haute Ecole Libre de Bruxelles Ilya Prigogine",
+  "url": "https://www.helb-prigogine.be/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "instelling voor hoger onderwijs"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Haute École Louvain en Hainaut",
+  "url": "https://www.helha.be/",
+  "plaatsen": [],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "instelling voor hoger onderwijs"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Haute École provinciale de Hainaut Condorcet",
+  "url": "https://www.condorcet.be/postuler.html",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "instelling voor hoger onderwijs"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "HEMA",
   "url": "https://jobs.hema.com/nl",
   "plaatsen": [
@@ -1380,9 +3043,10 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "detailhandel"
+   "detailhandel",
+   "winkelketen"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1394,23 +3058,11 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "museum"
+  ],
   "via": "browser",
   "status": "ok",
-  "sinds": "2026-12-17",
-  "laatsteVacature": null
- },
- {
-  "naam": "Het Laatste Nieuws",
-  "url": "http://www.hln.be",
-  "plaatsen": [
-   "Stedelijk gebied Brussel"
-  ],
-  "openVacatures": 0,
-  "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -1431,6 +3083,21 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Historium Brugge",
+  "url": "https://historium.be/jobs/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Hoegaarden",
   "url": "https://europecareers.ab-inbev.com/?utm_source=brand-website&utm_medium=referral&utm_campaign=hoegaarden-footer-link",
   "plaatsen": [
@@ -1440,13 +3107,30 @@
   "vroegereVacatures": 0,
   "sectoren": [
    "alcoholindustrie",
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "Hoge Raad voor Diamant Antwerpen",
+  "url": "https://www.awdc.be/jobs",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 3,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "diamant"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "HOGENT",
@@ -1456,9 +3140,39 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "instelling voor hoger onderwijs"
+  ],
   "via": "browser",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Hopmuseum Poperinge",
+  "url": "http://www.hopmuseum.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Hospitaal van Valdor",
+  "url": "http://www.isosl.be/index.php/left-menu-1-accueil/hopitaux-specialises/site-valdor",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -1471,6 +3185,68 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "ICI PARIS XL",
+  "url": "https://www.iciparisxl.be/",
+  "plaatsen": [
+   "Vilvoorde"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "cosmeticaindustrie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "IDELUX",
+  "url": "https://jobs.idelux.be/search/?createNewAlert=false&q=&locationsearch=",
+  "plaatsen": [
+   "Schoppach"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "IJslandvaardershuisje Nys-Vermoote",
+  "url": "https://www.visitkoksijde.be/nl/jobstudenten-bij-de-gemeente",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Immobel",
+  "url": "https://www.immobelgroup.com/en/jobs",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "vastgoedindustrie"
+  ],
   "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
@@ -1483,7 +3259,9 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "museum"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1508,6 +3286,38 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "Innogenetics",
+  "url": "https://www.fujirebio.com/en/careers",
+  "plaatsen": [
+   "Zwijnaarde"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Instituut voor Natuur- en Bosonderzoek",
+  "url": "https://www.vlaanderen.be/inbo/vacatures/",
+  "plaatsen": [
+   "Herman Teirlinckgebouw"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "onderzoeksinstituut",
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Instituut voor Tropische Geneeskunde",
   "url": "https://www.itg.be/nl/jobs-en-onderzoeksmogelijkheden",
   "plaatsen": [
@@ -1516,7 +3326,8 @@
   "openVacatures": 6,
   "vroegereVacatures": 0,
   "sectoren": [
-   "wetenschappelijk onderzoek"
+   "wetenschappelijk onderzoek",
+   "onderzoeksinstituut"
   ],
   "via": "pagina",
   "status": "ok",
@@ -1525,11 +3336,13 @@
  },
  {
   "naam": "Internationaal Onderwijs",
-  "url": "https://www.ei-ie.org/en/about/jobs",
+  "url": "https://www.ei-ie.org/fr/about/jobs",
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1543,7 +3356,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
@@ -1557,22 +3372,8 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
-  "sinds": "2026-12-17",
-  "laatsteVacature": null
- },
- {
-  "naam": "Internationale Federatie van Journalisten",
-  "url": "https://www.ifj.org/",
-  "plaatsen": [
-   "Brussel"
-  ],
-  "openVacatures": 0,
-  "vroegereVacatures": 0,
   "sectoren": [
-   "journalistiek"
+   "non-profitorganisatie"
   ],
   "via": null,
   "status": "niet_toegelaten",
@@ -1581,7 +3382,7 @@
  },
  {
   "naam": "Interuniversitair Micro-Electronica Centrum",
-  "url": "https://www.imec-int.com/en/work-at-imec/job-opportunities",
+  "url": "https://www.imec.be/nl/je-carriere-bij-imec/vacatures",
   "plaatsen": [
    "Leuven"
   ],
@@ -1589,6 +3390,7 @@
   "vroegereVacatures": 0,
   "sectoren": [],
   "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -1626,11 +3428,25 @@
   "sectoren": [
    "farmaceutische industrie"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "JBC",
+  "url": "https://jobs.claesretailgroup.com/nl/jbc",
+  "plaatsen": [
+   "Houthalen-Helchteren"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Jensen-group",
@@ -1638,29 +3454,41 @@
   "plaatsen": [
    "Wetteren"
   ],
-  "openVacatures": 0,
+  "openVacatures": 3,
   "vroegereVacatures": 0,
   "sectoren": [
    "wasgoed"
   ],
   "via": "pagina",
-  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "Jesuiten-Flüchtlingsdienst",
-  "url": "https://jrs.net/en/about-us/careers/",
+  "naam": "Jermayo",
+  "url": "https://www.jermayo.be/nl/jobs/",
   "plaatsen": [
-   "Rome"
+   "Lier"
   ],
-  "openVacatures": 0,
+  "openVacatures": 1,
   "vroegereVacatures": 0,
   "sectoren": [],
   "via": "pagina",
-  "leesbaar": "leeg",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Jessa Ziekenhuis",
+  "url": "http://www.jessazh.be/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -1687,7 +3515,43 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "onderzoeksinstituut",
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Jonge Europese Federalisten (JEF België)",
+  "url": "https://crm.jef.eu/civicrm/contribute/transact/?reset=1&id=6",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Joskin",
+  "url": "https://www.joskin.com/nl/jobs",
+  "plaatsen": [
+   "Soumagne"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "Landbouwmachine-industrie"
+  ],
   "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
@@ -1703,9 +3567,11 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "detailhandel"
+   "detailhandel",
+   "supermarktketen"
   ],
-  "via": "browser",
+  "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -1737,7 +3603,8 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "brouwerijsector"
+   "brouwerijsector",
+   "brouwerij"
   ],
   "via": null,
   "status": "niet_toegelaten",
@@ -1745,16 +3612,44 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Katholieke Universiteit Leuven",
-  "url": "https://www.kuleuven.be/personeel/jobsite/en?project=TL&pagina=Home&thema=Banner&onderwerp=Jobsite",
-  "plaatsen": [
-   "Leuven"
-  ],
+  "naam": "Kasteel van Horst",
+  "url": "https://www.herita.be/nl/vacatures",
+  "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Kasteel Wissekerke",
+  "url": "https://www.gemeentebkz.be/vacatures",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
   "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Kazerne Dossin - Memoriaal, museum en documentatiecentrum over Holocaust en Mensenrechten",
+  "url": "https://kazernedossin.eu/vacatures/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -1771,22 +3666,40 @@
    "verzekeringsindustrie",
    "financiële sector"
   ],
-  "via": "browser",
+  "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "Kerk in Nood",
-  "url": "https://acninternational.org/jobs/",
+  "naam": "KBR museum",
+  "url": "https://www.kbr.be/nl/vacatures/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Kind en Gezin",
+  "url": "https://www.opgroeien.be/jobs/",
   "plaatsen": [
-   "Königstein im Taunus"
+   "Brussel"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "browser",
-  "status": "ok",
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": null,
+  "status": "te_traag",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -1797,8 +3710,38 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "detailhandel"
+   "detailhandel",
+   "winkelketen"
   ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Kliniek Sint-Jan",
+  "url": "https://www.clstjean.be/fr/jobs",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Knauf Insulation",
+  "url": "http://www.knaufinsulation.de/",
+  "plaatsen": [
+   "Simbach am Inn"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
@@ -1815,7 +3758,7 @@
   "sectoren": [
    "spoorwegen",
    "spoorwegvervoer",
-   "bedrijfs- en beroepsverenigingen, vakbonden"
+   "non-profitorganisatie"
   ],
   "via": "browser",
   "status": "ok",
@@ -1830,7 +3773,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "onderzoeksinstituut"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1844,25 +3789,156 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "universiteit"
+  ],
   "via": null,
   "status": "site_fout",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
  {
-  "naam": "Latham & Watkins",
-  "url": "https://www.lwcareers.com/en/",
+  "naam": "Koninklijke Nederlandsche Gist- en Spiritusfabriek",
+  "url": "http://www.dsm.com/en_US/cworld/public/home/pages/home.jsp",
   "plaatsen": [
-   "Los Angeles"
+   "Brugge"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "alcoholindustrie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Korian",
+  "url": "https://www.korian.com/",
+  "plaatsen": [
+   "Parijs"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "accommodatie voor afhankelijke ouderen"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Kruidvat",
+  "url": "https://www.kruidvat.nl",
+  "plaatsen": [
+   "Renswoude"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel",
+   "drogisterij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "L’Avenir",
+  "url": "https://www.lavenir.net/actu/societe/emploi/",
+  "plaatsen": [
+   "Namen"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [],
   "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "La Lorraine Bakery Group",
+  "url": "https://jobs.llbg.com/en-EU",
+  "plaatsen": [
+   "Ninove"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Lakefront Biotherapeutics",
+  "url": "https://lakefrontbio.com/join-us/",
+  "plaatsen": [
+   "Mechelen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "farmaceutische industrie"
+  ],
+  "via": null,
+  "status": "niet_bereikbaar",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Landbouwmuseum 'De Nostalgie'",
+  "url": "https://www.facebook.com/Landbouwmuseum-De-Nostalgie-917371748278679/?fref=ts",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Lannoo",
+  "url": "https://www.lannoo.com/",
+  "plaatsen": [
+   "Tielt"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "uitgeven",
+   "uitgeverij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Larian Studios",
+  "url": "https://larian.com/careers",
+  "plaatsen": [
+   "Gent"
+  ],
+  "openVacatures": 6,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "computerspelindustrie",
+   "computerspelontwikkelbedrijf"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Lazard",
@@ -1873,13 +3949,46 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "financiële sector",
-   "financiële dienstverlening, exclusief verzekeringen en pensioenfondsen",
+   "vermogensbeheer",
    "investeringsbankwezen",
-   "vermogensbeheer"
+   "financiële sector",
+   "financiële dienstverlening, exclusief verzekeringen en pensioenfondsen"
   ],
   "via": "pagina",
   "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Leefmilieu Brussel",
+  "url": "https://leefmilieu.brussels/burgers/werken-bij-leefmilieu-brussel",
+  "plaatsen": [
+   "BEL"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Leen Bakker",
+  "url": "https://www.werkenbijleenbakker.nl/",
+  "plaatsen": [
+   "Raamsdonksveer"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel"
+  ],
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -1893,6 +4002,36 @@
   "openVacatures": 6,
   "vroegereVacatures": 0,
   "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Lhoist",
+  "url": "https://www.lhoist.com/en/about-us/careers",
+  "plaatsen": [
+   "Limelette"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Libeco",
+  "url": "https://www.libeco.com/nl/jobs",
+  "plaatsen": [
+   "Meulebeke"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "textielindustrie"
+  ],
   "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1915,6 +4054,28 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Luminus",
+  "url": "https://jobs.luminus.be/",
+  "plaatsen": [
+   "Sint-Joost-ten-Node",
+   "1210 Brussels",
+   "4100 Seraing",
+   "Brussels",
+   "Hasselt",
+   "9000 Gent",
+   "9000 Gand"
+  ],
+  "openVacatures": 8,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "energie-industrie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
   "naam": "Luxempart",
   "url": "https://www.luxempart.lu/our-people/careers/",
   "plaatsen": [
@@ -1925,7 +4086,7 @@
   "sectoren": [
    "financiën"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1951,7 +4112,9 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "museum"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -1966,7 +4129,9 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "detailhandel"
+   "detailhandel",
+   "winkelketen",
+   "supermarktketen"
   ],
   "via": null,
   "status": "niet_toegelaten",
@@ -1979,13 +4144,44 @@
   "plaatsen": [
    "Leuven"
   ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "openVacatures": 0,
+  "vroegereVacatures": 1,
   "sectoren": [],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Mediafin",
+  "url": "https://www.mediafin.be",
+  "plaatsen": [
+   "Havenlaan"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "uitgeverij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Medialaan",
+  "url": "http://www.medialaan.net",
+  "plaatsen": [
+   "Vilvoorde"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
  },
  {
   "naam": "Melexis",
@@ -2004,14 +4200,165 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Mundaneum",
-  "url": "https://mundaneum.org/category/job/",
+  "naam": "Meli",
+  "url": "https://meli.be/nl/contact/",
   "plaatsen": [
-   "Bergen"
+   "Veurne"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
+  "sectoren": [
+   "levensmiddelenindustrie"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Milcobel",
+  "url": "https://jobs.milcobel.com/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
   "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Mobile Vikings",
+  "url": "https://work.mobilevikings.be/job-openings/",
+  "plaatsen": [
+   "Hasselt"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "telecommunicatiesector"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Mobistar",
+  "url": "https://www.orange.be/",
+  "plaatsen": [
+   "Evere"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "telecommunicatiesector",
+   "mobieletelefonie-industrie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Moerenpoort",
+  "url": "https://www.tongeren-borgloon.be/vacatures",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Mol",
+  "url": "https://www.molcy.com/jobs/",
+  "plaatsen": [
+   "Hooglede"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "auto-industrie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Mu.Zee",
+  "url": "https://www.muzee.be/nl/museum-1",
+  "plaatsen": [],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Musée L",
+  "url": "https://museel.be/fr/etiquettes/job",
+  "plaatsen": [
+   "Ottignies-Louvain-la-Neuve"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Museum Brouwershuis",
+  "url": "http://museum.antwerpen.be/brouwershuis/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Museum Gust De Smet",
+  "url": "https://www.sint-martens-latem.be/vacatures",
+  "plaatsen": [],
+  "openVacatures": 2,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Museum Hof van Busleyden",
+  "url": "https://www.hofvanbusleyden.be/over-ons/vacatures-stages",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -2023,8 +4370,11 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "browser",
+  "sectoren": [
+   "museum"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -2035,7 +4385,68 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "te_traag",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Museum van de Mijnwerkerswoning",
+  "url": "https://werkenbijmaasmechelen.be/",
+  "plaatsen": [],
+  "openVacatures": 2,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Museum voor dierkunde ULB Auguste Lameere",
+  "url": "http://www.ulb.ac.be/musees/zoologie/index.html",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Museum voor Hedendaagse Kunsten van de Federatie Wallonië-Brussel",
+  "url": "https://www.mac-s.be/fr/offres-demploi",
+  "plaatsen": [
+   "Hornu"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Natagora",
+  "url": "https://www.natagora.be/travailler-chez-natagora",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "milieu",
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -2050,10 +4461,88 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "wetenschappelijk onderzoek"
+   "wetenschappelijk onderzoek",
+   "onderzoeksinstituut"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Nationaal Instituut voor Radio-elementen",
+  "url": "https://www.ire.eu/travailler-a-ire",
+  "plaatsen": [
+   "Fleurus"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
   ],
   "via": "pagina",
   "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Nationale Instelling voor Radioactief Afval en verrijkte Splijtstoffen",
+  "url": "https://www.ondraf.be/jobs",
+  "plaatsen": [
+   "Sint-Joost-ten-Node"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Natuurpunt",
+  "url": "https://www.natuurpunt.be",
+  "plaatsen": [
+   "Mechelen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "milieu",
+   "non-profitorganisatie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Nonviolent Peaceforce",
+  "url": "https://nonviolentpeaceforce.org/work-with-us/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Numericable Belux",
+  "url": "https://teaminternet.com/careers/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -2092,6 +4581,52 @@
   "laatsteVacature": null
  },
  {
+  "naam": "O'Cool",
+  "url": "http://www.ocool.be/fr/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "supermarktketen"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Odisee",
+  "url": "https://www.odisee.be/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "instelling voor hoger onderwijs"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Odoo SA",
+  "url": "https://www.odoo.com/nl_NL/jobs",
+  "plaatsen": [
+   "Ramillies"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "softwareindustrie",
+   "softwarebedrijf"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Ogilvy Social.Lab",
   "url": "https://job-boards.greenhouse.io/sociallab",
   "plaatsen": [
@@ -2105,6 +4640,31 @@
    "marketing"
   ],
   "via": "greenhouse",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Okay",
+  "url": "https://www.okay.be/nl/over-okay/werken-bij-okay",
+  "plaatsen": [
+   "Halle",
+   "8740 Pittem",
+   "8700 Tielt",
+   "9000 Gent",
+   "1500 Halle",
+   "9160 Lokeren",
+   "9140 Temse",
+   "2275 Gierle"
+  ],
+  "openVacatures": 15,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "distributiekanaal",
+   "Detailhandel in niet-gespecialiseerde winkels waarbij voedings- en genotmiddelen overheersen",
+   "supermarktketen"
+  ],
+  "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": "2026-12-17"
@@ -2126,12 +4686,59 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Ontex",
+  "url": "https://careers.ontex.com/",
+  "plaatsen": [
+   "Buggenhout"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Onze-Lieve-Vrouw ter Potterie",
+  "url": "http://www.museabrugge.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Onze-Lieve-Vrouwehospitaal",
+  "url": "https://www.azgroeninge.be/nl/jobs",
+  "plaatsen": [
+   "Kortrijk"
+  ],
+  "openVacatures": 6,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
   "naam": "Onze-Lieve-Vrouwekerk",
   "url": "https://www.museabrugge.be",
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "museum"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
@@ -2139,20 +4746,38 @@
  },
  {
   "naam": "Orange België",
-  "url": "https://www.orange.be/",
+  "url": "https://corporate.orange.be/",
   "plaatsen": [
    "Evere"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
+   "digitale televisie",
    "publieke telefoonnetwork",
    "gegevensoverdracht",
-   "mobieletelefonie-industrie",
-   "internetindustrie"
+   "glasvezelaansluiting",
+   "telecommunicatiesector"
   ],
   "via": null,
   "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Oxfam in België",
+  "url": "https://oxfambelgie.be/vacatures",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2171,6 +4796,32 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "Panos",
+  "url": "https://jobs.panos.be/?lang=nl-BE",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Passchendaele Museum",
+  "url": "https://passchendaele.be/over-ons/vacatures/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Pax Christi",
   "url": "https://paxchristi.net/join-us/",
   "plaatsen": [
@@ -2178,7 +4829,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -2192,7 +4845,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -2206,8 +4861,22 @@
   "vroegereVacatures": 0,
   "sectoren": [
    "levensmiddelenindustrie",
-   "fast-moving consumer goods",
-   "drankenindustrie"
+   "drankenindustrie",
+   "fast-moving consumer goods"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Permekemuseum",
+  "url": "https://www.permekemuseum.be/nl/over",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
   ],
   "via": "browser",
   "status": "ok",
@@ -2232,18 +4901,68 @@
   "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "Politie in België",
-  "url": "https://www.police.be/en/",
-  "plaatsen": [
-   "Stedelijk gebied Brussel"
-  ],
+  "naam": "Pixel Museum",
+  "url": "http://pixel-museum.brussels",
+  "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "museum"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "Plopsa",
+  "url": "https://jobs.plopsa.com/nl",
+  "plaatsen": [
+   "Plopsaland Belgium"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "recreatieparkindustrie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "POM",
+  "url": "https://www.pom.be/nl/werken-bij-pom",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "financiële sector"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Prayon",
+  "url": "https://www.prayon.com/en/careers/",
+  "plaatsen": [
+   "Engis"
+  ],
+  "openVacatures": 3,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "metaalindustrie",
+   "productie van lood, zink en tin"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Predikt",
@@ -2279,6 +4998,63 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Protestants Historisch Museum Abraham Hans",
+  "url": "http://www.museumabrahamhans.be/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Protime",
+  "url": "https://careers.protime.eu/",
+  "plaatsen": [
+   "Mechelen"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Psychiatrisch Centrum Sint-Amandus",
+  "url": "https://jobs.amandus.be/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": null,
+  "status": "site_weigert",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "PV Cycle",
+  "url": "https://pvcycle.org/careers-at-pv-cycle",
+  "plaatsen": [],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "afvalverwerking",
+   "non-profitorganisatie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
   "naam": "Radisson Hotel Group",
   "url": "https://www.radissonhotelgroup.com",
   "plaatsen": [
@@ -2291,6 +5067,83 @@
   ],
   "via": null,
   "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Realdolmen",
+  "url": "https://www.inetum.com/global/en/careers/jobs.html",
+  "plaatsen": [
+   "Huizingen",
+   "Mechelen"
+  ],
+  "openVacatures": 5,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "IT-consultering"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Recticel",
+  "url": "https://www.recticel.com/who-we-are/discover-the-recticel-group/privacy-statements/job-applicants-privacy-notice.html",
+  "plaatsen": [
+   "Evere"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "fabricage"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Recupel",
+  "url": "https://www.recupel.be/nl/werken-bij-recupel",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Rega Institute for Medical Research",
+  "url": "https://www.kuleuven.be/personeel/jobsite?source=CorporateFooter",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "onderzoeksinstituut"
+  ],
+  "via": null,
+  "status": "niet_bereikbaar",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Regionaal ziekenhuis Jan Yperman",
+  "url": "https://yperman.net/werken-bij-jyz",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2312,14 +5165,30 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Renewi",
+  "url": "https://careers.renewi.com/nl-nl/",
+  "plaatsen": [
+   "Milton Keynes"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "afvalverwerking"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Roularta",
   "url": "https://jobs.roularta.com/onze-jobs/",
   "plaatsen": [
    "Antwerpen",
    "Gent"
   ],
-  "openVacatures": 19,
-  "vroegereVacatures": 3,
+  "openVacatures": 21,
+  "vroegereVacatures": 1,
   "sectoren": [
    "media",
    "uitgeverij"
@@ -2347,14 +5216,62 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Rubenshuis",
-  "url": "https://www.rubenshuis.be/nl/werken-bij-het-rubenshuis",
-  "plaatsen": [],
+  "naam": "Rover.com",
+  "url": "https://www.rover.com",
+  "plaatsen": [
+   "Seattle"
+  ],
   "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "technologie",
+   "deeleconomie"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "RTL Belgium",
+  "url": "https://jobs.rtlbelgium.be/careers/home",
+  "plaatsen": [
+   "Schaarbeek"
+  ],
+  "openVacatures": 4,
   "vroegereVacatures": 0,
   "sectoren": [],
   "via": "browser",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Rubbens",
+  "url": "https://rubbens.be/over-rubbens/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "alcoholindustrie",
+   "brouwerij"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Rubenshuis",
+  "url": "https://rubenshuis.be/fr/travailler-chez-rubenshuis",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "te_traag",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2394,6 +5311,20 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "Safran Aero Boosters",
+  "url": "https://www.safran-aero-boosters.com/",
+  "plaatsen": [
+   "Vottem"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Sailpeak",
   "url": "https://jobs.ashbyhq.com/sailpeak",
   "plaatsen": [
@@ -2411,6 +5342,90 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "Sanoma Media",
+  "url": "http://www.sanoma.nl/",
+  "plaatsen": [
+   "Mechelen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Schoenen Torfs",
+  "url": "https://www.torfs.be/nl/jobs",
+  "plaatsen": [
+   "Sint-Niklaas"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Schréder",
+  "url": "http://www.schreder.com",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Schumacher",
+  "url": "https://www.orgel-schumacher.com/de/jobs",
+  "plaatsen": [
+   "Eupen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "orgelmakerij"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Semlex Group",
+  "url": "https://www.semlex.com/emploi/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Septentrio",
+  "url": "http://www.septentrio.com",
+  "plaatsen": [
+   "Leuven"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Service Civil International",
   "url": "https://www.sci.ngo",
   "plaatsen": [
@@ -2418,7 +5433,9 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
@@ -2457,6 +5474,22 @@
   "laatsteVacature": "2026-12-17"
  },
  {
+  "naam": "Sibelco",
+  "url": "https://www.sibelco.com/en/careers",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "mijnbouw"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
   "naam": "Signify",
   "url": "https://www.signify.com/en-us/careers",
   "plaatsen": [
@@ -2467,8 +5500,56 @@
   "sectoren": [
    "belichting"
   ],
-  "via": "browser",
+  "via": "pagina",
+  "leesbaar": "leeg",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Simon Lévelt",
+  "url": "https://www.simonlevelt.nl/nl/vacatures.html",
+  "plaatsen": [
+   "Haarlem"
+  ],
+  "openVacatures": 3,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel",
+   "winkelketen"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Sint-Elisabethgasthuis",
+  "url": "https://www.zas.be/jobs",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Sint-Franciscusziekenhuis",
+  "url": "https://sfz.hro.be/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": null,
+  "status": "site_weigert",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2478,11 +5559,29 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "museum"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "Sioen Industries",
+  "url": "https://jobs.sioen.com/",
+  "plaatsen": [
+   "Ardooie",
+   "Mouscron",
+   "Kerksken"
+  ],
+  "openVacatures": 18,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Sirona",
@@ -2499,6 +5598,71 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Sirris",
+  "url": "https://recruitment.sirris.be/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "onderzoeksinstituut"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Skeyes",
+  "url": "https://www.skeyes.be/career",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "luchtvaart",
+   "overheidsagentschap"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Société wallonne des eaux",
+  "url": "https://www.swde.be/fr/jobs",
+  "plaatsen": [
+   "Verviers"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "drinkwater"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "SOFICO",
+  "url": "https://sofico.org/fr/offres-demploi/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Sofina",
   "url": "https://www.sofinagroup.com/en/careers",
   "plaatsen": [
@@ -2510,11 +5674,26 @@
    "financiële dienstverlening",
    "financiële dienstverlening, exclusief verzekeringen en pensioenfondsen"
   ],
-  "via": "pagina",
-  "leesbaar": "leeg",
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "Solidar",
+  "url": "https://www.solidar.org/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Solvay",
@@ -2527,6 +5706,22 @@
   "sectoren": [
    "chemische industrie",
    "vervaardiging van andere anorganische chemische basisproducten"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "SONACA",
+  "url": "https://www.sonaca.com/jobs/",
+  "plaatsen": [
+   "Gosselies"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "luchtvaartindustrie"
   ],
   "via": "browser",
   "status": "ok",
@@ -2552,6 +5747,70 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Space Applications Services",
+  "url": "https://www.spaceapplications.com/careers",
+  "plaatsen": [
+   "Sint-Stevens-Woluwe"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ruimtevaartindustrie",
+   "luchtvaartindustrie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Spadel",
+  "url": "https://www.spadel.com/nl/werken-bij-spadel",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "drankenindustrie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "SPARKOH!",
+  "url": "http://www.pass.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Sport Vlaanderen",
+  "url": "https://www.sport.vlaanderen/vacatures/",
+  "plaatsen": [
+   "Le Stuart"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Spott",
   "url": "https://spott.io/careers",
   "plaatsen": [
@@ -2567,16 +5826,37 @@
   "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "Stadhuis van Brugge",
-  "url": "https://www.museabrugge.be/",
-  "plaatsen": [],
+  "naam": "Standaard Boekhandel",
+  "url": "https://www.standaardboekhandel.be/",
+  "plaatsen": [
+   "Sint-Niklaas"
+  ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "Detailhandel in kranten en kantoorbehoeften in gespecialiseerde winkels",
+   "winkelketen"
+  ],
   "via": null,
   "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
+ },
+ {
+  "naam": "Standaard Uitgeverij",
+  "url": "https://www.standaarduitgeverij.be/vacatures/",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "uitgeverij"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Statik",
@@ -2590,7 +5870,7 @@
    "digitaal bureau",
    "webdesign"
   ],
-  "via": "pagina",
+  "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -2599,12 +5879,28 @@
   "naam": "Studio 100",
   "url": "https://studio100.com/be-nl/werken-bij-studio-100",
   "plaatsen": [
-   "Schelle"
+   "Schelle",
+   "Spotz-On",
+   "2627 Schelle"
   ],
-  "openVacatures": 0,
+  "openVacatures": 7,
   "vroegereVacatures": 0,
   "sectoren": [
    "entertainmentindustrie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "STUK",
+  "url": "https://www.stuk.be/nl/vacatures",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
   ],
   "via": "browser",
   "status": "ok",
@@ -2641,15 +5937,13 @@
   "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "SWIFT",
-  "url": "https://www.swift.com/",
-  "plaatsen": [
-   "Terhulpen"
-  ],
+  "naam": "Suske en Wiske Museum",
+  "url": "https://www.provincieantwerpen.be/aanbod/doe/suske-en-wiske-kindermuseum.html",
+  "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "telecommunicatiesector"
+   "museum"
   ],
   "via": null,
   "status": "niet_toegelaten",
@@ -2674,6 +5968,36 @@
   "laatsteVacature": null
  },
  {
+  "naam": "Team.blue",
+  "url": "https://team.blue/careers/",
+  "plaatsen": [
+   "Gent"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Tearfund België",
+  "url": "https://www.tearfund.org/about-us/work-with-us",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
   "naam": "Telenet group",
   "url": "https://www2.telenet.be/corporate/nl/careers/",
   "plaatsen": [
@@ -2686,7 +6010,7 @@
    "telecommunicatiesector",
    "mobieletelefonie-industrie"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -2703,6 +6027,55 @@
   "sectoren": [
    "chemische industrie"
   ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Thomas More-hogeschool",
+  "url": "https://jobpage.cvwarehouse.com/?companyGuid=eab9ca13-ee10-4504-8a87-a785d0b037ef&lang=nl-BE",
+  "plaatsen": [
+   "Geel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "instelling voor hoger onderwijs"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Tiense Suikerraffinaderij",
+  "url": "https://www.tiensesuikerraffinaderij.com/jobs",
+  "plaatsen": [
+   "Tienen",
+   "Tiense Suiker"
+  ],
+  "openVacatures": 3,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "Vervaardiging van suiker",
+   "voedsel- en tabaksindustrie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Tinelmuseum",
+  "url": "https://www.sint-niklaas.be/onze-dienstverlening/werken-en-ondernemen/vacatures",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
   "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
@@ -2710,16 +6083,65 @@
   "laatsteVacature": null
  },
  {
-  "naam": "Transport & Environment",
-  "url": "https://www.transportenvironment.org/",
+  "naam": "Touring",
+  "url": "https://www.touring.be/nl/jobs",
   "plaatsen": [
-   "Stedelijk gebied Brussel"
+   "Brussel"
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [],
-  "via": null,
-  "status": "niet_toegelaten",
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Toyota Motor Europe",
+  "url": "https://www.toyota-europe.com/careers",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "auto-industrie"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Tractebel",
+  "url": "https://tractebel-engie.com/fr-be/carrieres/",
+  "plaatsen": [
+   "Brussel"
+  ],
+  "openVacatures": 4,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "energie-industrie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Trafic",
+  "url": "https://trafic-career.talent-soft.com/offre-de-emploi/liste-offres.aspx",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "winkelketen"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2733,7 +6155,23 @@
   "vroegereVacatures": 0,
   "sectoren": [
    "financiële dienstverlening",
-   "financiële sector"
+   "financiële sector",
+   "bank"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "TUC Rail",
+  "url": "https://www.tucrail.be/jobs/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "spoorwegtechniek"
   ],
   "via": "browser",
   "status": "ok",
@@ -2741,31 +6179,32 @@
   "laatsteVacature": null
  },
  {
-  "naam": "UCLouvain",
-  "url": "https://uclouvain.be/fr/emploi",
-  "plaatsen": [
-   "Louvain-la-Neuve",
-   "Leuven"
-  ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
-  "status": "ok",
-  "sinds": "2026-12-17",
-  "laatsteVacature": "2026-12-17"
- },
- {
-  "naam": "Ultratop",
-  "url": "https://www.ultratop.be",
+  "naam": "UC Leuven-Limburg",
+  "url": "https://www.ucll.be/nl/werken-bij-ucll",
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "muziekindustrie"
+   "instelling voor hoger onderwijs"
   ],
-  "via": null,
-  "status": "niet_toegelaten",
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Uitgeverij Vrijdag",
+  "url": "https://www.pelckmansuitgevers.be/vacatures",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "uitgeverij"
+  ],
+  "via": "browser",
+  "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2773,10 +6212,11 @@
   "naam": "Umicore",
   "url": "https://www.umicore.com/en/careers/",
   "plaatsen": [
-   "Stedelijk gebied Brussel"
+   "Stedelijk gebied Brussel",
+   "Brugge"
   ],
-  "openVacatures": 1,
-  "vroegereVacatures": 0,
+  "openVacatures": 5,
+  "vroegereVacatures": 1,
   "sectoren": [
    "mijnbouw"
   ],
@@ -2786,18 +6226,35 @@
   "laatsteVacature": "2026-12-17"
  },
  {
-  "naam": "Unie van Europese Federalisten",
-  "url": "https://federalists.eu/join-us/",
+  "naam": "Unifly",
+  "url": "https://www.unifly.aero/index.php/careers/",
   "plaatsen": [
-   "Brussel"
+   "Deurne"
   ],
   "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "softwarebedrijf"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Unilin",
+  "url": "https://jobs.unilin.com/",
+  "plaatsen": [
+   "Wielsbeke",
+   "Waregem"
+  ],
+  "openVacatures": 10,
   "vroegereVacatures": 0,
   "sectoren": [],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Union Chimique Belge",
@@ -2811,7 +6268,22 @@
    "chemische industrie",
    "farmaceutische industrie"
   ],
-  "via": "pagina",
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Universitair ziekenhuis Saint-Luc UCLouvain",
+  "url": "https://www.saintluc.be/fr/jobs",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "ziekenhuis"
+  ],
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -2825,8 +6297,10 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
+  "sectoren": [
+   "universiteit"
+  ],
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -2840,7 +6314,26 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "universiteit"
+  ],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Universiteit Gent",
+  "url": "https://www.ugent.be/nl/jobs",
+  "plaatsen": [
+   "Gent"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "openbare universiteit"
+  ],
   "via": "pagina",
   "leesbaar": "leeg",
   "status": "ok",
@@ -2856,7 +6349,9 @@
   ],
   "openVacatures": 10,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "openbare universiteit"
+  ],
   "via": "pagina",
   "status": "ok",
   "sinds": "2026-12-17",
@@ -2865,15 +6360,18 @@
  {
   "naam": "Universiteit Namen",
   "url": "https://jobs.unamur.be/",
-  "plaatsen": [],
-  "openVacatures": 0,
+  "plaatsen": [
+   "5000 Namur"
+  ],
+  "openVacatures": 4,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "universiteit"
+  ],
   "via": "pagina",
-  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
-  "laatsteVacature": null
+  "laatsteVacature": "2026-12-17"
  },
  {
   "naam": "Universiteit van Luik",
@@ -2881,10 +6379,154 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
-  "via": "pagina",
+  "sectoren": [
+   "openbare universiteit"
+  ],
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Vanden Borre",
+  "url": "https://jobs.fnacvandenborre.be/fr",
+  "plaatsen": [
+   "Sint-Pieters-Leeuw"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel",
+   "e-commerce"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "vdk bank",
+  "url": "https://www.vdk.be/nl/werken-bij-vdk-bank",
+  "plaatsen": [
+   "Keizer Karelstraat"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "bank"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Veritas",
+  "url": "https://jobs.veritas.be/nl/home.aspx",
+  "plaatsen": [
+   "Kontich"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "winkelketen"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Vermarc",
+  "url": "http://www.vermarcsport.be/",
+  "plaatsen": [
+   "Wezemaal"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "VGP Groep",
+  "url": "https://www.vgpparks.eu/careers/",
+  "plaatsen": [
+   "Antwerpen"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "commercieel vastgoed"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Villa Les Zéphyrs Westende",
+  "url": "https://www.middelkerke.be/vacatures",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "VisionDirect",
+  "url": "http://www.visiondirect.co.uk",
+  "plaatsen": [
+   "Kensington"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Vlaams Energie- en Klimaatagentschap",
+  "url": "https://www.vlaanderen.be/veka/vacatures-van-het-veka",
+  "plaatsen": [
+   "Graaf de Ferrarisgebouw",
+   "Brussel"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "overheidsagentschap"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Vlaams Instituut voor Biotechnologie",
+  "url": "https://vib.be/",
+  "plaatsen": [
+   "Gent"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2897,11 +6539,70 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "wetenschappelijk onderzoek"
+   "wetenschappelijk onderzoek",
+   "onderzoeksinstituut"
   ],
-  "via": "pagina",
+  "via": "browser",
   "leesbaar": "leeg",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Vlaams Instituut voor Mobiliteit",
+  "url": "http://www.vim.be/",
+  "plaatsen": [
+   "Diepenbeek"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Vlaamse Instelling voor Technologisch Onderzoek",
+  "url": "https://vito.be/nl/jobs",
+  "plaatsen": [
+   "Mol"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "Speur- en ontwikkelingswerk op biotechnologisch gebied",
+   "Overig speur- en ontwikkelingswerk op natuurwetenschappelijk gebied"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Vlaamse Vereniging voor Ontwikkelingssamenwerking en Technische Bijstand",
+  "url": "https://www.vvob.org/nl/node/25",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Volkskundemuseum",
+  "url": "http://www.museabrugge.be",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "museum"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2914,9 +6615,41 @@
   "openVacatures": 0,
   "vroegereVacatures": 0,
   "sectoren": [
-   "wetenschappelijk onderzoek"
+   "wetenschappelijk onderzoek",
+   "onderzoeksinstituut"
   ],
   "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Vondelmolen",
+  "url": "https://www.vondelmolen.be/nl/jobs/",
+  "plaatsen": [
+   "Lebbeke"
+  ],
+  "openVacatures": 1,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "levensmiddelenindustrie"
+  ],
+  "via": "pagina",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": "2026-12-17"
+ },
+ {
+  "naam": "Vredeseilanden",
+  "url": "https://www.ilesdepaix.org/agir/jobs-et-stages/",
+  "plaatsen": [],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
+  "via": "browser",
+  "leesbaar": "leeg",
   "status": "ok",
   "sinds": "2026-12-17",
   "laatsteVacature": null
@@ -2929,9 +6662,75 @@
   ],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "universiteit"
+  ],
   "via": "browser",
   "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "VYNCKE",
+  "url": "https://www.vyncke.com",
+  "plaatsen": [
+   "Harelbeke"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "energietechniek"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Vynova",
+  "url": "https://careers.vynova-group.com/",
+  "plaatsen": [
+   "Tessenderlo"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "chemische industrie"
+  ],
+  "via": "browser",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "Warehouses De Pauw",
+  "url": "https://wdp.eu/en/careers",
+  "plaatsen": [
+   "Wolvertem"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [],
+  "via": "pagina",
+  "leesbaar": "leeg",
+  "status": "ok",
+  "sinds": "2026-12-17",
+  "laatsteVacature": null
+ },
+ {
+  "naam": "WEBA",
+  "url": "https://www.weba.be",
+  "plaatsen": [
+   "Gent"
+  ],
+  "openVacatures": 0,
+  "vroegereVacatures": 0,
+  "sectoren": [
+   "detailhandel",
+   "winkelketen"
+  ],
+  "via": null,
+  "status": "niet_toegelaten",
   "sinds": "2026-12-17",
   "laatsteVacature": null
  },
@@ -2990,7 +6789,9 @@
   "plaatsen": [],
   "openVacatures": 0,
   "vroegereVacatures": 0,
-  "sectoren": [],
+  "sectoren": [
+   "non-profitorganisatie"
+  ],
   "via": "browser",
   "status": "ok",
   "sinds": "2026-12-17",
